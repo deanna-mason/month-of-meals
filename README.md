@@ -12,7 +12,7 @@ It's a solo project, front end to back end, built during my M.S. in Software Dev
 - **A 19-node LangGraph agent** with 6 tools, 7 routing decisions and 2 points where it stops and waits for you, plus a smaller agent that plans the prep
 - **995 automated tests** (up from 561 during the redesign) that run in about 16 seconds
 
-There is no public demo yet. You can run the whole interface locally with a fake planner in one command (see [Running it](#running-it)).
+▶ [Watch the 3-minute walkthrough](https://youtu.be/urLNayrxRNw). There is no hosted demo yet, but you can run the whole interface locally with a fake planner in one command (see [Running it](#running-it)).
 
 ## Why I built it
 

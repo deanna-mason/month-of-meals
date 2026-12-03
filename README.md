@@ -34,7 +34,7 @@ More screens: [Targets](docs/screenshots/targets.png) · [a detail step](docs/sc
 
 ## How it works
 
-![The planner graph in three parts: building the weeks, reviewing them with you, and the outputs](docs/graph.svg)
+The planner is a LangGraph graph in three parts: it builds each week, reviews it with you, then makes the prep sheets and shopping list. Plain code checks every week against your targets and rules, and the model fixes only what the code flags.
 
 - **One state object** ([`lib/graph/state.js`](lib/graph/state.js)) tracks the plan, the problems the checks found, the fix tries, your reviews, the model's tool calls, and a trace of every step.
 - **Building.** For each week the model picks cuisine themes and ingredients to reuse (`draft_week`), then fills the week a few days at a time. Each meal is either a recipe found by vector search (`retrieve`) or a simple plate of whole foods (`build_plate`). Snacks close each day's calorie and protein gap.
@@ -44,6 +44,10 @@ More screens: [Targets](docs/screenshots/targets.png) · [a detail step](docs/sc
 - **Two RAG searches.** One over recipes, and one over USDA foods that turns a food name ("deli ham", "1% milk") into a real food with real numbers.
 - **Prep planner.** A second, smaller graph ([`lib/prep/graph.js`](lib/prep/graph.js)) runs in the background while you review. The model batches dishes into sessions on your prep days; code checks every batch (cooked before it's eaten, keeps until it's eaten, fits the oven, fits your time) and the model fixes what fails.
 - **Shopping list.** Storage times from USDA FoodKeeper decide whether a food is bought once or fresh each week. Amounts are in store units ("3 breasts", "1 bunch"), with cooked weights converted to what you buy raw.
+
+**The whole graph:**
+
+![The planner graph in three parts: building the weeks, reviewing them with you, and the outputs](docs/graph.svg)
 
 <details>
 <summary>Exact wiring, drawn from the code</summary>

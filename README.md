@@ -16,7 +16,7 @@ There is no public demo yet. You can run the whole interface locally with a fake
 
 ## Why I built it
 
-Three things went into this project. One was a month of meals I once planned by hand in a spreadsheet. Another was what I learned years ago when a dietitian planned my meals. The last was a month of meals I asked Claude to plan for me in October 2026. That plan hit the numbers on paper, but much of it was awkward to live with: clumsy prep, messy shopping lists and odd portion sizes. To reach one day's numbers, it even added extra milk to an overnight oats recipe, and the oats came out thin and gross. I was surprised that a general chatbot couldn't give me a plan I'd actually use, so I built one that could. That's why Month of Meals reaches your targets by changing portions and pairings, never by changing what's in a recipe. It's also why your prep sheet groups the cooking by station (grill, oven, stovetop, counter), so you finish everything for one station before moving to the next. And it's why the shopping list buys what keeps on the first trip, so later trips are short.
+Three things went into this project. One was a month of meals I once planned by hand in a spreadsheet. Another was what I learned years ago when a dietitian planned my meals. The last was a month of meals I asked Claude to plan for me in October 2026. That plan hit the numbers on paper, but much of it was awkward to live with: clumsy prep, messy shopping lists and odd portion sizes. To reach one day's numbers, it even added extra milk to an overnight oats recipe, and the oats came out thin and gross. I was surprised that a general chatbot couldn't give me a plan I'd actually use, so I built one that could. That's why Month of Meals reaches your targets by changing portions and pairings, never by changing what's in a recipe.
 
 ## What it does
 
@@ -40,8 +40,8 @@ More screens: [Targets](docs/screenshots/targets.png) · [a detail step](docs/sc
 - **Picking the best recipe.** Vector search returns candidates; TypeSafe AI's typed-decision model (JEV) picks the best one for each meal and its runners-up become **Also good**. JEV is optional: without a key, or if it fails, the meal gets the search's top result.
 - **Human in the loop.** `ask_review` and `confirm_sodium` call LangGraph's `interrupt()`. A checkpointer keeps each plan's state by id, so you can leave mid-plan and the review waits for you. Your reply comes back as a `Command` that resumes the graph.
 - **Two RAG searches.** One over recipes, and one over USDA foods that turns a food name ("deli ham", "1% milk") into a real food with real numbers.
-- **Prep planner.** A second, smaller graph ([`lib/prep/graph.js`](lib/prep/graph.js)) runs in the background while you review. The model batches dishes into sessions on your prep days; code checks every batch (cooked before it's eaten, keeps until it's eaten, fits the oven, fits your time) and the model fixes what fails.
-- **Shopping list.** Storage times from USDA FoodKeeper decide whether a food is bought once or fresh each week. Amounts are in store units ("3 breasts", "1 bunch"), with cooked weights converted to what you buy raw.
+- **Prep planner.** A second, smaller graph ([`lib/prep/graph.js`](lib/prep/graph.js)) runs in the background while you review. The model batches dishes into sessions on your prep days, and each session's prep sheet is grouped by station (grill, oven, stovetop, counter); code checks every batch (cooked before it's eaten, keeps until it's eaten, fits the oven, fits your time) and the model fixes what fails.
+- **Shopping list.** Storage times from USDA FoodKeeper decide whether a food is bought once or fresh each week, so what keeps goes on the first trip and later trips are short. Amounts are in store units ("3 breasts", "1 bunch"), with cooked weights converted to what you buy raw.
 
 <details>
 <summary>Exact wiring, drawn from the code</summary>

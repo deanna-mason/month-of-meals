@@ -243,7 +243,7 @@
   }
 
   // a week's cuisine as Review and the fridge page both show it: 'middle-eastern' -> 'Middle Eastern'
-  const themeName = t => String(t ?? '').trim().split(/[-\s]+/).filter(Boolean).map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
+  const themeName = t => String(t ?? '').trim().split(/[-_\s]+/).filter(Boolean).map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
 
   const api = { displayTitle, cleanTitle, shortTitle, themeName };
   if (typeof module === 'object' && module.exports) module.exports = api;

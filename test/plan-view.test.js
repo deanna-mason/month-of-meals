@@ -219,6 +219,7 @@ test('daysText and slotHeading match the printed cards ("Dinner · Mon and Tue")
 test('themesLine: the week\'s cuisines, capitalized, null themes skipped, each once', () => {
   assert.equal(pv.themesLine(month.plan.weeks[0]), 'Mediterranean · Mexican · Japanese · Indian');
   assert.equal(pv.themesLine({ themes: ['thai', null, 'thai', 'middle-eastern'] }), 'Thai · Middle Eastern');
+  assert.equal(pv.themesLine({ themes: ['middle_eastern', 'Middle Eastern'] }), 'Middle Eastern'); // the model sometimes writes ids with _
   assert.equal(pv.themesLine({ themes: [null] }), '');
   assert.equal(pv.themesLine(null), '');
 });

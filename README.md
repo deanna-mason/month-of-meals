@@ -150,7 +150,7 @@ I build by directing AI coding agents (Claude Code), with the same steps every t
 
 **My part and Claude's.** I decided what to build and why, and Claude Code did most of the coding.
 
-The features came from what went wrong with that October plan. I turned each problem into something the app needed to do: repeat meals, plan around fixed meals like a dinner out, forget a dish with one tap, group prep by station, and buy what keeps on the first shopping trip.
+The features came from what went wrong with that October plan, and I turned each problem into something the app needed to do.
 
 For each feature, I explained the outcome I wanted and my reasoning, and we went back and forth until the design matched it. Claude laid out the options and I chose between them. For example, I chose to rebuild the plan's data into a simpler shape even though it touched about 25 files. I approved each design before any code was written, and I worked through the agent's core (its state, nodes and routing) one piece at a time while Claude explained each change.
 

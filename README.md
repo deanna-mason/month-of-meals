@@ -142,6 +142,8 @@ I build by directing AI coding agents (Claude Code), with the same steps every t
 3. **Build.** Each task was one branch and one pull request, built by a Claude Code agent from a written brief.
 4. **Review and test.** Before a merge, each pull request got an agent code review, a check against the task's contract, and a browser check, and `npm test` had to pass.
 
+**My part and Claude's.** Claude Code wrote most of the code. I spent my own attention on the agent itself. I approved the graph's shape before any code was written. Then I worked through its core (the state, the nodes and the routing between them) one piece at a time, with Claude walking me through each change. When new features made the plan's data awkward, I chose to rebuild it into a simpler shape, even though that touched about 25 files. The redesign plan kept agents out of that core, so it stayed the way I meant it to work.
+
 The record: **321 commits and 80 merged pull requests** between October 12 and December 2, 2026. The test suite grew from 561 tests at the start of the redesign to 995 at the end.
 
 ## Running it

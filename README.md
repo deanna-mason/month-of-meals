@@ -141,7 +141,7 @@ graph TD;
 
 ## How I built it with AI agents
 
-I build with Claude Code as a working partner, not with one-shot prompts. The real work happens in the back and forth. Claude lays out options, I choose or ask for something different, and I push back when a result isn't what I meant. Around that, the process stays the same:
+Claude Code and I worked on this together through a lot of back and forth. Claude laid out options, I chose or asked for something different, and I pushed back when a result wasn't what I meant. Each piece went through the same steps:
 
 1. **Spec.** Before code, I worked out design docs with Claude: one for the features (repeating meals, fixed meals, "Didn't like it", printables) and one for the interface redesign, with goals, non-goals and anti-goals. These design docs and plans are kept privately.
 2. **Plan.** Each spec became a written plan of small tasks. The interface redesign plan had 21 tasks, with global rules every task had to follow (for example: no graph-core changes, one primary button per screen, nothing prints without a preview).

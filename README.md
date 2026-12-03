@@ -41,7 +41,7 @@ More screens: [Targets](docs/screenshots/targets.png) · [a detail step](docs/sc
 - **Human in the loop.** `ask_review` and `confirm_sodium` call LangGraph's `interrupt()`. A checkpointer keeps each plan's state by id, so you can leave mid-plan and the review waits for you. Your reply comes back as a `Command` that resumes the graph.
 - **Two RAG searches.** One over recipes, and one over USDA foods that turns a food name ("deli ham", "1% milk") into a real food with real numbers.
 - **Prep planner.** A second, smaller graph ([`lib/prep/graph.js`](lib/prep/graph.js)) runs in the background while you review. The model batches dishes into sessions on your prep days, and each session's prep sheet is grouped by station (grill, oven, stovetop, counter); code checks every batch (cooked before it's eaten, keeps until it's eaten, fits the oven, fits your time) and the model fixes what fails.
-- **Shopping list.** Storage times from USDA FoodKeeper decide whether a food is bought once or fresh each week, so what keeps goes on the first trip and later trips are short. Amounts are in store units ("3 breasts", "1 bunch"), with cooked weights converted to what you buy raw.
+- **Shopping list.** Storage times from USDA FoodKeeper decide whether a food is bought once or fresh each week, so what keeps goes on the first trip and later trips are shorter. Amounts are in store units ("3 breasts", "1 bunch"), with cooked weights converted to what you buy raw.
 
 <details>
 <summary>Exact wiring, drawn from the code</summary>

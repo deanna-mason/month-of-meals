@@ -4,7 +4,7 @@
 
 ![Month of Meals: the first screen asks for two numbers, daily calories and protein](docs/landing.jpg)
 
-Planning a month of meals that hits your calories and protein, with make-ahead prep and one shopping list, takes hours by hand. I know because I did it by hand first. Month of Meals hands that job to a LangGraph agent: it builds a plan of one to four weeks, reviews it with you a week at a time, batches the cooking into your prep days, and writes the shopping list in store amounts.
+Planning a month of meals that hits your calories and protein, with make-ahead prep and one shopping list, takes hours by hand. I've done it. Month of Meals hands that job to a LangGraph agent. It builds a plan of one to four weeks and reviews it with you a week at a time. It batches the cooking into your prep days, grouped by station (grill, oven, stovetop, counter). It also plans around how long food keeps: nothing is cooked further ahead than it lasts, so fish gets cooked close to when you eat it. The shopping list buys what keeps on the first trip, so later trips are short.
 
 I built it alone, front end to back end, during my M.S. in Software Development at Utah Tech University.
 
@@ -22,11 +22,9 @@ There is no public demo yet. You can run the whole interface locally with a fake
 4. **Review.** One week at a time, as a grid of days and meals. Open a meal to see the recipe and **Also good** alternatives, swap it, mark it **Didn't like it** (it never plans that dish again), or ask for a change in your own words ("something lighter for Wed lunch").
 5. **Print.** A fridge page per week, recipe cards with amounts for the whole batch, prep sheets, and the shopping list. Everything goes through an on-screen preview first.
 
-| Review a week, with the dish panel | A fridge page |
-|---|---|
-| ![Reviewing a week, with the dish panel open](docs/screenshots/review.png) | ![A printed fridge page](docs/screenshots/fridge.png) |
+![Reviewing a week: one dinner is open, and hovering over its dish drawing spreads out the ingredients](docs/screenshots/review-hover.jpg)
 
-More screens: [Targets](docs/screenshots/targets.png) · [a detail step](docs/screenshots/details.png) · [Build](docs/screenshots/build.png) · [Print](docs/screenshots/print.png)
+More screens: [Targets](docs/screenshots/targets.png) · [a detail step](docs/screenshots/details.png) · [Build](docs/screenshots/build.png) · [Review](docs/screenshots/review.png) · [Print](docs/screenshots/print.png) · [a fridge page](docs/screenshots/fridge.png)
 
 ## How it works
 
@@ -142,7 +140,15 @@ I build by directing AI coding agents (Claude Code), with the same steps every t
 3. **Build.** Each task was one branch and one pull request, built by a Claude Code agent from a written brief.
 4. **Review and test.** Before a merge, each pull request got an agent code review, a check against the task's contract, and a browser check, and `npm test` had to pass.
 
-**My part and Claude's.** Claude Code wrote most of the code. I spent my own attention on the agent itself. I approved the graph's shape before any code was written. Then I worked through its core (the state, the nodes and the routing between them) one piece at a time, with Claude walking me through each change. When new features made the plan's data awkward, I chose to rebuild it into a simpler shape, even though that touched about 25 files. The redesign plan kept agents out of that core, so it stayed the way I meant it to work.
+**My part and Claude's.** I decided what to build and why, and Claude Code did most of the coding.
+- **Where the features came from.** The features came from my own October menu redo, where I planned a month of meals by hand and saw what made it hard to stick with. I turned that into what the app had to do:
+  - meals that repeat
+  - fixed meals like a dinner out
+  - one tap for "didn't like it"
+  - prep grouped by station
+  - a shopping list that front-loads the first trip
+- **Designing with Claude.** For each feature I explained the outcome I wanted and the reasoning behind it, and we went back and forth until the design matched. Claude laid out options and I chose between them. For example, I chose to rebuild the plan's data into a simpler shape even though that touched about 25 files. I approved each design before any code was written.
+- **The agent's core.** I worked through it (the state, the nodes and the routing between them) one piece at a time, with Claude walking me through each change.
 
 The record: **321 commits and 80 merged pull requests** between October 12 and December 2, 2026. The test suite grew from 561 tests at the start of the redesign to 995 at the end.
 

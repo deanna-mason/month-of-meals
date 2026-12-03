@@ -14,6 +14,10 @@ I built it alone, front end to back end, during my M.S. in Software Development 
 
 There is no public demo yet. You can run the whole interface locally with a fake planner in one command (see [Running it](#running-it)).
 
+## Why I built it
+
+Three things went into this project. One was a month of meals I once planned by hand in a spreadsheet. Another was what I learned years ago when a dietitian planned my meals. The last was a month of meals I asked Claude to plan for me in October 2026. That plan hit the numbers on paper, but much of it was awkward to live with: clumsy prep, messy shopping lists and odd portion sizes. To reach one day's numbers, it even added extra milk to an overnight oats recipe, and the oats came out thin and gross. I was surprised that a general chatbot couldn't give me a plan I'd actually use, so I built one that could. That's why Month of Meals reaches your targets by changing portions and pairings, never by changing what's in a recipe.
+
 ## What it does
 
 1. **Targets.** You type your daily calories and protein, or let it work them out from your age, height, weight, activity and goal.
@@ -142,7 +146,7 @@ I build by directing AI coding agents (Claude Code), with the same steps every t
 
 **My part and Claude's.** I decided what to build and why, and Claude Code did most of the coding.
 
-The features came from my own October menu redo, when I planned a month of meals by hand and saw what made it hard to stick with. I turned that experience into what the app needed to do: repeat meals, plan around fixed meals like a dinner out, forget a dish with one tap, group prep by station, and buy what keeps on the first shopping trip.
+The features came from what went wrong with that October plan. I turned each problem into something the app needed to do: repeat meals, plan around fixed meals like a dinner out, forget a dish with one tap, group prep by station, and buy what keeps on the first shopping trip.
 
 For each feature, I explained the outcome I wanted and my reasoning, and we went back and forth until the design matched it. Claude laid out the options and I chose between them. For example, I chose to rebuild the plan's data into a simpler shape even though it touched about 25 files. I approved each design before any code was written, and I worked through the agent's core (its state, nodes and routing) one piece at a time while Claude explained each change.
 

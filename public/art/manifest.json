@@ -1,0 +1,3164 @@
+{
+ "dishes": [
+  {
+   "name": "apple-peanut-butter",
+   "file": "/art/dishes/apple-peanut-butter.webp",
+   "padBottom": 0.242,
+   "padTop": 0.242,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "avocado-toast",
+   "file": "/art/dishes/avocado-toast.webp",
+   "padBottom": 0.238,
+   "padTop": 0.238,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "bagel-cream-cheese",
+   "file": "/art/dishes/bagel-cream-cheese.webp",
+   "padBottom": 0.204,
+   "padTop": 0.2,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "bowl-empty",
+   "file": "/art/dishes/bowl-empty.webp",
+   "padBottom": 0.146,
+   "padTop": 0.146,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "breakfast-burrito",
+   "file": "/art/dishes/breakfast-burrito.webp",
+   "padBottom": 0.225,
+   "padTop": 0.225,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "breakfast-sandwich",
+   "file": "/art/dishes/breakfast-sandwich.webp",
+   "padBottom": 0.171,
+   "padTop": 0.171,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "buddha-bowl",
+   "file": "/art/dishes/buddha-bowl.webp",
+   "padBottom": 0.146,
+   "padTop": 0.146,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "burger",
+   "file": "/art/dishes/burger.webp",
+   "padBottom": 0.008,
+   "padTop": 0.179,
+   "foodWidth": 0.983
+  },
+  {
+   "name": "burrito-bowl",
+   "file": "/art/dishes/burrito-bowl.webp",
+   "padBottom": 0.183,
+   "padTop": 0.183,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "cereal-and-milk",
+   "file": "/art/dishes/cereal-and-milk.webp",
+   "padBottom": 0.183,
+   "padTop": 0.183,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "chia-pudding",
+   "file": "/art/dishes/chia-pudding.webp",
+   "padBottom": 0.058,
+   "padTop": 0.058,
+   "foodWidth": 0.675
+  },
+  {
+   "name": "chicken-and-veg-plate",
+   "file": "/art/dishes/chicken-and-veg-plate.webp",
+   "padBottom": 0.254,
+   "padTop": 0.254,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "chicken-caesar",
+   "file": "/art/dishes/chicken-caesar.webp",
+   "padBottom": 0.204,
+   "padTop": 0.204,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "chicken-fried-rice",
+   "file": "/art/dishes/chicken-fried-rice.webp",
+   "padBottom": 0.171,
+   "padTop": 0.171,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "chicken-quesadilla",
+   "file": "/art/dishes/chicken-quesadilla.webp",
+   "padBottom": 0.25,
+   "padTop": 0.246,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "chicken-skewers",
+   "file": "/art/dishes/chicken-skewers.webp",
+   "padBottom": 0.258,
+   "padTop": 0.254,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "chicken-stir-fry",
+   "file": "/art/dishes/chicken-stir-fry.webp",
+   "padBottom": 0.25,
+   "padTop": 0.25,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "chicken-sweet-potato",
+   "file": "/art/dishes/chicken-sweet-potato.webp",
+   "padBottom": 0.246,
+   "padTop": 0.246,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "chili-bowl",
+   "file": "/art/dishes/chili-bowl.webp",
+   "padBottom": 0.175,
+   "padTop": 0.175,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "cottage-cheese-berries",
+   "file": "/art/dishes/cottage-cheese-berries.webp",
+   "padBottom": 0.058,
+   "padTop": 0.058,
+   "foodWidth": 0.725
+  },
+  {
+   "name": "curry",
+   "file": "/art/dishes/curry.webp",
+   "padBottom": 0.008,
+   "padTop": 0.292,
+   "foodWidth": 0.983
+  },
+  {
+   "name": "egg-muffins",
+   "file": "/art/dishes/egg-muffins.webp",
+   "padBottom": 0.179,
+   "padTop": 0.179,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "eggs",
+   "file": "/art/dishes/eggs.webp",
+   "padBottom": 0.008,
+   "padTop": 0.408,
+   "foodWidth": 0.983
+  },
+  {
+   "name": "eggs-and-toast",
+   "file": "/art/dishes/eggs-and-toast.webp",
+   "padBottom": 0.267,
+   "padTop": 0.267,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "flatbread",
+   "file": "/art/dishes/flatbread.webp",
+   "padBottom": 0.008,
+   "padTop": 0.354,
+   "foodWidth": 0.983
+  },
+  {
+   "name": "french-toast",
+   "file": "/art/dishes/french-toast.webp",
+   "padBottom": 0.167,
+   "padTop": 0.167,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "grain-bowl",
+   "file": "/art/dishes/grain-bowl.webp",
+   "padBottom": 0.008,
+   "padTop": 0.267,
+   "foodWidth": 0.983
+  },
+  {
+   "name": "granola-bowl",
+   "file": "/art/dishes/granola-bowl.webp",
+   "padBottom": 0.158,
+   "padTop": 0.158,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "green-smoothie",
+   "file": "/art/dishes/green-smoothie.webp",
+   "padBottom": 0.058,
+   "padTop": 0.058,
+   "foodWidth": 0.5
+  },
+  {
+   "name": "grilled-chicken-plate",
+   "file": "/art/dishes/grilled-chicken-plate.webp",
+   "padBottom": 0.246,
+   "padTop": 0.242,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "hard-boiled-eggs",
+   "file": "/art/dishes/hard-boiled-eggs.webp",
+   "padBottom": 0.221,
+   "padTop": 0.221,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "hummus-veggies",
+   "file": "/art/dishes/hummus-veggies.webp",
+   "padBottom": 0.258,
+   "padTop": 0.254,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "lentil-bowl",
+   "file": "/art/dishes/lentil-bowl.webp",
+   "padBottom": 0.183,
+   "padTop": 0.183,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "mediterranean-bowl",
+   "file": "/art/dishes/mediterranean-bowl.webp",
+   "padBottom": 0.192,
+   "padTop": 0.192,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "noodles",
+   "file": "/art/dishes/noodles.webp",
+   "padBottom": 0.008,
+   "padTop": 0.217,
+   "foodWidth": 0.983
+  },
+  {
+   "name": "oatmeal",
+   "file": "/art/dishes/oatmeal.webp",
+   "padBottom": 0.008,
+   "padTop": 0.267,
+   "foodWidth": 0.983
+  },
+  {
+   "name": "omelet",
+   "file": "/art/dishes/omelet.webp",
+   "padBottom": 0.258,
+   "padTop": 0.258,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "overnight-oats",
+   "file": "/art/dishes/overnight-oats.webp",
+   "padBottom": 0.058,
+   "padTop": 0.058,
+   "foodWidth": 0.55
+  },
+  {
+   "name": "pancakes",
+   "file": "/art/dishes/pancakes.webp",
+   "padBottom": 0.158,
+   "padTop": 0.158,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "parfait",
+   "file": "/art/dishes/parfait.webp",
+   "padBottom": 0.008,
+   "padTop": 0.008,
+   "foodWidth": 0.75
+  },
+  {
+   "name": "pasta",
+   "file": "/art/dishes/pasta.webp",
+   "padBottom": 0.008,
+   "padTop": 0.396,
+   "foodWidth": 0.983
+  },
+  {
+   "name": "peanut-butter-toast",
+   "file": "/art/dishes/peanut-butter-toast.webp",
+   "padBottom": 0.213,
+   "padTop": 0.213,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "plate",
+   "file": "/art/dishes/plate.webp",
+   "padBottom": 0.008,
+   "padTop": 0.35,
+   "foodWidth": 0.983
+  },
+  {
+   "name": "plate-empty",
+   "file": "/art/dishes/plate-empty.webp",
+   "padBottom": 0.125,
+   "padTop": 0.125,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "poke-bowl",
+   "file": "/art/dishes/poke-bowl.webp",
+   "padBottom": 0.163,
+   "padTop": 0.163,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "protein-bar",
+   "file": "/art/dishes/protein-bar.webp",
+   "padBottom": 0.196,
+   "padTop": 0.196,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "ramen-bowl",
+   "file": "/art/dishes/ramen-bowl.webp",
+   "padBottom": 0.154,
+   "padTop": 0.154,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "rice-and-beans",
+   "file": "/art/dishes/rice-and-beans.webp",
+   "padBottom": 0.271,
+   "padTop": 0.271,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "roast-chicken-thighs",
+   "file": "/art/dishes/roast-chicken-thighs.webp",
+   "padBottom": 0.242,
+   "padTop": 0.242,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "salad",
+   "file": "/art/dishes/salad.webp",
+   "padBottom": 0.008,
+   "padTop": 0.192,
+   "foodWidth": 0.983
+  },
+  {
+   "name": "salmon",
+   "file": "/art/dishes/salmon.webp",
+   "padBottom": 0.008,
+   "padTop": 0.404,
+   "foodWidth": 0.983
+  },
+  {
+   "name": "salmon-potatoes-asparagus",
+   "file": "/art/dishes/salmon-potatoes-asparagus.webp",
+   "padBottom": 0.275,
+   "padTop": 0.279,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "salmon-rice-broccoli",
+   "file": "/art/dishes/salmon-rice-broccoli.webp",
+   "padBottom": 0.254,
+   "padTop": 0.254,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "salmon-salad",
+   "file": "/art/dishes/salmon-salad.webp",
+   "padBottom": 0.242,
+   "padTop": 0.242,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "sandwich",
+   "file": "/art/dishes/sandwich.webp",
+   "padBottom": 0.2,
+   "padTop": 0.2,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "scrambled-eggs",
+   "file": "/art/dishes/scrambled-eggs.webp",
+   "padBottom": 0.242,
+   "padTop": 0.242,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "sheet-pan",
+   "file": "/art/dishes/sheet-pan.webp",
+   "padBottom": 0.008,
+   "padTop": 0.358,
+   "foodWidth": 0.983
+  },
+  {
+   "name": "smoked-salmon-bagel",
+   "file": "/art/dishes/smoked-salmon-bagel.webp",
+   "padBottom": 0.15,
+   "padTop": 0.15,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "smoothie",
+   "file": "/art/dishes/smoothie.webp",
+   "padBottom": 0.058,
+   "padTop": 0.058,
+   "foodWidth": 0.433
+  },
+  {
+   "name": "smoothie-bowl",
+   "file": "/art/dishes/smoothie-bowl.webp",
+   "padBottom": 0.142,
+   "padTop": 0.142,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "snack",
+   "file": "/art/dishes/snack.webp",
+   "padBottom": 0.008,
+   "padTop": 0.413,
+   "foodWidth": 0.983
+  },
+  {
+   "name": "snack-board",
+   "file": "/art/dishes/snack-board.webp",
+   "padBottom": 0.217,
+   "padTop": 0.217,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "soup",
+   "file": "/art/dishes/soup.webp",
+   "padBottom": 0.008,
+   "padTop": 0.271,
+   "foodWidth": 0.983
+  },
+  {
+   "name": "stir-fry-rice",
+   "file": "/art/dishes/stir-fry-rice.webp",
+   "padBottom": 0.188,
+   "padTop": 0.188,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "string-cheese-fruit",
+   "file": "/art/dishes/string-cheese-fruit.webp",
+   "padBottom": 0.204,
+   "padTop": 0.204,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "tacos",
+   "file": "/art/dishes/tacos.webp",
+   "padBottom": 0.008,
+   "padTop": 0.396,
+   "foodWidth": 0.983
+  },
+  {
+   "name": "teriyaki-salmon-bowl",
+   "file": "/art/dishes/teriyaki-salmon-bowl.webp",
+   "padBottom": 0.175,
+   "padTop": 0.175,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "tofu-bowl",
+   "file": "/art/dishes/tofu-bowl.webp",
+   "padBottom": 0.167,
+   "padTop": 0.167,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "waffles",
+   "file": "/art/dishes/waffles.webp",
+   "padBottom": 0.258,
+   "padTop": 0.258,
+   "foodWidth": 0.883
+  },
+  {
+   "name": "wrap",
+   "file": "/art/dishes/wrap.webp",
+   "padBottom": 0.008,
+   "padTop": 0.154,
+   "foodWidth": 0.983
+  },
+  {
+   "name": "yogurt-bowl",
+   "file": "/art/dishes/yogurt-bowl.webp",
+   "padBottom": 0.158,
+   "padTop": 0.158,
+   "foodWidth": 0.883
+  }
+ ],
+ "ingredients": [
+  {
+   "name": "almonds",
+   "file": "/art/ingredients/almonds.webp",
+   "words": [
+    "almond",
+    "almond sliver",
+    "almond slivers",
+    "almonds",
+    "sliced almond",
+    "sliced almonds"
+   ],
+   "padBottom": 0.263,
+   "padTop": 0.256,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "anchovies",
+   "file": "/art/ingredients/anchovies.webp",
+   "words": [
+    "anchovies",
+    "anchovy",
+    "anchovy fillet",
+    "anchovy fillets"
+   ],
+   "padBottom": 0.163,
+   "padTop": 0.163,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "apple",
+   "file": "/art/ingredients/apple.webp",
+   "words": [
+    "apple",
+    "apple slice",
+    "apple slices",
+    "apples"
+   ],
+   "padBottom": 0.056,
+   "padTop": 0.056,
+   "foodWidth": 0.794
+  },
+  {
+   "name": "artichokes",
+   "file": "/art/ingredients/artichokes.webp",
+   "words": [
+    "artichoke",
+    "artichoke heart",
+    "artichoke hearts",
+    "artichokes"
+   ],
+   "padBottom": 0.056,
+   "padTop": 0.056,
+   "foodWidth": 0.75
+  },
+  {
+   "name": "arugula",
+   "file": "/art/ingredients/arugula.webp",
+   "words": [
+    "arugula",
+    "arugulas",
+    "rocket",
+    "rockets"
+   ],
+   "padBottom": 0.15,
+   "padTop": 0.15,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "asparagus",
+   "file": "/art/ingredients/asparagus.webp",
+   "words": [
+    "asparagus",
+    "asparaguses"
+   ],
+   "padBottom": 0.219,
+   "padTop": 0.219,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "avocado",
+   "file": "/art/ingredients/avocado.webp",
+   "words": [
+    "avocado",
+    "avocadoes",
+    "avocados",
+    "guacamole",
+    "guacamoles"
+   ],
+   "padBottom": 0.119,
+   "padTop": 0.113,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "baby-carrots",
+   "file": "/art/ingredients/baby-carrots.webp",
+   "words": [
+    "baby carrot",
+    "baby carrots",
+    "carrot",
+    "carrot stick",
+    "carrot sticks",
+    "carrots",
+    "shredded carrot",
+    "shredded carrots"
+   ],
+   "padBottom": 0.244,
+   "padTop": 0.244,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "bacon",
+   "file": "/art/ingredients/bacon.webp",
+   "words": [
+    "bacon",
+    "bacons",
+    "pancetta",
+    "pancettas"
+   ],
+   "padBottom": 0.219,
+   "padTop": 0.219,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "basil",
+   "file": "/art/ingredients/basil.webp",
+   "words": [
+    "basil",
+    "basils",
+    "fresh basil",
+    "fresh basils"
+   ],
+   "padBottom": 0.094,
+   "padTop": 0.094,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "beer",
+   "file": "/art/ingredients/beer.webp",
+   "words": [
+    "ale",
+    "ales",
+    "beer",
+    "beers",
+    "lager",
+    "lagers",
+    "stout",
+    "stouts"
+   ],
+   "padBottom": 0.056,
+   "padTop": 0.056,
+   "foodWidth": 0.263
+  },
+  {
+   "name": "beets",
+   "file": "/art/ingredients/beets.webp",
+   "words": [
+    "beet",
+    "beetroot",
+    "beetroots",
+    "beets"
+   ],
+   "padBottom": 0.056,
+   "padTop": 0.056,
+   "foodWidth": 0.85
+  },
+  {
+   "name": "bell-pepper",
+   "file": "/art/ingredients/bell-pepper.webp",
+   "words": [
+    "bell pepper",
+    "bell peppers",
+    "capsicum",
+    "capsicums",
+    "green pepper",
+    "green peppers",
+    "orange pepper",
+    "orange peppers",
+    "pepper+sweet",
+    "pepper+sweets",
+    "peppers+sweet",
+    "peppers+sweets",
+    "red pepper",
+    "red peppers",
+    "roasted red pepper",
+    "roasted red peppers",
+    "sweet pepper",
+    "sweet peppers",
+    "yellow pepper",
+    "yellow peppers"
+   ],
+   "padBottom": 0.194,
+   "padTop": 0.188,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "berries",
+   "file": "/art/ingredients/berries.webp",
+   "words": [
+    "berries",
+    "berry",
+    "blackberries",
+    "blackberry",
+    "cranberries",
+    "cranberry",
+    "mixed berries",
+    "mixed berry",
+    "raspberries",
+    "raspberry"
+   ],
+   "padBottom": 0.244,
+   "padTop": 0.244,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "black-beans",
+   "file": "/art/ingredients/black-beans.webp",
+   "words": [
+    "bean+black",
+    "bean+blacks",
+    "beans+black",
+    "beans+blacks",
+    "black bean",
+    "black beans"
+   ],
+   "padBottom": 0.25,
+   "padTop": 0.25,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "black-eyed-peas",
+   "file": "/art/ingredients/black-eyed-peas.webp",
+   "words": [
+    "black eyed pea",
+    "black eyed peas",
+    "cowpea",
+    "cowpeas"
+   ],
+   "padBottom": 0.275,
+   "padTop": 0.275,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "blueberries",
+   "file": "/art/ingredients/blueberries.webp",
+   "words": [
+    "blueberries",
+    "blueberry"
+   ],
+   "padBottom": 0.206,
+   "padTop": 0.206,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "bread",
+   "file": "/art/ingredients/bread.webp",
+   "words": [
+    "bagel",
+    "bagels",
+    "baguette",
+    "baguettes",
+    "bread",
+    "breads",
+    "english muffin",
+    "english muffins",
+    "pita",
+    "pitas",
+    "sandwich bread",
+    "sandwich breads",
+    "sourdough",
+    "sourdoughs",
+    "toast",
+    "toasts"
+   ],
+   "padBottom": 0.175,
+   "padTop": 0.175,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "bread-crumbs",
+   "file": "/art/ingredients/bread-crumbs.webp",
+   "words": [
+    "bread crumb",
+    "bread crumbs",
+    "breadcrumb",
+    "breadcrumbs",
+    "panko",
+    "pankoes",
+    "pankos"
+   ],
+   "padBottom": 0.231,
+   "padTop": 0.231,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "broccoli",
+   "file": "/art/ingredients/broccoli.webp",
+   "words": [
+    "broccoli",
+    "broccolini",
+    "broccolinis",
+    "broccolis"
+   ],
+   "padBottom": 0.056,
+   "padTop": 0.056,
+   "foodWidth": 0.825
+  },
+  {
+   "name": "broth",
+   "file": "/art/ingredients/broth.webp",
+   "words": [
+    "beef broth",
+    "beef broths",
+    "beef stock",
+    "beef stocks",
+    "bouillon",
+    "bouillons",
+    "broth",
+    "broths",
+    "chicken broth",
+    "chicken broths",
+    "chicken stock",
+    "chicken stocks",
+    "stock",
+    "stocks",
+    "vegetable broth",
+    "vegetable broths",
+    "vegetable stock",
+    "vegetable stocks"
+   ],
+   "padBottom": 0.056,
+   "padTop": 0.056,
+   "foodWidth": 0.475
+  },
+  {
+   "name": "brown-rice",
+   "file": "/art/ingredients/brown-rice.webp",
+   "words": [
+    "brown rice",
+    "brown rices",
+    "wild rice",
+    "wild rices"
+   ],
+   "padBottom": 0.263,
+   "padTop": 0.263,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "brown-sugar",
+   "file": "/art/ingredients/brown-sugar.webp",
+   "words": [
+    "brown sugar",
+    "brown sugars",
+    "dark brown sugar",
+    "dark brown sugars",
+    "light brown sugar",
+    "light brown sugars"
+   ],
+   "padBottom": 0.25,
+   "padTop": 0.244,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "buckwheat",
+   "file": "/art/ingredients/buckwheat.webp",
+   "words": [
+    "buckwheat",
+    "buckwheats",
+    "kasha",
+    "kashas"
+   ],
+   "padBottom": 0.25,
+   "padTop": 0.25,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "buns",
+   "file": "/art/ingredients/buns.webp",
+   "words": [
+    "brioche",
+    "brioches",
+    "bun",
+    "buns",
+    "burger bun",
+    "burger buns",
+    "dinner roll",
+    "dinner rolls",
+    "hamburger bun",
+    "hamburger buns",
+    "hot dog bun",
+    "hot dog buns"
+   ],
+   "padBottom": 0.275,
+   "padTop": 0.275,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "butter",
+   "file": "/art/ingredients/butter.webp",
+   "words": [
+    "butter",
+    "butters",
+    "ghee",
+    "ghees",
+    "margarine",
+    "margarines",
+    "salted butter",
+    "salted butters",
+    "unsalted butter",
+    "unsalted butters"
+   ],
+   "padBottom": 0.213,
+   "padTop": 0.213,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "buttermilk",
+   "file": "/art/ingredients/buttermilk.webp",
+   "words": [
+    "buttermilk",
+    "buttermilks"
+   ],
+   "padBottom": 0.056,
+   "padTop": 0.056,
+   "foodWidth": 0.588
+  },
+  {
+   "name": "butternut-squash",
+   "file": "/art/ingredients/butternut-squash.webp",
+   "words": [
+    "acorn squash",
+    "acorn squashes",
+    "butternut",
+    "butternut squash",
+    "butternut squashes",
+    "butternuts",
+    "kabocha",
+    "kabochas",
+    "pumpkin",
+    "pumpkins",
+    "squash+butternut",
+    "squash+butternuts",
+    "squashes+butternut",
+    "squashes+butternuts",
+    "winter squash",
+    "winter squashes"
+   ],
+   "padBottom": 0.056,
+   "padTop": 0.056,
+   "foodWidth": 0.788
+  },
+  {
+   "name": "cabbage",
+   "file": "/art/ingredients/cabbage.webp",
+   "words": [
+    "cabbage",
+    "cabbages",
+    "coleslaw mix",
+    "coleslaw mixes",
+    "napa cabbage",
+    "napa cabbages",
+    "red cabbage",
+    "red cabbages"
+   ],
+   "padBottom": 0.131,
+   "padTop": 0.131,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "capers",
+   "file": "/art/ingredients/capers.webp",
+   "words": [
+    "caper",
+    "capers"
+   ],
+   "padBottom": 0.056,
+   "padTop": 0.056,
+   "foodWidth": 0.575
+  },
+  {
+   "name": "celery",
+   "file": "/art/ingredients/celery.webp",
+   "words": [
+    "celeries",
+    "celery",
+    "celery rib",
+    "celery ribs",
+    "celery stalk",
+    "celery stalks"
+   ],
+   "padBottom": 0.056,
+   "padTop": 0.056,
+   "foodWidth": 0.625
+  },
+  {
+   "name": "cheddar",
+   "file": "/art/ingredients/cheddar.webp",
+   "words": [
+    "cheddar",
+    "cheddars",
+    "cheese+cheddar",
+    "cheese+cheddars",
+    "cheeses+cheddar",
+    "cheeses+cheddars",
+    "sharp cheddar",
+    "sharp cheddars"
+   ],
+   "padBottom": 0.138,
+   "padTop": 0.138,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "chicken",
+   "file": "/art/ingredients/chicken.webp",
+   "words": [
+    "chicken",
+    "chicken drumstick",
+    "chicken drumsticks",
+    "chicken leg",
+    "chicken legs",
+    "chicken piece",
+    "chicken pieces",
+    "chicken wing",
+    "chicken wings",
+    "chicken+drumstick",
+    "chicken+drumsticks",
+    "chickens",
+    "chickens+drumstick",
+    "chickens+drumsticks",
+    "ground chicken",
+    "ground chickens"
+   ],
+   "padBottom": 0.244,
+   "padTop": 0.244,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "chicken-breast",
+   "file": "/art/ingredients/chicken-breast.webp",
+   "words": [
+    "chicken breast",
+    "chicken breasts",
+    "chicken+breast",
+    "chicken+breasts",
+    "chickens+breast",
+    "chickens+breasts"
+   ],
+   "padBottom": 0.213,
+   "padTop": 0.213,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "chicken-tenderloins",
+   "file": "/art/ingredients/chicken-tenderloins.webp",
+   "words": [
+    "chicken tender",
+    "chicken tenderloin",
+    "chicken tenderloins",
+    "chicken tenders",
+    "chicken+tenderloin",
+    "chicken+tenderloins",
+    "chickens+tenderloin",
+    "chickens+tenderloins"
+   ],
+   "padBottom": 0.25,
+   "padTop": 0.25,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "chicken-thighs",
+   "file": "/art/ingredients/chicken-thighs.webp",
+   "words": [
+    "chicken thigh",
+    "chicken thighs",
+    "chicken+thigh",
+    "chicken+thighs",
+    "chickens+thigh",
+    "chickens+thighs"
+   ],
+   "padBottom": 0.225,
+   "padTop": 0.225,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "chickpeas",
+   "file": "/art/ingredients/chickpeas.webp",
+   "words": [
+    "bean+garbanzo",
+    "bean+garbanzoes",
+    "bean+garbanzos",
+    "beans+garbanzo",
+    "beans+garbanzoes",
+    "beans+garbanzos",
+    "chickpea",
+    "chickpeas",
+    "garbanzo",
+    "garbanzo bean",
+    "garbanzo beans",
+    "garbanzoes",
+    "garbanzos"
+   ],
+   "padBottom": 0.256,
+   "padTop": 0.256,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "chili-peppers",
+   "file": "/art/ingredients/chili-peppers.webp",
+   "words": [
+    "chile",
+    "chile pepper",
+    "chile peppers",
+    "chiles",
+    "chili pepper",
+    "chili peppers",
+    "chilies",
+    "chily",
+    "fresno chili",
+    "fresno chilis",
+    "green chili",
+    "green chilis",
+    "red chili",
+    "red chilis",
+    "serrano",
+    "serranoes",
+    "serranos",
+    "thai chili",
+    "thai chilis"
+   ],
+   "padBottom": 0.156,
+   "padTop": 0.163,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "chives",
+   "file": "/art/ingredients/chives.webp",
+   "words": [
+    "chive",
+    "chives",
+    "fresh chive",
+    "fresh chives"
+   ],
+   "padBottom": 0.169,
+   "padTop": 0.169,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "cilantro",
+   "file": "/art/ingredients/cilantro.webp",
+   "words": [
+    "cilantro",
+    "cilantroes",
+    "cilantros",
+    "coriander leave",
+    "coriander leaves",
+    "fresh coriander",
+    "fresh corianders"
+   ],
+   "padBottom": 0.056,
+   "padTop": 0.056,
+   "foodWidth": 0.825
+  },
+  {
+   "name": "coconut-milk",
+   "file": "/art/ingredients/coconut-milk.webp",
+   "words": [
+    "coconut cream",
+    "coconut creams",
+    "coconut milk",
+    "coconut milks"
+   ],
+   "padBottom": 0.056,
+   "padTop": 0.056,
+   "foodWidth": 0.6
+  },
+  {
+   "name": "cooking-wine",
+   "file": "/art/ingredients/cooking-wine.webp",
+   "words": [
+    "cooking wine",
+    "cooking wines",
+    "dry white wine",
+    "dry white wines",
+    "marsala",
+    "marsalas",
+    "rice wine",
+    "rice wines",
+    "sake",
+    "sakes",
+    "shaoxing",
+    "shaoxings",
+    "sherries",
+    "sherry",
+    "vermouth",
+    "vermouths",
+    "white wine",
+    "white wines",
+    "wine",
+    "wines"
+   ],
+   "padBottom": 0.056,
+   "padTop": 0.056,
+   "foodWidth": 0.238
+  },
+  {
+   "name": "corn",
+   "file": "/art/ingredients/corn.webp",
+   "words": [
+    "corn",
+    "corn kernel",
+    "corn kernels",
+    "corn on the cob",
+    "corn on the cobs",
+    "corns",
+    "sweet corn",
+    "sweet corns"
+   ],
+   "padBottom": 0.056,
+   "padTop": 0.056,
+   "foodWidth": 0.813
+  },
+  {
+   "name": "corn-tortillas",
+   "file": "/art/ingredients/corn-tortillas.webp",
+   "words": [
+    "corn tortilla",
+    "corn tortillas",
+    "tortilla+corn",
+    "tortilla+corns",
+    "tortillas+corn",
+    "tortillas+corns"
+   ],
+   "padBottom": 0.206,
+   "padTop": 0.206,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "cornmeal",
+   "file": "/art/ingredients/cornmeal.webp",
+   "words": [
+    "corn meal",
+    "corn meals",
+    "cornmeal",
+    "cornmeals",
+    "polenta",
+    "polentas"
+   ],
+   "padBottom": 0.256,
+   "padTop": 0.25,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "cornstarch",
+   "file": "/art/ingredients/cornstarch.webp",
+   "words": [
+    "corn starch",
+    "corn starches",
+    "cornstarch",
+    "cornstarches"
+   ],
+   "padBottom": 0.056,
+   "padTop": 0.056,
+   "foodWidth": 0.725
+  },
+  {
+   "name": "cotija",
+   "file": "/art/ingredients/cotija.webp",
+   "words": [
+    "cotija",
+    "cotijas"
+   ],
+   "padBottom": 0.156,
+   "padTop": 0.156,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "cottage-cheese",
+   "file": "/art/ingredients/cottage-cheese.webp",
+   "words": [
+    "cheese+cottage",
+    "cheese+cottages",
+    "cheeses+cottage",
+    "cheeses+cottages",
+    "cottage cheese",
+    "cottage cheeses"
+   ],
+   "padBottom": 0.138,
+   "padTop": 0.138,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "crab",
+   "file": "/art/ingredients/crab.webp",
+   "words": [
+    "crab",
+    "crab meat",
+    "crab meats",
+    "crabmeat",
+    "crabmeats",
+    "crabs"
+   ],
+   "padBottom": 0.206,
+   "padTop": 0.206,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "cream-cheese",
+   "file": "/art/ingredients/cream-cheese.webp",
+   "words": [
+    "cheese+cream",
+    "cheese+creams",
+    "cheeses+cream",
+    "cheeses+creams",
+    "cream cheese",
+    "cream cheeses",
+    "neufchatel",
+    "neufchatels"
+   ],
+   "padBottom": 0.2,
+   "padTop": 0.2,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "cucumber",
+   "file": "/art/ingredients/cucumber.webp",
+   "words": [
+    "cucumber",
+    "cucumbers",
+    "english cucumber",
+    "english cucumbers"
+   ],
+   "padBottom": 0.194,
+   "padTop": 0.194,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "dill",
+   "file": "/art/ingredients/dill.webp",
+   "words": [
+    "dill",
+    "dill weed",
+    "dill weeds",
+    "dills",
+    "fresh dill",
+    "fresh dills"
+   ],
+   "padBottom": 0.056,
+   "padTop": 0.056,
+   "foodWidth": 0.725
+  },
+  {
+   "name": "dried-chiles",
+   "file": "/art/ingredients/dried-chiles.webp",
+   "words": [
+    "ancho",
+    "anchoes",
+    "anchos",
+    "chile de arbol",
+    "chile de arbols",
+    "chipotle",
+    "chipotles",
+    "dried chile",
+    "dried chiles",
+    "dried chili",
+    "dried chilis",
+    "guajillo",
+    "guajilloes",
+    "guajillos"
+   ],
+   "padBottom": 0.231,
+   "padTop": 0.225,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "dry-pasta",
+   "file": "/art/ingredients/dry-pasta.webp",
+   "words": [
+    "dry pasta",
+    "dry pastas",
+    "farfalle",
+    "farfalles",
+    "fettuccine",
+    "fettuccines",
+    "fusilli",
+    "fusillis",
+    "lasagna",
+    "lasagnas",
+    "linguine",
+    "linguines",
+    "macaroni",
+    "macaronis",
+    "orzo",
+    "orzoes",
+    "orzos",
+    "pasta",
+    "pastas",
+    "penne",
+    "pennes",
+    "ravioli",
+    "raviolis",
+    "rigatoni",
+    "rigatonis",
+    "rotini",
+    "rotinis",
+    "spaghetti",
+    "spaghettis",
+    "tortellini",
+    "tortellinis",
+    "ziti",
+    "zitis"
+   ],
+   "padBottom": 0.2,
+   "padTop": 0.2,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "edamame",
+   "file": "/art/ingredients/edamame.webp",
+   "words": [
+    "edamame",
+    "edamames"
+   ],
+   "padBottom": 0.194,
+   "padTop": 0.194,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "egg-noodles",
+   "file": "/art/ingredients/egg-noodles.webp",
+   "words": [
+    "egg noodle",
+    "egg noodles",
+    "lo mein",
+    "lo meins",
+    "noodle",
+    "noodles",
+    "ramen",
+    "ramen noodle",
+    "ramen noodles",
+    "ramens",
+    "rice noodle",
+    "rice noodles",
+    "soba",
+    "sobas",
+    "udon",
+    "udons",
+    "vermicelli",
+    "vermicellis"
+   ],
+   "padBottom": 0.169,
+   "padTop": 0.169,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "eggplant",
+   "file": "/art/ingredients/eggplant.webp",
+   "words": [
+    "aubergine",
+    "aubergines",
+    "eggplant",
+    "eggplants"
+   ],
+   "padBottom": 0.056,
+   "padTop": 0.056,
+   "foodWidth": 0.813
+  },
+  {
+   "name": "fennel",
+   "file": "/art/ingredients/fennel.webp",
+   "words": [
+    "fennel",
+    "fennel bulb",
+    "fennel bulbs",
+    "fennels"
+   ],
+   "padBottom": 0.056,
+   "padTop": 0.056,
+   "foodWidth": 0.631
+  },
+  {
+   "name": "feta",
+   "file": "/art/ingredients/feta.webp",
+   "words": [
+    "cheese+feta",
+    "cheese+fetas",
+    "cheeses+feta",
+    "cheeses+fetas",
+    "feta",
+    "feta cheese",
+    "feta cheeses",
+    "fetas"
+   ],
+   "padBottom": 0.231,
+   "padTop": 0.231,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "fish-sauce",
+   "file": "/art/ingredients/fish-sauce.webp",
+   "words": [
+    "fish sauce",
+    "fish sauces"
+   ],
+   "padBottom": 0.056,
+   "padTop": 0.056,
+   "foodWidth": 0.281
+  },
+  {
+   "name": "flour",
+   "file": "/art/ingredients/flour.webp",
+   "words": [
+    "all purpose flour",
+    "all purpose flours",
+    "bread flour",
+    "bread flours",
+    "flour",
+    "flours",
+    "oat flour",
+    "oat flours",
+    "whole wheat flour",
+    "whole wheat flours"
+   ],
+   "padBottom": 0.056,
+   "padTop": 0.056,
+   "foodWidth": 0.85
+  },
+  {
+   "name": "flour-tortillas",
+   "file": "/art/ingredients/flour-tortillas.webp",
+   "words": [
+    "flour tortilla",
+    "flour tortillas",
+    "tortilla",
+    "tortilla+flour",
+    "tortilla+flours",
+    "tortillas",
+    "tortillas+flour",
+    "tortillas+flours",
+    "wrap",
+    "wraps"
+   ],
+   "padBottom": 0.213,
+   "padTop": 0.213,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "garlic",
+   "file": "/art/ingredients/garlic.webp",
+   "words": [
+    "clove garlic",
+    "clove garlics",
+    "cloves garlic",
+    "cloves garlics",
+    "garlic",
+    "garlic clove",
+    "garlic cloves",
+    "garlics",
+    "minced garlic",
+    "minced garlics"
+   ],
+   "padBottom": 0.144,
+   "padTop": 0.138,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "ginger",
+   "file": "/art/ingredients/ginger.webp",
+   "words": [
+    "fresh ginger",
+    "fresh gingers",
+    "ginger",
+    "ginger root",
+    "ginger roots",
+    "gingers"
+   ],
+   "padBottom": 0.144,
+   "padTop": 0.144,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "goat-cheese",
+   "file": "/art/ingredients/goat-cheese.webp",
+   "words": [
+    "cheese+goat",
+    "cheese+goats",
+    "cheeses+goat",
+    "cheeses+goats",
+    "chevre",
+    "chevres",
+    "goat cheese",
+    "goat cheeses"
+   ],
+   "padBottom": 0.194,
+   "padTop": 0.194,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "granola",
+   "file": "/art/ingredients/granola.webp",
+   "words": [
+    "granola",
+    "granolas"
+   ],
+   "padBottom": 0.275,
+   "padTop": 0.275,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "greek-yogurt",
+   "file": "/art/ingredients/greek-yogurt.webp",
+   "words": [
+    "greek style yogurt",
+    "greek style yogurts",
+    "greek yogurt",
+    "greek yogurts",
+    "yogurt+greek",
+    "yogurt+greeks",
+    "yogurts+greek",
+    "yogurts+greeks"
+   ],
+   "padBottom": 0.144,
+   "padTop": 0.144,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "green-beans",
+   "file": "/art/ingredients/green-beans.webp",
+   "words": [
+    "bean+green",
+    "bean+greens",
+    "bean+snap",
+    "bean+snaps",
+    "beans+green",
+    "beans+greens",
+    "beans+snap",
+    "beans+snaps",
+    "green bean",
+    "green beans",
+    "haricots vert",
+    "haricots verts",
+    "string bean",
+    "string beans"
+   ],
+   "padBottom": 0.194,
+   "padTop": 0.194,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "ground-beef",
+   "file": "/art/ingredients/ground-beef.webp",
+   "words": [
+    "beef mince",
+    "beef minces",
+    "beef+ground",
+    "beef+grounds",
+    "beefs+ground",
+    "beefs+grounds",
+    "ground beef",
+    "ground beefs",
+    "ground sirloin",
+    "ground sirloins",
+    "hamburger meat",
+    "hamburger meats"
+   ],
+   "padBottom": 0.244,
+   "padTop": 0.238,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "ground-pork",
+   "file": "/art/ingredients/ground-pork.webp",
+   "words": [
+    "ground pork",
+    "ground porks",
+    "pork mince",
+    "pork minces",
+    "pork+ground",
+    "pork+grounds",
+    "porks+ground",
+    "porks+grounds"
+   ],
+   "padBottom": 0.244,
+   "padTop": 0.244,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "gruyere",
+   "file": "/art/ingredients/gruyere.webp",
+   "words": [
+    "cheese+gruyere",
+    "cheese+gruyeres",
+    "cheeses+gruyere",
+    "cheeses+gruyeres",
+    "comte",
+    "comtes",
+    "gruyere",
+    "gruyeres"
+   ],
+   "padBottom": 0.138,
+   "padTop": 0.138,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "ham",
+   "file": "/art/ingredients/ham.webp",
+   "words": [
+    "ham",
+    "hams",
+    "prosciutto",
+    "prosciuttoes",
+    "prosciuttos"
+   ],
+   "padBottom": 0.244,
+   "padTop": 0.238,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "heavy-cream",
+   "file": "/art/ingredients/heavy-cream.webp",
+   "words": [
+    "cream",
+    "cream+heavies",
+    "cream+heavy",
+    "cream+whipping",
+    "cream+whippings",
+    "creams",
+    "creams+heavies",
+    "creams+heavy",
+    "creams+whipping",
+    "creams+whippings",
+    "double cream",
+    "double creams",
+    "half and half",
+    "half and halfs",
+    "heavy cream",
+    "heavy creams",
+    "heavy whipping cream",
+    "heavy whipping creams",
+    "whipping cream",
+    "whipping creams"
+   ],
+   "padBottom": 0.056,
+   "padTop": 0.056,
+   "foodWidth": 0.625
+  },
+  {
+   "name": "honey",
+   "file": "/art/ingredients/honey.webp",
+   "words": [
+    "agave",
+    "agaves",
+    "honey",
+    "honeys"
+   ],
+   "padBottom": 0.056,
+   "padTop": 0.056,
+   "foodWidth": 0.825
+  },
+  {
+   "name": "hot-sauce",
+   "file": "/art/ingredients/hot-sauce.webp",
+   "words": [
+    "chili garlic sauce",
+    "chili garlic sauces",
+    "chili sauce",
+    "chili sauces",
+    "harissa",
+    "harissas",
+    "hot sauce",
+    "hot sauces",
+    "sambal",
+    "sambals",
+    "sriracha",
+    "srirachas",
+    "tabasco",
+    "tabascoes",
+    "tabascos"
+   ],
+   "padBottom": 0.056,
+   "padTop": 0.056,
+   "foodWidth": 0.288
+  },
+  {
+   "name": "hummus",
+   "file": "/art/ingredients/hummus.webp",
+   "words": [
+    "hummus",
+    "hummuses"
+   ],
+   "padBottom": 0.169,
+   "padTop": 0.169,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "jalapeno",
+   "file": "/art/ingredients/jalapeno.webp",
+   "words": [
+    "jalapeno",
+    "jalapeno pepper",
+    "jalapeno peppers",
+    "jalapenoes",
+    "jalapenos"
+   ],
+   "padBottom": 0.056,
+   "padTop": 0.056,
+   "foodWidth": 0.875
+  },
+  {
+   "name": "kale",
+   "file": "/art/ingredients/kale.webp",
+   "words": [
+    "curly kale",
+    "curly kales",
+    "kale",
+    "kales",
+    "lacinato kale",
+    "lacinato kales"
+   ],
+   "padBottom": 0.125,
+   "padTop": 0.125,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "ketchup",
+   "file": "/art/ingredients/ketchup.webp",
+   "words": [
+    "catsup",
+    "catsups",
+    "ketchup",
+    "ketchups"
+   ],
+   "padBottom": 0.056,
+   "padTop": 0.056,
+   "foodWidth": 0.3
+  },
+  {
+   "name": "kidney-beans",
+   "file": "/art/ingredients/kidney-beans.webp",
+   "words": [
+    "bean+kidney",
+    "bean+kidneys",
+    "beans+kidney",
+    "beans+kidneys",
+    "kidney bean",
+    "kidney beans"
+   ],
+   "padBottom": 0.269,
+   "padTop": 0.269,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "leeks",
+   "file": "/art/ingredients/leeks.webp",
+   "words": [
+    "leek",
+    "leeks"
+   ],
+   "padBottom": 0.15,
+   "padTop": 0.15,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "lemon",
+   "file": "/art/ingredients/lemon.webp",
+   "words": [
+    "lemon",
+    "lemon juice",
+    "lemon juices",
+    "lemon wedge",
+    "lemon wedges",
+    "lemon zest",
+    "lemon zests",
+    "lemons"
+   ],
+   "padBottom": 0.225,
+   "padTop": 0.219,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "lettuce",
+   "file": "/art/ingredients/lettuce.webp",
+   "words": [
+    "butter lettuce",
+    "butter lettuces",
+    "iceberg lettuce",
+    "iceberg lettuces",
+    "lettuce",
+    "lettuce+romaine",
+    "lettuce+romaines",
+    "lettuces",
+    "lettuces+romaine",
+    "lettuces+romaines",
+    "little gem",
+    "little gems",
+    "romaine",
+    "romaine lettuce",
+    "romaine lettuces",
+    "romaines"
+   ],
+   "padBottom": 0.113,
+   "padTop": 0.106,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "lime",
+   "file": "/art/ingredients/lime.webp",
+   "words": [
+    "lime",
+    "lime juice",
+    "lime juices",
+    "lime wedge",
+    "lime wedges",
+    "lime zest",
+    "lime zests",
+    "limes"
+   ],
+   "padBottom": 0.194,
+   "padTop": 0.194,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "maple-syrup",
+   "file": "/art/ingredients/maple-syrup.webp",
+   "words": [
+    "maple syrup",
+    "maple syrups",
+    "pancake syrup",
+    "pancake syrups",
+    "syrup",
+    "syrups"
+   ],
+   "padBottom": 0.056,
+   "padTop": 0.056,
+   "foodWidth": 0.425
+  },
+  {
+   "name": "mayonnaise",
+   "file": "/art/ingredients/mayonnaise.webp",
+   "words": [
+    "mayo",
+    "mayoes",
+    "mayonnaise",
+    "mayonnaises",
+    "mayos"
+   ],
+   "padBottom": 0.056,
+   "padTop": 0.056,
+   "foodWidth": 0.575
+  },
+  {
+   "name": "milk",
+   "file": "/art/ingredients/milk.webp",
+   "words": [
+    "almond milk",
+    "almond milks",
+    "milk",
+    "milks",
+    "nonfat milk",
+    "nonfat milks",
+    "oat milk",
+    "oat milks",
+    "skim milk",
+    "skim milks",
+    "soy milk",
+    "soy milks",
+    "soymilk",
+    "soymilks",
+    "whole milk",
+    "whole milks"
+   ],
+   "padBottom": 0.056,
+   "padTop": 0.056,
+   "foodWidth": 0.625
+  },
+  {
+   "name": "mint",
+   "file": "/art/ingredients/mint.webp",
+   "words": [
+    "fresh mint",
+    "fresh mints",
+    "mint",
+    "mints",
+    "spearmint",
+    "spearmints"
+   ],
+   "padBottom": 0.063,
+   "padTop": 0.063,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "mirin",
+   "file": "/art/ingredients/mirin.webp",
+   "words": [
+    "mirin",
+    "mirins"
+   ],
+   "padBottom": 0.056,
+   "padTop": 0.056,
+   "foodWidth": 0.35
+  },
+  {
+   "name": "mixed-nuts",
+   "file": "/art/ingredients/mixed-nuts.webp",
+   "words": [
+    "cashew",
+    "cashews",
+    "hazelnut",
+    "hazelnuts",
+    "macadamia nut",
+    "macadamia nuts",
+    "mixed nut",
+    "mixed nuts",
+    "nut",
+    "nuts",
+    "pistachio",
+    "pistachioes",
+    "pistachios"
+   ],
+   "padBottom": 0.275,
+   "padTop": 0.275,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "mozzarella",
+   "file": "/art/ingredients/mozzarella.webp",
+   "words": [
+    "cheese+mozzarella",
+    "cheese+mozzarellas",
+    "cheeses+mozzarella",
+    "cheeses+mozzarellas",
+    "fresh mozzarella",
+    "fresh mozzarellas",
+    "mozzarella",
+    "mozzarellas"
+   ],
+   "padBottom": 0.125,
+   "padTop": 0.125,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "mushrooms",
+   "file": "/art/ingredients/mushrooms.webp",
+   "words": [
+    "button mushroom",
+    "button mushrooms",
+    "cremini",
+    "creminis",
+    "mushroom",
+    "mushrooms",
+    "portobello",
+    "portobelloes",
+    "portobellos",
+    "shiitake",
+    "shiitakes"
+   ],
+   "padBottom": 0.188,
+   "padTop": 0.181,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "mustard",
+   "file": "/art/ingredients/mustard.webp",
+   "words": [
+    "dijon",
+    "dijon mustard",
+    "dijon mustards",
+    "dijons",
+    "mustard",
+    "mustards"
+   ],
+   "padBottom": 0.056,
+   "padTop": 0.056,
+   "foodWidth": 0.6
+  },
+  {
+   "name": "oats",
+   "file": "/art/ingredients/oats.webp",
+   "words": [
+    "cereal+oat",
+    "cereal+oats",
+    "cereals+oat",
+    "cereals+oats",
+    "oat",
+    "oatmeal",
+    "oatmeals",
+    "oats",
+    "old fashioned oat",
+    "old fashioned oats",
+    "rolled oat",
+    "rolled oats",
+    "steel cut oat",
+    "steel cut oats"
+   ],
+   "padBottom": 0.294,
+   "padTop": 0.294,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "olives",
+   "file": "/art/ingredients/olives.webp",
+   "words": [
+    "black olive",
+    "black olives",
+    "green olive",
+    "green olives",
+    "kalamata olive",
+    "kalamata olives",
+    "olives"
+   ],
+   "padBottom": 0.231,
+   "padTop": 0.231,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "onion",
+   "file": "/art/ingredients/onion.webp",
+   "words": [
+    "onion",
+    "onions",
+    "red onion",
+    "red onions",
+    "sweet onion",
+    "sweet onions",
+    "white onion",
+    "white onions",
+    "yellow onion",
+    "yellow onions"
+   ],
+   "padBottom": 0.138,
+   "padTop": 0.138,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "orange",
+   "file": "/art/ingredients/orange.webp",
+   "words": [
+    "orange",
+    "orange segment",
+    "orange segments",
+    "orange zest",
+    "orange zests",
+    "oranges"
+   ],
+   "padBottom": 0.219,
+   "padTop": 0.219,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "orange-juice",
+   "file": "/art/ingredients/orange-juice.webp",
+   "words": [
+    "orange juice",
+    "orange juices"
+   ],
+   "padBottom": 0.056,
+   "padTop": 0.056,
+   "foodWidth": 0.688
+  },
+  {
+   "name": "parmesan",
+   "file": "/art/ingredients/parmesan.webp",
+   "words": [
+    "cheese+parmesan",
+    "cheese+parmesans",
+    "cheeses+parmesan",
+    "cheeses+parmesans",
+    "parmesan",
+    "parmesans",
+    "parmigiano",
+    "parmigiano reggiano",
+    "parmigiano reggianoes",
+    "parmigiano reggianos",
+    "parmigianoes",
+    "parmigianos",
+    "pecorino",
+    "pecorinoes",
+    "pecorinos"
+   ],
+   "padBottom": 0.144,
+   "padTop": 0.144,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "parsley",
+   "file": "/art/ingredients/parsley.webp",
+   "words": [
+    "flat leaf parsley",
+    "flat leaf parsleys",
+    "fresh parsley",
+    "fresh parsleys",
+    "italian parsley",
+    "italian parsleys",
+    "parsley",
+    "parsleys"
+   ],
+   "padBottom": 0.056,
+   "padTop": 0.056,
+   "foodWidth": 0.813
+  },
+  {
+   "name": "peanut-butter",
+   "file": "/art/ingredients/peanut-butter.webp",
+   "words": [
+    "almond butter",
+    "almond butters",
+    "cashew butter",
+    "cashew butters",
+    "nut butter",
+    "nut butters",
+    "peanut butter",
+    "peanut butters"
+   ],
+   "padBottom": 0.056,
+   "padTop": 0.056,
+   "foodWidth": 0.563
+  },
+  {
+   "name": "peanuts",
+   "file": "/art/ingredients/peanuts.webp",
+   "words": [
+    "peanut",
+    "peanuts"
+   ],
+   "padBottom": 0.2,
+   "padTop": 0.2,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "pear",
+   "file": "/art/ingredients/pear.webp",
+   "words": [
+    "pear",
+    "pears"
+   ],
+   "padBottom": 0.056,
+   "padTop": 0.056,
+   "foodWidth": 0.575
+  },
+  {
+   "name": "peas",
+   "file": "/art/ingredients/peas.webp",
+   "words": [
+    "green pea",
+    "green peas",
+    "pea",
+    "pea+green",
+    "pea+greens",
+    "peas",
+    "peas+green",
+    "peas+greens",
+    "snap pea",
+    "snap peas",
+    "snow pea",
+    "snow peas",
+    "split pea",
+    "split peas",
+    "sugar snap pea",
+    "sugar snap peas"
+   ],
+   "padBottom": 0.206,
+   "padTop": 0.206,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "pecans",
+   "file": "/art/ingredients/pecans.webp",
+   "words": [
+    "pecan",
+    "pecan halve",
+    "pecan halves",
+    "pecans"
+   ],
+   "padBottom": 0.188,
+   "padTop": 0.188,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "pine-nuts",
+   "file": "/art/ingredients/pine-nuts.webp",
+   "words": [
+    "pignoli",
+    "pignolis",
+    "pine nut",
+    "pine nuts"
+   ],
+   "padBottom": 0.263,
+   "padTop": 0.263,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "pork-chops",
+   "file": "/art/ingredients/pork-chops.webp",
+   "words": [
+    "pork",
+    "pork chop",
+    "pork chops",
+    "pork cutlet",
+    "pork cutlets",
+    "pork loin",
+    "pork loins",
+    "pork tenderloin",
+    "pork tenderloins",
+    "pork+chop",
+    "pork+chops",
+    "porks",
+    "porks+chop",
+    "porks+chops"
+   ],
+   "padBottom": 0.244,
+   "padTop": 0.244,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "potatoes",
+   "file": "/art/ingredients/potatoes.webp",
+   "words": [
+    "baby potato",
+    "baby potatoes",
+    "baby potatos",
+    "fingerling potato",
+    "fingerling potatoes",
+    "fingerling potatos",
+    "new potato",
+    "new potatoes",
+    "new potatos",
+    "potato",
+    "potatoes",
+    "potatos",
+    "red potato",
+    "red potatoes",
+    "red potatos",
+    "russet",
+    "russets",
+    "yukon gold",
+    "yukon golds"
+   ],
+   "padBottom": 0.213,
+   "padTop": 0.213,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "pumpkin-seeds",
+   "file": "/art/ingredients/pumpkin-seeds.webp",
+   "words": [
+    "kernel+pumpkin",
+    "kernel+pumpkins",
+    "kernels+pumpkin",
+    "kernels+pumpkins",
+    "pepita",
+    "pepitas",
+    "pumpkin seed",
+    "pumpkin seeds",
+    "seed+pumpkin",
+    "seed+pumpkins",
+    "seeds+pumpkin",
+    "seeds+pumpkins"
+   ],
+   "padBottom": 0.269,
+   "padTop": 0.269,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "radishes",
+   "file": "/art/ingredients/radishes.webp",
+   "words": [
+    "radish",
+    "radishes"
+   ],
+   "padBottom": 0.1,
+   "padTop": 0.1,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "raisins",
+   "file": "/art/ingredients/raisins.webp",
+   "words": [
+    "raisin",
+    "raisins",
+    "sultana",
+    "sultanas"
+   ],
+   "padBottom": 0.281,
+   "padTop": 0.281,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "red-wine",
+   "file": "/art/ingredients/red-wine.webp",
+   "words": [
+    "dry red wine",
+    "dry red wines",
+    "red wine",
+    "red wines",
+    "wine+red",
+    "wine+reds",
+    "wines+red",
+    "wines+reds"
+   ],
+   "padBottom": 0.056,
+   "padTop": 0.056,
+   "foodWidth": 0.238
+  },
+  {
+   "name": "rice",
+   "file": "/art/ingredients/rice.webp",
+   "words": [
+    "arborio rice",
+    "arborio rices",
+    "basmati rice",
+    "basmati rices",
+    "cooked rice",
+    "cooked rices",
+    "jasmine rice",
+    "jasmine rices",
+    "long grain rice",
+    "long grain rices",
+    "rice",
+    "rices",
+    "white rice",
+    "white rices"
+   ],
+   "padBottom": 0.231,
+   "padTop": 0.231,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "ricotta",
+   "file": "/art/ingredients/ricotta.webp",
+   "words": [
+    "cheese+ricotta",
+    "cheese+ricottas",
+    "cheeses+ricotta",
+    "cheeses+ricottas",
+    "ricotta",
+    "ricottas"
+   ],
+   "padBottom": 0.119,
+   "padTop": 0.113,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "rosemary",
+   "file": "/art/ingredients/rosemary.webp",
+   "words": [
+    "fresh rosemaries",
+    "fresh rosemary",
+    "rosemaries",
+    "rosemary"
+   ],
+   "padBottom": 0.125,
+   "padTop": 0.125,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "rotisserie-chicken",
+   "file": "/art/ingredients/rotisserie-chicken.webp",
+   "words": [
+    "rotisserie",
+    "rotisserie chicken",
+    "rotisserie chickens",
+    "rotisseries"
+   ],
+   "padBottom": 0.181,
+   "padTop": 0.181,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "salad-greens",
+   "file": "/art/ingredients/salad-greens.webp",
+   "words": [
+    "baby green",
+    "baby greens",
+    "mesclun",
+    "mescluns",
+    "mixed green",
+    "mixed greens",
+    "salad green",
+    "salad greens",
+    "salad mix",
+    "salad mixes",
+    "spring mix",
+    "spring mixes"
+   ],
+   "padBottom": 0.238,
+   "padTop": 0.238,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "salami",
+   "file": "/art/ingredients/salami.webp",
+   "words": [
+    "pepperoni",
+    "pepperonis",
+    "salami",
+    "salamis",
+    "soppressata",
+    "soppressatas"
+   ],
+   "padBottom": 0.2,
+   "padTop": 0.194,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "salmon-fillet",
+   "file": "/art/ingredients/salmon-fillet.webp",
+   "words": [
+    "fish+salmon",
+    "fish+salmons",
+    "fishes+salmon",
+    "fishes+salmons",
+    "salmon",
+    "salmon fillet",
+    "salmon fillets",
+    "salmons"
+   ],
+   "padBottom": 0.275,
+   "padTop": 0.275,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "salsa",
+   "file": "/art/ingredients/salsa.webp",
+   "words": [
+    "pico de gallo",
+    "pico de galloes",
+    "pico de gallos",
+    "salsa",
+    "salsas"
+   ],
+   "padBottom": 0.056,
+   "padTop": 0.056,
+   "foodWidth": 0.55
+  },
+  {
+   "name": "sausage",
+   "file": "/art/ingredients/sausage.webp",
+   "words": [
+    "bratwurst",
+    "bratwursts",
+    "breakfast sausage",
+    "breakfast sausages",
+    "chicken sausage",
+    "chicken sausages",
+    "chorizo",
+    "chorizoes",
+    "chorizos",
+    "italian sausage",
+    "italian sausages",
+    "kielbasa",
+    "kielbasas",
+    "sausage",
+    "sausages"
+   ],
+   "padBottom": 0.213,
+   "padTop": 0.213,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "scallions",
+   "file": "/art/ingredients/scallions.webp",
+   "words": [
+    "green onion",
+    "green onions",
+    "scallion",
+    "scallions",
+    "spring onion",
+    "spring onions"
+   ],
+   "padBottom": 0.094,
+   "padTop": 0.094,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "seaweed",
+   "file": "/art/ingredients/seaweed.webp",
+   "words": [
+    "kelp",
+    "kelps",
+    "nori",
+    "noris",
+    "seaweed",
+    "seaweeds",
+    "wakame",
+    "wakames"
+   ],
+   "padBottom": 0.206,
+   "padTop": 0.206,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "sesame-seeds",
+   "file": "/art/ingredients/sesame-seeds.webp",
+   "words": [
+    "sesame seed",
+    "sesame seeds"
+   ],
+   "padBottom": 0.269,
+   "padTop": 0.269,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "shallots",
+   "file": "/art/ingredients/shallots.webp",
+   "words": [
+    "shallot",
+    "shallots"
+   ],
+   "padBottom": 0.094,
+   "padTop": 0.094,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "shrimp",
+   "file": "/art/ingredients/shrimp.webp",
+   "words": [
+    "prawn",
+    "prawns",
+    "shrimp",
+    "shrimps"
+   ],
+   "padBottom": 0.163,
+   "padTop": 0.163,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "smoked-salmon",
+   "file": "/art/ingredients/smoked-salmon.webp",
+   "words": [
+    "lox",
+    "loxes",
+    "salmon+smoked",
+    "salmon+smokeds",
+    "salmons+smoked",
+    "salmons+smokeds",
+    "smoked salmon",
+    "smoked salmons"
+   ],
+   "padBottom": 0.238,
+   "padTop": 0.238,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "sour-cream",
+   "file": "/art/ingredients/sour-cream.webp",
+   "words": [
+    "creme fraiche",
+    "creme fraiches",
+    "sour cream",
+    "sour creams"
+   ],
+   "padBottom": 0.131,
+   "padTop": 0.131,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "soy-sauce",
+   "file": "/art/ingredients/soy-sauce.webp",
+   "words": [
+    "coconut amino",
+    "coconut aminoes",
+    "coconut aminos",
+    "liquid amino",
+    "liquid aminoes",
+    "liquid aminos",
+    "shoyu",
+    "shoyus",
+    "soy sauce",
+    "soy sauces",
+    "tamari",
+    "tamaris"
+   ],
+   "padBottom": 0.056,
+   "padTop": 0.056,
+   "foodWidth": 0.475
+  },
+  {
+   "name": "soybeans",
+   "file": "/art/ingredients/soybeans.webp",
+   "words": [
+    "soy bean",
+    "soy beans",
+    "soybean",
+    "soybeans"
+   ],
+   "padBottom": 0.231,
+   "padTop": 0.231,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "spices",
+   "file": "/art/ingredients/spices.webp",
+   "words": [
+    "allspice",
+    "allspices",
+    "bay leaf",
+    "bay leafs",
+    "bay leave",
+    "bay leaves",
+    "cardamom",
+    "cardamoms",
+    "cayenne",
+    "cayenne pepper",
+    "cayenne peppers",
+    "cayennes",
+    "chili flake",
+    "chili flakes",
+    "chili powder",
+    "chili powders",
+    "cinnamon",
+    "cinnamons",
+    "coriander",
+    "corianders",
+    "crushed red pepper",
+    "crushed red peppers",
+    "cumin",
+    "cumin seed",
+    "cumin seeds",
+    "cumins",
+    "curry paste",
+    "curry pastes",
+    "curry powder",
+    "curry powders",
+    "dried basil",
+    "dried basils",
+    "dried dill",
+    "dried dills",
+    "dried herb",
+    "dried herbs",
+    "dried mint",
+    "dried mints",
+    "dried oregano",
+    "dried oreganoes",
+    "dried oreganos",
+    "dried parsley",
+    "dried parsleys",
+    "dried rosemaries",
+    "dried rosemary",
+    "dried thyme",
+    "dried thymes",
+    "dry mustard",
+    "dry mustards",
+    "fennel seed",
+    "fennel seeds",
+    "garam masala",
+    "garam masalas",
+    "garlic powder",
+    "garlic powders",
+    "ginger powder",
+    "ginger powders",
+    "ground clove",
+    "ground cloves",
+    "ground ginger",
+    "ground gingers",
+    "herbes de provence",
+    "herbes de provences",
+    "italian seasoning",
+    "italian seasonings",
+    "mustard powder",
+    "mustard powders",
+    "mustard seed",
+    "mustard seeds",
+    "nutmeg",
+    "nutmegs",
+    "onion powder",
+    "onion powders",
+    "oregano",
+    "oreganoes",
+    "oreganos",
+    "paprika",
+    "paprikas",
+    "pepper flake",
+    "pepper flakes",
+    "peppercorn",
+    "peppercorns",
+    "red pepper flake",
+    "red pepper flakes",
+    "saffron",
+    "saffrons",
+    "sage",
+    "sages",
+    "seasoning",
+    "seasonings",
+    "smoked paprika",
+    "smoked paprikas",
+    "spice",
+    "spices",
+    "sumac",
+    "sumacs",
+    "taco seasoning",
+    "taco seasonings",
+    "thyme",
+    "thymes",
+    "turmeric",
+    "turmerics",
+    "vanilla",
+    "vanilla extract",
+    "vanilla extracts",
+    "vanillas",
+    "whole clove",
+    "whole cloves",
+    "zaatar",
+    "zaatars"
+   ],
+   "padBottom": 0.181,
+   "padTop": 0.181,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "spinach",
+   "file": "/art/ingredients/spinach.webp",
+   "words": [
+    "baby spinach",
+    "baby spinaches",
+    "spinach",
+    "spinach leave",
+    "spinach leaves",
+    "spinaches"
+   ],
+   "padBottom": 0.188,
+   "padTop": 0.188,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "steak",
+   "file": "/art/ingredients/steak.webp",
+   "words": [
+    "beef",
+    "beef roast",
+    "beef roasts",
+    "beef+chuck",
+    "beef+chucks",
+    "beef+flank",
+    "beef+flanks",
+    "beef+sirloin",
+    "beef+sirloins",
+    "beef+steak",
+    "beef+steaks",
+    "beef+tenderloin",
+    "beef+tenderloins",
+    "beefs",
+    "beefs+chuck",
+    "beefs+chucks",
+    "beefs+flank",
+    "beefs+flanks",
+    "beefs+sirloin",
+    "beefs+sirloins",
+    "beefs+steak",
+    "beefs+steaks",
+    "beefs+tenderloin",
+    "beefs+tenderloins",
+    "flank steak",
+    "flank steaks",
+    "ribeye",
+    "ribeyes",
+    "sirloin",
+    "sirloins",
+    "skirt steak",
+    "skirt steaks",
+    "steak",
+    "steaks"
+   ],
+   "padBottom": 0.2,
+   "padTop": 0.2,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "strawberries",
+   "file": "/art/ingredients/strawberries.webp",
+   "words": [
+    "strawberries",
+    "strawberry"
+   ],
+   "padBottom": 0.181,
+   "padTop": 0.181,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "sugar",
+   "file": "/art/ingredients/sugar.webp",
+   "words": [
+    "caster sugar",
+    "caster sugars",
+    "confectioners sugar",
+    "confectioners sugars",
+    "granulated sugar",
+    "granulated sugars",
+    "powdered sugar",
+    "powdered sugars",
+    "sugar",
+    "sugars",
+    "white sugar",
+    "white sugars"
+   ],
+   "padBottom": 0.238,
+   "padTop": 0.238,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "sweet-potato",
+   "file": "/art/ingredients/sweet-potato.webp",
+   "words": [
+    "sweet potato",
+    "sweet potatoes",
+    "sweet potatos",
+    "yam",
+    "yams"
+   ],
+   "padBottom": 0.181,
+   "padTop": 0.175,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "tofu",
+   "file": "/art/ingredients/tofu.webp",
+   "words": [
+    "firm tofu",
+    "firm tofus",
+    "silken tofu",
+    "silken tofus",
+    "tofu",
+    "tofus"
+   ],
+   "padBottom": 0.169,
+   "padTop": 0.169,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "tomato-paste",
+   "file": "/art/ingredients/tomato-paste.webp",
+   "words": [
+    "tomato paste",
+    "tomato pastes"
+   ],
+   "padBottom": 0.075,
+   "padTop": 0.075,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "tomato-sauce",
+   "file": "/art/ingredients/tomato-sauce.webp",
+   "words": [
+    "marinara",
+    "marinara sauce",
+    "marinara sauces",
+    "marinaras",
+    "passata",
+    "passatas",
+    "pasta sauce",
+    "pasta sauces",
+    "pizza sauce",
+    "pizza sauces",
+    "tomato sauce",
+    "tomato sauces"
+   ],
+   "padBottom": 0.056,
+   "padTop": 0.056,
+   "foodWidth": 0.55
+  },
+  {
+   "name": "tomatoes",
+   "file": "/art/ingredients/tomatoes.webp",
+   "words": [
+    "canned tomato",
+    "canned tomatoes",
+    "canned tomatos",
+    "cherry tomato",
+    "cherry tomatoes",
+    "cherry tomatos",
+    "crushed tomato",
+    "crushed tomatoes",
+    "crushed tomatos",
+    "diced tomato",
+    "diced tomatoes",
+    "diced tomatos",
+    "grape tomato",
+    "grape tomatoes",
+    "grape tomatos",
+    "plum tomato",
+    "plum tomatoes",
+    "plum tomatos",
+    "roma tomato",
+    "roma tomatoes",
+    "roma tomatos",
+    "tomato",
+    "tomatoes",
+    "tomatos"
+   ],
+   "padBottom": 0.181,
+   "padTop": 0.181,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "tortilla-chips",
+   "file": "/art/ingredients/tortilla-chips.webp",
+   "words": [
+    "corn chip",
+    "corn chips",
+    "tortilla chip",
+    "tortilla chips",
+    "tortilla+chip",
+    "tortilla+chips",
+    "tortillas+chip",
+    "tortillas+chips"
+   ],
+   "padBottom": 0.238,
+   "padTop": 0.238,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "vinegar",
+   "file": "/art/ingredients/vinegar.webp",
+   "words": [
+    "apple cider vinegar",
+    "apple cider vinegars",
+    "balsamic",
+    "balsamic vinegar",
+    "balsamic vinegars",
+    "balsamics",
+    "cider vinegar",
+    "cider vinegars",
+    "red wine vinegar",
+    "red wine vinegars",
+    "rice vinegar",
+    "rice vinegars",
+    "vinegar",
+    "vinegars",
+    "white vinegar",
+    "white vinegars",
+    "wine vinegar",
+    "wine vinegars"
+   ],
+   "padBottom": 0.056,
+   "padTop": 0.056,
+   "foodWidth": 0.288
+  },
+  {
+   "name": "walnuts",
+   "file": "/art/ingredients/walnuts.webp",
+   "words": [
+    "walnut",
+    "walnuts"
+   ],
+   "padBottom": 0.169,
+   "padTop": 0.169,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "white-beans",
+   "file": "/art/ingredients/white-beans.webp",
+   "words": [
+    "bean+cannellini",
+    "bean+cannellinis",
+    "bean+navies",
+    "bean+navy",
+    "bean+white",
+    "bean+whites",
+    "beans+cannellini",
+    "beans+cannellinis",
+    "beans+navies",
+    "beans+navy",
+    "beans+white",
+    "beans+whites",
+    "cannellini",
+    "cannellinis",
+    "great northern bean",
+    "great northern beans",
+    "navy bean",
+    "navy beans",
+    "white bean",
+    "white beans"
+   ],
+   "padBottom": 0.288,
+   "padTop": 0.281,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "whole-eggs",
+   "file": "/art/ingredients/whole-eggs.webp",
+   "words": [
+    "egg",
+    "egg white",
+    "egg whites",
+    "egg whole",
+    "egg wholes",
+    "egg yolk",
+    "egg yolks",
+    "eggs",
+    "large egg",
+    "large eggs",
+    "whole egg",
+    "whole eggs"
+   ],
+   "padBottom": 0.225,
+   "padTop": 0.225,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "worcestershire",
+   "file": "/art/ingredients/worcestershire.webp",
+   "words": [
+    "worcestershire",
+    "worcestershire sauce",
+    "worcestershire sauces",
+    "worcestershires"
+   ],
+   "padBottom": 0.056,
+   "padTop": 0.056,
+   "foodWidth": 0.275
+  },
+  {
+   "name": "yeast",
+   "file": "/art/ingredients/yeast.webp",
+   "words": [
+    "active dry yeast",
+    "active dry yeasts",
+    "instant yeast",
+    "instant yeasts",
+    "yeast",
+    "yeasts"
+   ],
+   "padBottom": 0.231,
+   "padTop": 0.231,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "yogurt",
+   "file": "/art/ingredients/yogurt.webp",
+   "words": [
+    "plain yogurt",
+    "plain yogurts",
+    "yoghurt",
+    "yoghurts",
+    "yogurt",
+    "yogurts"
+   ],
+   "padBottom": 0.069,
+   "padTop": 0.069,
+   "foodWidth": 0.888
+  },
+  {
+   "name": "zucchini",
+   "file": "/art/ingredients/zucchini.webp",
+   "words": [
+    "courgette",
+    "courgettes",
+    "squash+summer",
+    "squash+summers",
+    "squashes+summer",
+    "squashes+summers",
+    "summer squash",
+    "summer squashes",
+    "zucchini",
+    "zucchinis"
+   ],
+   "padBottom": 0.213,
+   "padTop": 0.213,
+   "foodWidth": 0.888
+  }
+ ],
+ "aliases": {
+  "carrots": "baby-carrots",
+  "carrot": "baby-carrots"
+ }
+}

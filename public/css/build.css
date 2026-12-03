@@ -1,0 +1,144 @@
+/* Build (the wait): the tip's drawing is the hero; the rest stays quiet. Motion only when something arrives (base.css turns
+   animation off for reduced motion; the rules at the bottom make sure nothing stays hidden). */
+.screen[data-step="build"] { max-width: 860px; }
+
+/* ---- progress ---- */
+.build-progress { margin: 8px 0 0; }
+.week-bar { display: flex; gap: 6px; max-width: 420px; margin: 18px 0 12px; padding: 0; list-style: none; }
+.week-bar li { flex: 1; height: 6px; border-radius: 3px; background: var(--rule); }
+.week-bar li.built { background: color-mix(in srgb, var(--navy) 55%, var(--paper)); }
+.week-bar li.done { background: var(--navy); }
+.week-bar li.current { background: var(--tint); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--navy) 35%, transparent); animation: working 2.4s ease-in-out infinite; }
+@keyframes working { 50% { background: color-mix(in srgb, var(--navy) 28%, var(--paper)); } }
+.build-status { margin: 0; font-size: var(--fs-lead); font-weight: 500; }
+.build-word { margin: 2px 0 0; font-size: var(--fs-small); min-height: 1.5em; }
+.build-failed .warn-box { margin: 18px 0 0; }
+
+/* ---- the tip: drawing big on the left, its name on a leader line, the words on the right ---- */
+.tip-card {
+  display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 40px; align-items: center;
+  margin: 32px 0 48px; min-height: 240px;
+}
+.tip-art { position: relative; margin: 0; width: 220px; }
+.tip-img { width: 220px; height: 220px; object-fit: contain; }
+.tip-label {
+  position: absolute; right: -22px; bottom: 18px; white-space: nowrap;
+  font-size: 25px; line-height: 1; color: var(--ink);
+  padding: 2px 4px; background: color-mix(in srgb, var(--paper) 82%, transparent); border-radius: 4px;
+}
+/* the leader: a short thin pen line from the name up and left into the drawing (turned clockwise about its right end) */
+.tip-label::before {
+  content: ""; position: absolute; right: 100%; top: 50%; width: 34px; margin-right: 4px;
+  border-top: 1.2px solid var(--ink); transform: rotate(28deg); transform-origin: right center;
+}
+.tip-kind { margin: 0 0 6px; font-size: 25px; line-height: 1.1; color: var(--navy); }
+.tip-body { margin: 0 0 18px; font-size: 19px; line-height: 1.5; max-width: 44ch; min-height: 4.5em; }
+.from-plan .tip-body { font-size: 26px; font-weight: 600; line-height: 1.3; min-height: 0; }
+.tip-nav { display: flex; align-items: center; gap: 12px; }
+.tip-turn {
+  width: 36px; height: 36px; border-radius: 50%; border: 1.5px solid var(--line); background: var(--white);
+  color: var(--navy); font-size: 20px; line-height: 1; cursor: pointer;
+}
+.tip-turn:hover:not(:disabled) { border-color: var(--navy); }
+.tip-turn:disabled { opacity: .4; cursor: default; }
+.tip-count { min-width: 5.5em; text-align: center; font-size: var(--fs-small); color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+.from-plan .tip-count { min-width: 0; }
+
+.tip-card.turning .tip-art { animation: float-in 900ms cubic-bezier(.2, .7, .2, 1) both; }
+.tip-card.turning .tip-words { animation: fade-in 600ms ease-out both; }
+@keyframes float-in { from { opacity: 0; transform: translateY(12px) scale(.97); } }
+@keyframes fade-in { from { opacity: 0; } }
+
+/* ---- shelves and the kitchen row ---- */
+.section-title { margin: 0 0 10px; font-size: 30px; line-height: 1; font-weight: 700; }
+.plan-shelf { margin: 0 0 40px; }
+.shelf-row { display: grid; grid-template-columns: 64px minmax(0, 1fr); align-items: start; gap: 12px; margin-bottom: 14px; }
+/* the label sits on the first plank, even when the dishes wrap onto more */
+.shelf-week { display: flex; align-items: flex-end; height: 66px; margin: 0; padding-bottom: 10px; box-sizing: border-box; font-size: var(--fs-small); color: var(--ink-soft); font-weight: 600; }
+/* the shelf itself: a plank under every line of drawings, wrapped lines too. Each dish is one row tall (--row)
+   and the planks are drawn every --row down, so a drawing's foot always meets one. */
+.shelf {
+  --row: 66px;
+  display: flex; flex-wrap: wrap; gap: 0 4px; margin: 0; padding: 0 4px; list-style: none;
+  background: repeating-linear-gradient(to bottom, transparent 0 calc(var(--row) - 2px), var(--path) calc(var(--row) - 2px) var(--row));
+}
+.shelf-dish { position: relative; height: var(--row); }
+.shelf-dish button { display: block; padding: 4px 2px 0; border: 0; border-radius: 50%; background: none; cursor: pointer; }
+.shelf-dish img { width: 60px; height: 60px; object-fit: contain; object-position: center bottom; transition: transform .2s ease; }
+/* --pad: the drawing's empty space underneath as a share of its height (manifest padBottom, set by build.js):
+   moving it down by that share puts the plate's foot on the plank (translateY % is of the image's own height) */
+.shelf-dish img, .fold-art img { transform: translateY(calc(var(--pad, 0) * 100%)); }
+.shelf-dish button:hover img, .shelf-dish button:focus-visible img { transform: translateY(calc(var(--pad, 0) * 100% - 3px)); }
+.shelf-dish button[aria-pressed="true"] { background: var(--tint); }
+/* its short name, under it on hover or focus */
+.dish-tag {
+  position: absolute; left: 50%; top: calc(100% + 6px); transform: translateX(-50%); z-index: 2;
+  padding: 2px 8px; border-radius: var(--radius-pill); background: var(--ink); color: var(--white);
+  font-size: 12.5px; font-weight: 600; white-space: nowrap; pointer-events: none; opacity: 0; transition: opacity .15s;
+}
+.shelf-dish button:hover .dish-tag, .shelf-dish button:focus-visible .dish-tag { opacity: 1; }
+/* a new dish waits its turn, then rises and settles */
+.shelf-dish:not(.pop) { display: none; }
+.shelf-dish.pop { animation: settle 700ms cubic-bezier(.3, .8, .3, 1.15) both; }
+.shelf-dish.settled { animation: none; }
+
+/* an older week, folded: a standard disclosure whose row is its name and a few small drawings on a plank */
+.shelf-fold { margin-bottom: 10px; }
+.shelf-fold > summary {
+  cursor: pointer; padding: 4px 4px 0; border-bottom: 2px solid var(--path);
+  font-size: var(--fs-small); font-weight: 600; color: var(--ink-soft);
+}
+.shelf-fold > summary:hover .fold-name { color: var(--navy); }
+.fold-name { display: inline-block; min-width: 9.5em; margin-left: 4px; vertical-align: bottom; padding-bottom: 6px; }
+.fold-art { display: inline-flex; gap: 2px; vertical-align: bottom; }
+.fold-art img { width: 30px; height: 30px; object-fit: contain; object-position: center bottom; }
+.shelf-fold[open] > summary { margin-bottom: 8px; }
+.shelf-fold[open] .fold-art { visibility: hidden; }
+@keyframes settle { 0% { opacity: 0; transform: translateY(-18px); } 70% { opacity: 1; transform: translateY(2px); } 100% { transform: none; } }
+
+.shelf-detail { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; min-height: 44px; }
+.shelf-detail p { margin: 0; }
+.shelf-name { font-size: 15px; }
+.shelf-detail .note { flex-basis: 100%; font-size: var(--fs-small); color: var(--ink-soft); }
+.btn.small { min-height: 36px; padding: 0 16px; font-size: 14px; }
+
+.kitchen { margin: 0 0 32px; }
+.kitchen-row { display: flex; flex-wrap: wrap; gap: 10px 18px; margin: 0; padding: 0; list-style: none; }
+.kitchen-row li { width: 64px; text-align: center; font-size: 12.5px; color: var(--ink-soft); line-height: 1.25; }
+.kitchen-row img { width: 56px; height: 56px; object-fit: contain; margin: 0 auto 2px; }
+.kitchen-row li.arrive { animation: fade-in 900ms ease-out both; }
+
+/* ---- How it decided ---- */
+.trace { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--rule); }
+.trace > summary { cursor: pointer; font-weight: 600; color: var(--navy); width: max-content; }
+.trace-empty { font-size: var(--fs-small); margin: 10px 0 0; }
+.trace-rows { margin: 12px 0 0; padding: 0; list-style: none; font-size: var(--fs-small); max-height: 360px; overflow-y: auto; }
+.trace-rows li { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 12px; padding: 5px 0; border-bottom: 1px solid var(--rule); }
+.trace-rows b { font-weight: 600; overflow-wrap: anywhere; }
+.trace-rows span { overflow-wrap: anywhere; color: var(--ink-soft); }
+.trace .why summary { cursor: pointer; color: var(--navy); font-weight: 600; margin-top: 2px; }
+.trace .why p { margin: 4px 0 0; }
+
+.saved-note { margin-top: 18px; }
+
+@media (max-width: 760px) {
+  .tip-card { grid-template-columns: minmax(0, 1fr); gap: 18px; margin: 28px 0 36px; }
+  .tip-art, .tip-img { width: 160px; height: 160px; }
+  /* the name sits to the right of the smaller drawing, the leader reaching back into it */
+  .tip-label { font-size: 22px; right: auto; left: 168px; bottom: 34px; }
+  .tip-body { font-size: 17px; min-height: 0; }
+  .from-plan .tip-body { font-size: 22px; }
+  .shelf-row { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+  .shelf-week { height: auto; padding-bottom: 0; }
+  .shelf { --row: 58px; }
+  .shelf-dish img { width: 52px; height: 52px; }
+  .fold-name { min-width: 0; margin-right: 6px; }
+  .trace-rows li { grid-template-columns: minmax(0, 1fr); gap: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shelf-dish:not(.pop) { display: block; }
+}
+
+/* the footer lines up with this wider screen */
+.main:has(.screen[data-step="build"]) .footer-inner { max-width: 860px; }

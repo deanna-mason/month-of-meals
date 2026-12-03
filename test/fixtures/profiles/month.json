@@ -1,0 +1,112 @@
+{
+  "about": {
+    "sex": "female",
+    "age": 40,
+    "heightIn": 65,
+    "weightLb": 165,
+    "activity": "light",
+    "goal": "lose"
+  },
+  "healthNotes": "",
+  "sodium": {
+    "mode": "reasonable"
+  },
+  "overrides": {},
+  "meals": [
+    "breakfast",
+    "lunch",
+    "snack",
+    "dinner"
+  ],
+  "repeat": {
+    "breakfast": "week",
+    "lunch": "pairs",
+    "snack": "pairs",
+    "dinner": "daily"
+  },
+  "likes": [
+    "chicken",
+    "salmon",
+    "roasted vegetables"
+  ],
+  "dislikes": [
+    "cilantro"
+  ],
+  "allergies": [
+    "peanut"
+  ],
+  "foodsToInclude": [
+    {
+      "text": "greek yogurt"
+    }
+  ],
+  "cuisines": [
+    "thai",
+    "mexican",
+    "mediterranean",
+    "indian",
+    "japanese"
+  ],
+  "equipment": [
+    "oven",
+    "grill"
+  ],
+  "prepDays": [
+    "Sun",
+    "Wed"
+  ],
+  "prepMinutes": 120,
+  "weeks": 4,
+  "myFoods": [
+    {
+      "id": "f-oikos-triple-zero-grape-nuts",
+      "name": "Oikos Triple Zero + Grape-Nuts",
+      "serving": "1 bowl",
+      "kcal": 330,
+      "protein": 28,
+      "use": {
+        "as": "meal",
+        "kinds": [
+          "breakfast"
+        ],
+        "days": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri"
+        ]
+      },
+      "have": true
+    },
+    {
+      "id": "f-trader-joe-s-chicken-burrito",
+      "name": "Trader Joe's chicken burrito",
+      "serving": "1 burrito",
+      "kcal": 420,
+      "protein": 24,
+      "use": {
+        "as": "swap",
+        "kinds": [
+          "lunch",
+          "dinner"
+        ]
+      },
+      "have": false
+    }
+  ],
+  "fixedMeals": [
+    {
+      "kind": "dinner",
+      "days": [
+        "Sat"
+      ],
+      "what": {
+        "type": "out",
+        "label": "Dinner out",
+        "kcal": 650,
+        "protein": 30
+      }
+    }
+  ]
+}

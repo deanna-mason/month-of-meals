@@ -1,0 +1,73 @@
+/* The end of a plan: the Print step's rows, the "Make a new plan?" box (the app's only pop-up), and
+   the banner on Targets after it. */
+
+/* ---- Print: the heading with "Make a new plan" at the top right, away from the go buttons ---- */
+.print-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px 18px; flex-wrap: wrap; }
+.print-head .new-plan { margin-top: 8px; }
+.print-draft { margin: -18px 0 18px; }
+.print-rows { margin: 0; padding: 0; border: 0; min-width: 0; display: grid; gap: 10px; }
+.print-nothing { margin-top: 12px; }
+
+/* a row: the tick box and its words (one label), the drawings on those pages, the page count, Preview */
+.print-row {
+  display: flex; align-items: center; gap: 10px 14px;
+  padding: 12px 16px; background: var(--white);
+  border: 1.5px solid var(--line); border-radius: 12px;
+}
+.print-row.on { border-color: var(--navy); background: var(--tint); }
+.print-pick { display: flex; align-items: center; gap: 14px; flex: 1; min-width: 0; cursor: pointer; }
+.print-pick input { width: 20px; height: 20px; margin: 0; flex: none; accent-color: var(--navy); cursor: pointer; }
+.print-words { display: grid; min-width: 0; }
+.print-words b { font-size: 15.5px; }
+.print-about { font-size: var(--fs-small); color: var(--ink-soft); }
+.print-row.off .print-pick { cursor: default; }
+.print-row.off b { color: var(--ink-soft); }
+.print-thumbs { display: flex; flex: none; }
+.print-thumbs img { width: 40px; height: 40px; object-fit: contain; }
+.print-thumbs img + img { margin-left: -6px; }
+.print-rows.no-pictures .print-thumbs { display: none; }
+.print-pages { flex: none; font-size: var(--fs-small); color: var(--ink-soft); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.print-row .preview { flex: none; font-size: 14.5px; text-decoration: underline; text-underline-offset: 3px; }
+
+/* the footer's "Print without pictures" box */
+.print-plain { display: inline-flex; align-items: center; gap: 8px; font-size: 14.5px; color: var(--ink-soft); white-space: nowrap; cursor: pointer; }
+.print-plain input { width: 17px; height: 17px; margin: 0; accent-color: var(--navy); }
+
+/* ---- the "Make a new plan?" box ---- */
+/* while it's open the page behind doesn't scroll (dialog.js sets the class) */
+html.dialog-open { overflow: hidden; }
+.new-plan-box {
+  width: min(460px, calc(100vw - 2 * var(--gutter)));
+  padding: 24px 26px; border: 0; border-radius: 14px;
+  background: var(--white); color: var(--ink);
+  box-shadow: 0 10px 40px rgba(30, 40, 60, .25);
+}
+.new-plan-box::backdrop { background: rgba(43, 52, 64, .35); }
+.new-plan-box h2 { margin: 0 0 6px; font-size: 34px; line-height: 1.05; }
+.new-plan-box p { margin: 0 0 20px; color: var(--ink-soft); }
+.dialog-actions { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 10px; }
+
+/* ---- Targets: the banner when the settings came from the last plan, and an old plan's offer ---- */
+.banner {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 6px 14px;
+  margin: 0 0 22px; padding: 10px 16px;
+  background: var(--tint); border-radius: var(--radius-box);
+}
+.banner p { margin: 0; flex: 1; min-width: 16ch; }
+.banner .link { text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+.old-plan p { margin: 0 0 10px; }
+
+@media (max-width: 760px) {
+  .print-row { flex-wrap: wrap; padding: 12px 14px; }
+  .print-pick { flex-basis: 100%; }
+  /* the drawings, count and Preview on a second line under the words */
+  .print-thumbs { margin-left: 34px; }
+  .print-pages { margin-left: auto; }
+  .print-head .new-plan { margin-top: 0; }
+  .print-draft { margin-top: -14px; }
+}
+@media (max-width: 420px) {
+  /* Back and the pictures box share the first row; the two buttons each get a full row under them */
+  .footer-actions .print-plain { justify-self: end; }
+  .footer-actions .print-plain ~ .btn.outline { grid-column: 1 / -1; }
+}

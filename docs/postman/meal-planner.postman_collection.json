@@ -1,0 +1,922 @@
+{
+  "info": {
+    "name": "Meal planner",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "Start a plan of 1 to 4 weeks, watch it build (server-sent events), then review it week by week. Run the requests in order. Needs the server (npm start), an OpenAI-compatible model server (LLM_BASE_URL), and .env keys. A plan takes a few minutes to build."
+  },
+  "variable": [
+    {
+      "key": "base",
+      "value": "http://localhost:4000"
+    },
+    {
+      "key": "threadId",
+      "value": ""
+    },
+    {
+      "key": "questionId",
+      "value": ""
+    },
+    {
+      "key": "slotId",
+      "value": "w1-dinner-1"
+    },
+    {
+      "key": "recipeId",
+      "value": ""
+    },
+    {
+      "key": "alsoGoodId",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "1. Start a plan",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{base}}/api/plans",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "api",
+            "plans"
+          ]
+        },
+        "description": "Streams step / week events while all 4 weeks build, then an interrupt asking about week 1. Saves threadId and questionId.",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"about\": {\n    \"sex\": \"female\",\n    \"age\": 40,\n    \"heightCm\": 165,\n    \"weightKg\": 75,\n    \"activity\": \"light\",\n    \"goal\": \"lose\"\n  },\n  \"likes\": [\n    \"chicken\"\n  ],\n  \"dislikes\": [\n    \"cilantro\"\n  ],\n  \"allergies\": [\n    \"peanut\"\n  ],\n  \"cuisines\": [\n    \"thai\",\n    \"mexican\",\n    \"mediterranean\",\n    \"indian\"\n  ]\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "// keep the plan id and the question it's asking, for the next request",
+              "const blocks = pm.response.text().split('\\n\\n').filter(b => b.startsWith('event:'));",
+              "const events = blocks.map(b => ({ event: b.match(/^event: (.*)$/m)[1], data: JSON.parse(b.match(/^data: (.*)$/m)[1]) }));",
+              "const start = events.find(e => e.event === 'start');",
+              "if (start) pm.collectionVariables.set('threadId', start.data.threadId);",
+              "const ask = events.filter(e => e.event === 'interrupt').pop();",
+              "if (ask) pm.collectionVariables.set('questionId', ask.data.id);",
+              "pm.test('streamed events', () => pm.expect(events.length).to.be.above(0));",
+              "console.log(events.map(e => e.event + ' ' + JSON.stringify(e.data).slice(0, 120)).join('\\n'));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "2. Where is the plan",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base}}/api/plans/{{threadId}}",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "api",
+            "plans",
+            "{{threadId}}"
+          ]
+        },
+        "description": "Weeks, approved weeks, and waitingFor (the question, with its id)."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "const s = pm.response.json();",
+              "if (s.waitingFor) pm.collectionVariables.set('questionId', s.waitingFor.id);",
+              "// a recipe meal and its first \"Also good\" pick, for the swap and recipe requests",
+              "const slot = (s.weeks || []).flatMap(w => w.slots || []).find(x => x.fill?.type === 'recipe' && x.fill.alsoGood?.some(a => a.recipeId));",
+              "if (slot) {",
+              "  pm.collectionVariables.set('slotId', slot.id);",
+              "  pm.collectionVariables.set('recipeId', slot.fill.recipeId);",
+              "  pm.collectionVariables.set('alsoGoodId', slot.fill.alsoGood.find(a => a.recipeId).recipeId);",
+              "}",
+              "pm.test('found', () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "3. Ask for a change",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{base}}/api/plans/{{threadId}}/reply",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "api",
+            "plans",
+            "{{threadId}}",
+            "reply"
+          ]
+        },
+        "description": "The model calls change_meals; the slot is re-picked and the same week is asked again.",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"id\": \"{{questionId}}\",\n  \"text\": \"Can you swap the Monday and Tuesday dinner for something with salmon?\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "// keep the plan id and the question it's asking, for the next request",
+              "const blocks = pm.response.text().split('\\n\\n').filter(b => b.startsWith('event:'));",
+              "const events = blocks.map(b => ({ event: b.match(/^event: (.*)$/m)[1], data: JSON.parse(b.match(/^data: (.*)$/m)[1]) }));",
+              "const start = events.find(e => e.event === 'start');",
+              "if (start) pm.collectionVariables.set('threadId', start.data.threadId);",
+              "const ask = events.filter(e => e.event === 'interrupt').pop();",
+              "if (ask) pm.collectionVariables.set('questionId', ask.data.id);",
+              "pm.test('streamed events', () => pm.expect(events.length).to.be.above(0));",
+              "console.log(events.map(e => e.event + ' ' + JSON.stringify(e.data).slice(0, 120)).join('\\n'));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "4. Approve the week",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{base}}/api/plans/{{threadId}}/reply",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "api",
+            "plans",
+            "{{threadId}}",
+            "reply"
+          ]
+        },
+        "description": "Approves and moves on to the next week's question. Send it 4 times to finish the month (the last stream ends with done).",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"id\": \"{{questionId}}\",\n  \"text\": \"Looks good, thanks\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "// keep the plan id and the question it's asking, for the next request",
+              "const blocks = pm.response.text().split('\\n\\n').filter(b => b.startsWith('event:'));",
+              "const events = blocks.map(b => ({ event: b.match(/^event: (.*)$/m)[1], data: JSON.parse(b.match(/^data: (.*)$/m)[1]) }));",
+              "const start = events.find(e => e.event === 'start');",
+              "if (start) pm.collectionVariables.set('threadId', start.data.threadId);",
+              "const ask = events.filter(e => e.event === 'interrupt').pop();",
+              "if (ask) pm.collectionVariables.set('questionId', ask.data.id);",
+              "pm.test('streamed events', () => pm.expect(events.length).to.be.above(0));",
+              "console.log(events.map(e => e.event + ' ' + JSON.stringify(e.data).slice(0, 120)).join('\\n'));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "5. Doctor's-limit answer",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{base}}/api/plans/{{threadId}}/reply",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "api",
+            "plans",
+            "{{threadId}}",
+            "reply"
+          ]
+        },
+        "description": "Only when the question's kind is 'sodium' (intake sodium mode 'doctor'): 'ok', or 'lower' for one lower-salt try.",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"id\": \"{{questionId}}\",\n  \"answer\": \"ok\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "// streamed events when it applies; otherwise not a sodium question now (400 or 409)",
+              "if ((pm.response.headers.get('Content-Type') || '').includes('event-stream')) {",
+              "  const blocks = pm.response.text().split('\\n\\n').filter(b => b.startsWith('event:'));",
+              "  const events = blocks.map(b => ({ event: b.match(/^event: (.*)$/m)[1], data: JSON.parse(b.match(/^data: (.*)$/m)[1]) }));",
+              "  const ask = events.filter(e => e.event === 'interrupt').pop();",
+              "  if (ask) pm.collectionVariables.set('questionId', ask.data.id);",
+              "  pm.test('streamed events', () => pm.expect(events.length).to.be.above(0));",
+              "} else {",
+              "  pm.test('not a sodium question now (400 or 409)', () => pm.expect([400, 409]).to.include(pm.response.code));",
+              "}"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "6. Retry a failed step",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{base}}/api/plans/{{threadId}}/retry",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "api",
+            "plans",
+            "{{threadId}}",
+            "retry"
+          ]
+        },
+        "description": "Only when GET shows failed: true (model server or Atlas was down). Runs the failed step again.",
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "// streamed events when it applies; otherwise nothing to retry (409)",
+              "if ((pm.response.headers.get('Content-Type') || '').includes('event-stream')) {",
+              "  const blocks = pm.response.text().split('\\n\\n').filter(b => b.startsWith('event:'));",
+              "  const events = blocks.map(b => ({ event: b.match(/^event: (.*)$/m)[1], data: JSON.parse(b.match(/^data: (.*)$/m)[1]) }));",
+              "  const ask = events.filter(e => e.event === 'interrupt').pop();",
+              "  if (ask) pm.collectionVariables.set('questionId', ask.data.id);",
+              "  pm.test('streamed events', () => pm.expect(events.length).to.be.above(0));",
+              "} else {",
+              "  pm.test('nothing to retry (409)', () => pm.expect([409]).to.include(pm.response.code));",
+              "}"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "7. A week's prep sheet",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base}}/api/plans/{{threadId}}/prep/1",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "api",
+            "plans",
+            "{{threadId}}",
+            "prep",
+            "1"
+          ]
+        },
+        "description": "Week 1's prep plan: sessions on the prep days (by method, what to freeze and when to thaw) and what to cook fresh. 202 while it's still being planned; it's planned in the background after the week is approved."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('ready or still planning', () => pm.expect([200, 202]).to.include(pm.response.code));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "8. The shopping list",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base}}/api/plans/{{threadId}}/shopping",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "api",
+            "plans",
+            "{{threadId}}",
+            "shopping"
+          ]
+        },
+        "description": "Once all four weeks are approved: monthly buys, a fresh list per week, staples, and lines to check."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('ready once every week is approved', () => pm.expect([200, 409]).to.include(pm.response.code));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "9. A stale reply is refused",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{base}}/api/plans/{{threadId}}/reply",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "api",
+            "plans",
+            "{{threadId}}",
+            "reply"
+          ]
+        },
+        "description": "409: the reply names a question the plan isn't asking.",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"id\": \"not-the-current-question\",\n  \"text\": \"Looks good\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('409', () => pm.response.to.have.status(409));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "10. Didn't like it",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{base}}/api/plans/{{threadId}}/dislike",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "api",
+            "plans",
+            "{{threadId}}",
+            "dislike"
+          ]
+        },
+        "description": "Marks that dish as not liked (never planned again) and swaps it out. Asked about week 1 right now: it goes in at once and events stream back. While weeks build: queued for that week (202). Approved week: noted only (202). Finished plan: changed at once (200).",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"slotId\": \"{{slotId}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "// queued or noted: 202 JSON; a finished plan: 200 JSON; asked about that week now: streamed events",
+              "if ((pm.response.headers.get('Content-Type') || '').includes('event-stream')) {",
+              "  const blocks = pm.response.text().split('\\n\\n').filter(b => b.startsWith('event:'));",
+              "  const events = blocks.map(b => ({ event: b.match(/^event: (.*)$/m)[1], data: JSON.parse(b.match(/^data: (.*)$/m)[1]) }));",
+              "  const ask = events.filter(e => e.event === 'interrupt').pop();",
+              "  if (ask) pm.collectionVariables.set('questionId', ask.data.id);",
+              "  pm.test('streamed events', () => pm.expect(events.length).to.be.above(0));",
+              "} else {",
+              "  pm.test('taken', () => pm.expect([200, 202]).to.include(pm.response.code));",
+              "}"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "11. Edit your preferences",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{base}}/api/plans/{{threadId}}/profile",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "api",
+            "plans",
+            "{{threadId}}",
+            "profile"
+          ]
+        },
+        "description": "Rebuilds the weeks not approved with these preferences (approved weeks stay). At a review question: streams the rebuild. While weeks build: 202, applied at the next review pause. weeks below the approved count: 400.",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"profile\": {\n    \"about\": {\n      \"sex\": \"female\",\n      \"age\": 40,\n      \"heightIn\": 65,\n      \"weightLb\": 165,\n      \"activity\": \"light\",\n      \"goal\": \"lose\"\n    },\n    \"weeks\": 2,\n    \"lessOf\": [\n      \"pasta\"\n    ],\n    \"likes\": [\n      \"chicken\",\n      \"salmon\"\n    ],\n    \"allergies\": [\n      \"peanut\"\n    ],\n    \"cuisines\": [\n      \"thai\",\n      \"mexican\",\n      \"mediterranean\",\n      \"japanese\"\n    ]\n  }\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "// keep the plan id and the question it's asking, for the next request",
+              "const blocks = pm.response.text().split('\\n\\n').filter(b => b.startsWith('event:'));",
+              "const events = blocks.map(b => ({ event: b.match(/^event: (.*)$/m)[1], data: JSON.parse(b.match(/^data: (.*)$/m)[1]) }));",
+              "const start = events.find(e => e.event === 'start');",
+              "if (start) pm.collectionVariables.set('threadId', start.data.threadId);",
+              "const ask = events.filter(e => e.event === 'interrupt').pop();",
+              "if (ask) pm.collectionVariables.set('questionId', ask.data.id);",
+              "pm.test('streamed events', () => pm.expect(events.length).to.be.above(0));",
+              "console.log(events.map(e => e.event + ' ' + JSON.stringify(e.data).slice(0, 120)).join('\\n'));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "12. Match foods",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{base}}/api/foods/match",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "api",
+            "foods",
+            "match"
+          ]
+        },
+        "description": "The intake confirm step: each food matched to a USDA whole food (fdcId null when nothing matches).",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"names\": [\n    \"greek yogurt\",\n    \"frozen spinach\",\n    \"brown rice\"\n  ]\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"answered\", () => pm.expect([200]).to.include(pm.response.code));",
+              "console.log(pm.response.text().slice(0, 600));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "13. A meal's recipe card",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base}}/api/plans/{{threadId}}/cards/{{slotId}}",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "api",
+            "plans",
+            "{{threadId}}",
+            "cards",
+            "{{slotId}}"
+          ]
+        },
+        "description": "The recipe card for one meal's batch: code, week, title, 'Enough for Mon and Tue dinner (2 meals)', minutes, ingredient amounts for the batch, instructions, source. If a swap is waiting for that meal, the card is for the swapped-in dish. The Review step's dish panel and the printed recipe cards use it. 404 for a plate, a typed food or an unknown meal; 503 when the recipe lookup is down."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('a card, or 404 when that meal is not a recipe', () => pm.expect([200, 404]).to.include(pm.response.code));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "14. The printable plan",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base}}/plans/{{threadId}}/print?sections=fridge,shopping,recipes,prep&pictures=0&pdf=1",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "plans",
+            "{{threadId}}",
+            "print"
+          ],
+          "query": [
+            {
+              "key": "sections",
+              "value": "fridge,shopping,recipes,prep"
+            },
+            {
+              "key": "pictures",
+              "value": "0"
+            },
+            {
+              "key": "pdf",
+              "value": "1"
+            },
+            {
+              "key": "slot",
+              "value": "w1-dinner-1",
+              "disabled": true,
+              "description": "tick to print just this meal's recipe card"
+            }
+          ]
+        },
+        "description": "HTML print preview. sections: any of fridge, shopping, recipes, prep (default fridge,shopping,recipes; unknown names ignored). pictures=0 drops page pictures. pdf=1 adds the 'Save as PDF' line. slot=<slotId> prints only that meal's recipe card. 404 unknown plan, 410 old plan, 503 recipe lookup down."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('an HTML page', () => { pm.response.to.have.status(200); pm.expect(pm.response.headers.get('Content-Type')).to.include('text/html'); });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "15. Print page counts and drawings",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base}}/api/plans/{{threadId}}/print-summary",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "api",
+            "plans",
+            "{{threadId}}",
+            "print-summary"
+          ]
+        },
+        "description": "What the Print step shows beside its tick boxes: pages each section comes to, { fridge, shopping, recipes, prep }, and pictures: the drawings on those pages, { fridge: [file], ... }, at most 4 each. shopping is 0 until every week is approved. 404 unknown plan, 410 old plan, 503 when the recipe lookup is down."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('page counts and drawings', () => { pm.response.to.have.status(200); const b = pm.response.json(); ['fridge','shopping','recipes','prep'].forEach(k => { pm.expect(b[k]).to.be.a('number'); pm.expect(b.pictures[k]).to.be.an('array'); }); });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "16. Check the targets",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{base}}/api/intake/preview",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "api",
+            "intake",
+            "preview"
+          ]
+        },
+        "description": "The Targets step's numbers before any plan is built: the full profile and its daily calories and protein. 400 with details when an answer needs a fix.",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"about\": {\n    \"sex\": \"female\",\n    \"age\": 40,\n    \"heightCm\": 165,\n    \"weightKg\": 75,\n    \"activity\": \"light\",\n    \"goal\": \"lose\"\n  },\n  \"likes\": [\n    \"chicken\"\n  ],\n  \"dislikes\": [\n    \"cilantro\"\n  ],\n  \"allergies\": [\n    \"peanut\"\n  ],\n  \"cuisines\": [\n    \"thai\",\n    \"mexican\",\n    \"mediterranean\",\n    \"indian\"\n  ]\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('a profile and its targets', () => { pm.response.to.have.status(200); const b = pm.response.json(); pm.expect(b).to.have.property('profile'); pm.expect(b.targets.kcal).to.be.a('number'); pm.expect(b.targets.protein).to.be.a('number'); });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "17. Swap in an Also good pick",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{base}}/api/plans/{{threadId}}/swaps",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "api",
+            "plans",
+            "{{threadId}}",
+            "swaps"
+          ]
+        },
+        "description": "Swaps a meal for one of its \"Also good\" picks: { slotId, recipeId }, or { slotId, foodId } for one of your typed swap foods (one of the two). Its pre-request script picks a meal from a week that isn't approved yet. Waits for that week's review (202). Asked about that week right now: it goes in at once and events stream back. Finished plan: changed at once (200). That week being updated right now: 409. Bad pick: 400.",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"slotId\": \"{{slotId}}\",\n  \"recipeId\": \"{{alsoGoodId}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "// pick a recipe meal with an \"Also good\" pick from a week that isn't approved yet (any week once the plan is done)",
+              "pm.sendRequest(pm.variables.replaceIn('{{base}}/api/plans/{{threadId}}'), (err, res) => {",
+              "  if (err) return;",
+              "  const s = res.json();",
+              "  const open = (s.weeks || []).map((w, i) => ({ w, i })).filter(({ i }) => s.done || !(s.approved || []).includes(i));",
+              "  const slot = open.flatMap(({ w }) => w.slots || []).find(x => x.fill?.type === 'recipe' && x.fill.alsoGood?.some(a => a.recipeId));",
+              "  if (!slot) return;",
+              "  pm.collectionVariables.set('slotId', slot.id);",
+              "  pm.collectionVariables.set('alsoGoodId', slot.fill.alsoGood.find(a => a.recipeId).recipeId);",
+              "});"
+            ]
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('swap taken', () => pm.expect([200, 202, 409]).to.include(pm.response.code));",
+              "console.log(pm.response.text().slice(0, 600));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "18. Take back a swap",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{base}}/api/plans/{{threadId}}/swaps/{{slotId}}",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "api",
+            "plans",
+            "{{threadId}}",
+            "swaps",
+            "{{slotId}}"
+          ]
+        },
+        "description": "Takes back a swap that hasn't gone in yet. 404 when no swap is waiting for that meal."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('removed, or 404 when none was waiting', () => pm.expect([200, 404]).to.include(pm.response.code));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "19. One recipe",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base}}/api/recipes/{{recipeId}}",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "api",
+            "recipes",
+            "{{recipeId}}"
+          ]
+        },
+        "description": "One recipe's ingredients, method and source. Request 2 fills recipeId. 404 for an unknown id; 503 when the recipe lookup is down."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('found', () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "20. Search foods",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base}}/api/foods/search?q=greek yogurt&limit=5",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "api",
+            "foods",
+            "search"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "greek yogurt"
+            },
+            {
+              "key": "limit",
+              "value": "5"
+            }
+          ]
+        },
+        "description": "Whole foods by name, by vector search over the USDA foods. limit is 1 to 20 (default 5). 400 without q; 503 when the search is down."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('results', () => { pm.response.to.have.status(200); pm.expect(pm.response.json().results).to.be.an('array'); });"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

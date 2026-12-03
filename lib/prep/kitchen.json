@@ -1,0 +1,25 @@
+{
+  "note": "Per cooking method: how much raw food fits in one load, and how many loads one session runs. From my earlier prep-planner project (one real home kitchen), the default for everyone.",
+  "equipment": {
+    "grill": {
+      "maxRawGramsPerLoad": 2030,
+      "maxLoads": 3,
+      "source": "one full Costco chicken pack fits in one load (owner, 2026-09-21); grams are an estimate: 1440 g cooked / 0.71"
+    },
+    "oven": {
+      "maxRawGramsPerLoad": 3000,
+      "maxLoads": 2,
+      "source": "two half-sheet pans (owner, 2026-09-21); grams are an estimate at about 1.5 kg a pan"
+    },
+    "stovetop": {
+      "maxRawGramsPerLoad": 4000,
+      "maxLoads": 3,
+      "source": "large pots, not a constraint (owner, 2026-09-21); estimate"
+    },
+    "counter": {
+      "maxRawGramsPerLoad": 5000,
+      "maxLoads": 3,
+      "source": "chopping and mixing at the counter, not a constraint; estimate"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Month of Meals</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@700&family=Karla:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/build.css">
+  <link rel="stylesheet" href="css/review.css">
+  <link rel="stylesheet" href="css/controls.css">
+  <link rel="stylesheet" href="css/details.css">
+  <link rel="stylesheet" href="css/more-details.css">
+  <link rel="stylesheet" href="css/sidebar.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/screens.css">
+  <link rel="stylesheet" href="css/print-step.css">
+  <link rel="icon" href="/art/dishes/yogurt-bowl.webp">
+</head>
+<body>
+  <div class="shell">
+    <nav id="sidebar" class="sidebar" aria-label="Steps"></nav>
+    <div class="main">
+      <main>
+        <form id="screen-form" class="screen" novalidate></form>
+      </main>
+      <footer id="footer" class="footer"></footer>
+    </div>
+  </div>
+  <!-- the Build step's drawings and tips (week-view.js needs the three before it) -->
+  <script src="display-title.js"></script>
+  <script src="dish-art.js"></script>
+  <script src="ingredient-art.js"></script>
+  <script src="week-view.js"></script>
+  <script src="tips.js"></script>
+  <script src="intake-model.js"></script>
+  <script src="food-check.js"></script>
+  <script src="plan-view.js"></script>
+  <script src="print-model.js"></script>
+  <script type="module" src="app/main.js"></script>
+</body>
+</html>

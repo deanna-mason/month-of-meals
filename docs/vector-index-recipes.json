@@ -1,0 +1,6 @@
+{ "fields": [
+  { "type": "vector", "path": "embedding", "numDimensions": 1024, "similarity": "cosine" },
+  { "type": "filter", "path": "cuisine" }, { "type": "filter", "path": "mealRole" },
+  { "type": "filter", "path": "diet" }, { "type": "filter", "path": "equipment" },
+  { "type": "filter", "path": "macros.kcal" }, { "type": "filter", "path": "macros.protein" }
+] }

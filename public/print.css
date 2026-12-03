@@ -1,0 +1,163 @@
+/* The printable plan (/plans/:id/print): fridge pages (landscape), shopping sheets, recipe cards, prep sheets. On screen it is the
+   print preview at paper size. Page sizes match lib/pages/print-sizes.js: change them together. */
+:root{
+  --bg:#fdfdfb; --paper:#fff; --ink:#2b3440; --ink2:#4a5260; --navy:#2f4a73; --tint:#eef2f8;
+  --rule:#d5dbe2; --soft:#d9e0ea; --zebra:#f7f9fc;
+  --text:"Karla","Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--text);font-size:13px;line-height:1.4;
+     -webkit-text-size-adjust:100%}
+b,strong{font-weight:700}
+.muted{color:var(--ink2)}
+*{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+
+/* ---------- the preview bar (screen only) ---------- */
+.bar{position:sticky;top:0;z-index:9;display:flex;flex-wrap:wrap;gap:.5rem 1rem;align-items:center;
+     background:var(--bg);border-bottom:1px solid var(--rule);padding:10px max(16px,2vw)}
+.bar h1{font-size:15px;margin:0;font-weight:700}
+.bar h1 em{font-style:normal;font-weight:400;color:var(--ink2);margin-left:.3em}
+.bar nav{display:flex;gap:4px 14px;margin-left:auto;flex-wrap:wrap;align-items:center}
+.bar a{font-size:13.5px;font-weight:700;color:var(--navy);text-decoration:underline;text-underline-offset:3px}
+.bar button{font:inherit;font-size:14px;font-weight:700;color:#fff;background:var(--navy);border:0;border-radius:999px;
+            padding:9px 22px;cursor:pointer}
+.bar :focus-visible{outline:2px solid var(--navy);outline-offset:3px}
+.pdfhint{flex-basis:100%;margin:0;font-size:13px;color:var(--ink2)}
+.sheet{padding:24px 16px 48px;display:flex;flex-direction:column;align-items:center;gap:28px}
+
+/* ---------- a sheet of paper ---------- */
+.page{position:relative;background:var(--paper);width:8.5in;min-height:11in;max-width:100%;
+      padding:.45in .5in;box-shadow:0 2px 14px rgba(30,40,60,.13);border:1px solid #ecece6}
+.page.fridge{width:11in;min-height:8.5in;padding:.4in .45in}
+.pic{position:absolute;top:.3in;right:.5in;width:.8in;height:auto;max-height:.62in;object-fit:contain;object-position:right top}
+/* a page with a drawing keeps its title row as tall as the drawing, so the drawing never sits on the content */
+.pic + .wh{min-height:.62in}
+.fridge>.pic{width:.8in;top:.25in;right:.45in}
+.fridge .wh{margin-bottom:6px}
+
+/* page titles: hand-lettered; what follows them is Karla */
+.wh{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:0 1.25in 14px 0}
+.page h2,.rtitle{font-family:"Amatic SC","Karla",cursive;font-weight:700;color:var(--ink);letter-spacing:.01em}
+.wh h2{margin:0;font-size:44px;line-height:1}
+.wh h2 small,.wh h2 em,.rtitle small{font-family:var(--text);font-size:15px;font-weight:700;color:var(--ink2);margin-left:10px;letter-spacing:.06em}
+/* the week's dates in small capitals, no smaller than the 12.5px floor */
+.wh h2 small{text-transform:uppercase;font-size:12.5px;letter-spacing:.08em}
+.wh h2 em{font-style:normal;font-size:12.5px;letter-spacing:0;color:#8a5a00;background:#fff6e0;padding:1px 6px;border-radius:4px}
+.wt{font-size:13px;color:var(--ink2)}
+
+/* ---------- fridge page: full day columns, the table fills the page ---------- */
+.fridge{display:flex;flex-direction:column}
+.grid{width:100%;flex:1 1 auto;border-collapse:collapse;table-layout:fixed}
+.grid thead td{width:.95in;border:0;background:transparent}
+.grid thead th{font-size:13.5px;font-weight:700;color:var(--navy);letter-spacing:.03em;padding:2px 0 6px;
+               border-bottom:2px solid var(--navy)}
+.grid th[scope=row]{font-size:12.5px;font-weight:700;color:var(--navy);text-align:left;vertical-align:top;
+                    padding:10px 8px 10px 0;border-top:1px solid var(--rule)}
+.grid td{border:1px solid var(--rule);padding:9px 9px;vertical-align:top;text-align:left}
+.grid tbody tr:nth-child(even) td{background:var(--zebra)}
+.grid td.empty{background:transparent}
+.dish{display:block;font-weight:700;overflow-wrap:break-word;hyphens:auto;font-size:calc(11px + 16px / var(--rows,4));line-height:1.2}
+.dd{display:block;font-size:12.5px;color:var(--ink2);margin-top:3px;line-height:1.3}
+.grid td.out .dish{color:var(--ink2)}
+.prep{display:grid;grid-template-columns:auto 1fr;gap:0 12px;align-items:baseline;margin-top:12px}
+.tw{font-size:13px;color:var(--navy)}
+.prepline{margin:0 0 2px;font-size:12.5px;line-height:1.4}
+.prepline b{color:var(--ink)}
+
+/* ---------- shopping: two columns a page, name on the left, amount on the right ---------- */
+.shoplist{display:grid;grid-template-columns:1fr 1fr;gap:0 .35in;align-items:start}
+.shop{margin:0 0 12px}
+.shop header{display:flex;align-items:baseline;gap:8px;border-bottom:1px solid var(--soft);padding-bottom:2px;margin-bottom:2px}
+.shop h3{margin:0;font-size:13.5px;line-height:20px;font-weight:700;color:var(--navy)}
+.shop h3 .more,.count{font-size:12.5px;font-weight:400;color:var(--ink2)}
+.count{margin-left:auto}
+.sub{margin:2px 0 4px;font-size:12.5px;line-height:18px;color:var(--ink2)}
+.shop ul{list-style:none;margin:0;padding:0}
+.shop li{padding:3px 0;font-size:12.5px;line-height:18px}
+.shop label{display:grid;grid-template-columns:16px 1fr auto;column-gap:6px;align-items:start}
+.shop .q{text-align:right;white-space:nowrap;color:var(--ink);padding-left:8px}
+.shop .note{grid-column:2 / -1;font-style:normal;line-height:17px;color:var(--ink2)}
+input[type=checkbox]{appearance:none;-webkit-appearance:none;width:11px;height:11px;margin:4px 0 0;border:1.3px solid var(--navy);
+                     border-radius:2px;background:#fff;flex-shrink:0}
+input[type=checkbox]:checked{background:var(--navy)}
+
+/* ---------- recipe cards: two half sheets a page with a cut line, or a page of its own ---------- */
+.page.cards{padding:.3in .5in;display:flex;flex-direction:column}
+/* a half card is at least half the sheet, so the cut line sits in the middle; a card the estimate got wrong grows and
+   takes the next sheet rather than losing text */
+.recipe{position:relative;min-height:5.08in;padding:.2in 0;break-inside:avoid;page-break-inside:avoid}
+.cards.full .recipe{min-height:0}
+/* no taller than the title and its line under it, so the drawing never reaches the columns */
+.recipe>.pic{top:.2in;right:0;width:.9in;height:.68in;object-fit:contain;object-position:right top}
+.cut{position:relative;border-top:1.5px dashed var(--ink2);height:0;margin:.1in -.2in}
+.cut span{position:absolute;left:0;top:-11px;font-size:15px;line-height:1;color:var(--ink2);background:#fff;padding-right:4px}
+.rc{display:inline-block;vertical-align:.45em;margin-right:4px;font-family:var(--text);font-size:12.5px;line-height:16px;
+    font-weight:700;letter-spacing:0;color:#fff;background:var(--navy);padding:0 6px;border-radius:4px}
+.rtitle{margin:4px 1.25in 2px 0;font-size:34px;line-height:1.05}
+.rw{margin:4px 1.25in 0 0;font-size:12.5px;color:var(--ink2)}
+.rw b{color:var(--ink)}
+.rcols{display:grid;grid-template-columns:32% 1fr;gap:.25in;margin-top:14px}
+.rcols h4{margin:0 0 4px;font-size:13px;font-weight:700;color:var(--navy)}
+.rl,.rd{margin:0;font-size:12.5px;line-height:1.42}
+.rl{list-style:none;padding:0}
+.rl b{font-weight:700}
+.rd{padding-left:18px}
+.rd li{margin:0 0 3px}
+.rnotes{margin-top:10px;border-top:1px solid var(--soft);padding-top:5px}
+.rn{margin:0;font-size:12.5px;line-height:1.42}
+.rn b{color:var(--navy)}
+.rsrc{margin:4px 0 0;font-size:10.5px;line-height:1.3;color:var(--ink2);overflow-wrap:anywhere}
+
+/* ---------- prep sheet: one per prep session ---------- */
+.prepsec{margin:0 0 6px}
+.prepsec header{display:flex;align-items:baseline;gap:8px;border-bottom:1px solid var(--soft);padding-bottom:3px;margin-top:14px}
+.prepsec h3,.box h3{margin:0;font-size:13.5px;font-weight:700;color:var(--navy)}
+.jobs{list-style:none;margin:0;padding:0}
+.jobs li{padding:5px 0;font-size:13px;line-height:1.35}
+.jobs label{display:flex;gap:10px;align-items:flex-start}
+.jobs input{margin-top:3px}
+.job{flex:1}
+.job .w{display:block;font-size:12.5px;color:var(--ink2)}
+.tag{display:inline-block;line-height:16px;font-size:12.5px;font-weight:700;color:var(--navy);border:1.2px solid var(--navy);
+     border-radius:4px;padding:0 5px}
+.box{margin-top:18px;border:1.5px solid #c9d3e3;border-radius:10px;padding:12px 14px;font-size:13px;line-height:1.5}
+.box h3{margin:6px 0 2px}
+.box h3:first-child{margin-top:0}
+.box ul{margin:2px 0 6px;padding-left:18px}
+.box p{margin:2px 0}
+.prepday>.prepline{font-size:12.5px;color:var(--ink2)}
+/* "less if you overlap steps": tucked under the header it belongs to */
+.prepday>.prepline.overlap{margin:-10px 0 8px}
+
+/* ---------- phone width (screen only: a printed letter page is 816px wide too): sheets shrink to the screen; the fridge grid scrolls inside its sheet ---------- */
+@media screen and (max-width:820px){
+  .sheet{padding:16px 16px 40px}
+  .page,.page.fridge{width:100%;min-height:0;padding:20px 16px}
+  .page.fridge{overflow-x:auto}
+  /* whole words only on a phone: the grid is wider than the screen and scrolls inside its sheet */
+  .grid{min-width:980px}
+  .dish{overflow-wrap:normal;hyphens:manual;font-size:14px}
+  .pic,.fridge>.pic{width:64px;top:14px;right:14px}
+  .wh{margin-right:76px}
+  .wh h2{font-size:36px}
+  .shoplist{grid-template-columns:1fr}
+  .recipe,.cards.full .recipe{min-height:0}
+  .rtitle,.rw{margin-right:76px}
+  .rcols{grid-template-columns:1fr}
+}
+
+/* ---------- paper: letter; fridge pages landscape. Each .page is planned as one sheet; nothing is clipped, a sheet that
+   outgrows its plan (a font that didn't load) runs onto more paper ---------- */
+@page{size:letter portrait;margin:0}
+@page fridge{size:letter landscape;margin:0}
+@media print{
+  html,body{background:#fff}
+  .bar{display:none}
+  .sheet{display:block;padding:0}
+  /* a hair under the sheet: a box exactly a page tall makes Chrome add a blank page after it */
+  .page{width:8.5in;min-height:10.97in;max-width:none;margin:0;border:0;box-shadow:none;
+        break-after:page;page-break-after:always}
+  .page:last-child{break-after:auto;page-break-after:auto}
+  .page.fridge{page:fridge;width:11in;min-height:8.47in}
+}

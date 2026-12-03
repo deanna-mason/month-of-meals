@@ -1,0 +1,229 @@
+{
+  "sets": [
+    {
+      "name": "Cottage cheese, strawberries, almonds",
+      "items": [
+        {
+          "fdcId": 328841,
+          "name": "Cheese, cottage, lowfat, 2% milkfat",
+          "grams": 150
+        },
+        {
+          "fdcId": 2346409,
+          "name": "Strawberries, raw",
+          "grams": 100
+        },
+        {
+          "fdcId": 170567,
+          "name": "Nuts, almonds",
+          "grams": 15
+        }
+      ]
+    },
+    {
+      "name": "Greek yogurt, blueberries, walnuts",
+      "items": [
+        {
+          "fdcId": 330137,
+          "name": "Yogurt, Greek, plain, nonfat",
+          "grams": 170
+        },
+        {
+          "fdcId": 2346411,
+          "name": "Blueberries, raw",
+          "grams": 75
+        },
+        {
+          "fdcId": 170187,
+          "name": "Nuts, walnuts, english",
+          "grams": 15
+        }
+      ]
+    },
+    {
+      "name": "Hard-boiled eggs, apple",
+      "items": [
+        {
+          "fdcId": 173424,
+          "name": "Egg, whole, cooked, hard-boiled",
+          "grams": 100
+        },
+        {
+          "fdcId": 171688,
+          "name": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
+          "grams": 180
+        }
+      ]
+    },
+    {
+      "name": "Roasted chicken breast, apple",
+      "items": [
+        {
+          "fdcId": 171477,
+          "name": "Chicken, broilers or fryers, breast, meat only, cooked, roasted",
+          "grams": 80
+        },
+        {
+          "fdcId": 171688,
+          "name": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
+          "grams": 150
+        }
+      ]
+    },
+    {
+      "name": "Hummus, baby carrots, pumpkin seeds",
+      "items": [
+        {
+          "fdcId": 321358,
+          "name": "Hummus, commercial",
+          "grams": 60
+        },
+        {
+          "fdcId": 2258587,
+          "name": "Carrots, baby, raw",
+          "grams": 100
+        },
+        {
+          "fdcId": 170557,
+          "name": "Seeds, pumpkin and squash seed kernels, roasted, without salt",
+          "grams": 15
+        }
+      ]
+    },
+    {
+      "name": "Mozzarella cheese, grapes",
+      "items": [
+        {
+          "fdcId": 170847,
+          "name": "Cheese, mozzarella, part skim milk",
+          "grams": 40
+        },
+        {
+          "fdcId": 174683,
+          "name": "Grapes, red or green (European type, such as Thompson seedless), raw",
+          "grams": 100
+        }
+      ]
+    },
+    {
+      "name": "Edamame, clementine",
+      "items": [
+        {
+          "fdcId": 168411,
+          "name": "Edamame, frozen, prepared",
+          "grams": 150
+        },
+        {
+          "fdcId": 168195,
+          "name": "Clementines, raw",
+          "grams": 75
+        }
+      ]
+    },
+    {
+      "name": "Apple, peanut butter",
+      "items": [
+        {
+          "fdcId": 171688,
+          "name": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
+          "grams": 150
+        },
+        {
+          "fdcId": 172470,
+          "name": "Peanut butter, smooth style, without salt",
+          "grams": 16
+        }
+      ]
+    },
+    {
+      "name": "Roasted turkey breast, cucumber, whole-wheat crackers",
+      "items": [
+        {
+          "fdcId": 171496,
+          "name": "Turkey, whole, breast, meat only, cooked, roasted",
+          "grams": 60
+        },
+        {
+          "fdcId": 2346406,
+          "name": "Cucumber, with peel, raw",
+          "grams": 100
+        },
+        {
+          "fdcId": 172749,
+          "name": "Crackers, whole-wheat",
+          "grams": 15
+        }
+      ]
+    },
+    {
+      "name": "Pear, cheddar cheese",
+      "items": [
+        {
+          "fdcId": 746773,
+          "name": "Pears, raw, bartlett",
+          "grams": 150
+        },
+        {
+          "fdcId": 328637,
+          "name": "Cheese, cheddar",
+          "grams": 28
+        }
+      ]
+    },
+    {
+      "name": "Tuna, celery, whole-wheat crackers",
+      "items": [
+        {
+          "fdcId": 334194,
+          "name": "Fish, tuna, light, canned in water, drained solids",
+          "grams": 85
+        },
+        {
+          "fdcId": 2346405,
+          "name": "Celery, raw",
+          "grams": 60
+        },
+        {
+          "fdcId": 172749,
+          "name": "Crackers, whole-wheat",
+          "grams": 20
+        }
+      ]
+    },
+    {
+      "name": "Cottage cheese, pineapple",
+      "items": [
+        {
+          "fdcId": 328841,
+          "name": "Cheese, cottage, lowfat, 2% milkfat",
+          "grams": 150
+        },
+        {
+          "fdcId": 169124,
+          "name": "Pineapple, raw, all varieties",
+          "grams": 100
+        }
+      ]
+    },
+    {
+      "name": "Greek yogurt, raspberries, chia seeds",
+      "items": [
+        {
+          "fdcId": 330137,
+          "name": "Yogurt, Greek, plain, nonfat",
+          "grams": 170
+        },
+        {
+          "fdcId": 2346410,
+          "name": "Raspberries, raw",
+          "grams": 75
+        },
+        {
+          "fdcId": 170554,
+          "name": "Seeds, chia seeds, dried",
+          "grams": 10
+        }
+      ]
+    }
+  ]
+}

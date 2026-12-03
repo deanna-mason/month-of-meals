@@ -1,0 +1,16 @@
+{
+  "poultry":         { "productId": 135, "name": "Cooked poultry dishes", "fridge": { "min": 3, "max": 4 }, "freezer": { "min": 120, "max": 180 }, "pantry": null },
+  "fish":            { "productId": 148, "name": "Cooked fish", "fridge": { "min": 3, "max": 4 }, "freezer": { "min": 30, "max": 60 }, "pantry": null },
+  "shellfish":       { "productId": 162, "name": "Cooked shellfish", "fridge": { "min": 3, "max": 4 }, "freezer": { "min": 30, "max": 90 }, "pantry": null },
+  "meat-dish":       { "productId": 173, "name": "Leftovers with meat, fish, poultry or egg", "fridge": { "min": 3, "max": 4 }, "freezer": { "min": 60, "max": 90 }, "pantry": null },
+  "veg-dish":        { "productId": 174, "name": "Leftovers without meat, fish, poultry or egg", "fridge": { "min": 3, "max": 4 }, "freezer": { "min": 30, "max": 60 }, "pantry": null },
+  "pasta":           { "productId": 177, "name": "Cooked pasta", "fridge": { "min": 3, "max": 5 }, "freezer": { "min": 30, "max": 60 }, "pantry": null },
+  "rice":            { "productId": 178, "name": "Cooked rice", "fridge": { "min": 4, "max": 6 }, "freezer": { "min": 180, "max": 180 }, "pantry": null },
+  "soup-stew":       { "productId": 193, "name": "Soup, stews", "fridge": { "min": 3, "max": 4 }, "freezer": { "min": 60, "max": 90 }, "pantry": null },
+  "casserole":       { "productId": 194, "name": "Casseroles", "fridge": { "min": 3, "max": 4 }, "freezer": null, "pantry": null },
+  "quinoa":          { "productId": 426, "name": "Quinoa, cooked", "fridge": { "min": 6, "max": 7 }, "freezer": { "min": 180, "max": 360 }, "pantry": null },
+  "hard-boiled-egg": { "productId": 23, "name": "Eggs, hard boiled", "fridge": { "min": 7, "max": 7 }, "freezer": null, "pantry": null },
+  "chicken-salad":   { "productId": 418, "name": "Chicken salad", "fridge": { "min": 3, "max": 4 }, "freezer": null, "pantry": null },
+  "pasta-salad":     { "productId": 420, "name": "Pasta salad", "fridge": { "min": 3, "max": 5 }, "freezer": null, "pantry": null },
+  "seafood-salad":   { "productId": 417, "name": "Seafood salads", "fridge": { "min": 3, "max": 4 }, "freezer": null, "pantry": null }
+}

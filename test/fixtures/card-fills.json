@@ -1,0 +1,944 @@
+{
+ "Mexican Street Chicken": {
+  "slot": {
+   "id": "w2-dinner-7",
+   "kind": "dinner",
+   "days": [
+    "Sun"
+   ]
+  },
+  "fill": {
+   "type": "recipe",
+   "recipeId": "rnlg-1341353",
+   "title": "Mexican Street Chicken",
+   "portion": 1,
+   "servings": 4,
+   "lines": [
+    {
+     "name": "chicken",
+     "fdcId": 171052,
+     "grams": 197
+    },
+    {
+     "name": "chile powder",
+     "fdcId": 171319,
+     "grams": 4
+    },
+    {
+     "name": "oregano",
+     "fdcId": 171328,
+     "grams": 1
+    },
+    {
+     "name": "cloves",
+     "fdcId": 1104647,
+     "grams": 0
+    },
+    {
+     "name": "cinnamon",
+     "fdcId": 171320,
+     "grams": 1
+    },
+    {
+     "name": "cloves",
+     "fdcId": 1104647,
+     "grams": 6
+    },
+    {
+     "name": "apple cider vinager",
+     "fdcId": 173469,
+     "grams": 45
+    },
+    {
+     "name": "orange juice",
+     "fdcId": 169098,
+     "grams": 62
+    },
+    {
+     "name": "salt",
+     "fdcId": 173468,
+     "grams": 6
+    },
+    {
+     "name": "green onions",
+     "fdcId": 170005,
+     "grams": null
+    },
+    {
+     "name": "olive oil",
+     "fdcId": 171413,
+     "grams": 14
+    }
+   ],
+   "ingredients": [
+    "1 Whole chicken, Butterflied",
+    "1 1/2 teaspoons ancho chile powder",
+    "1 teaspoon Oregano",
+    "1 pinch cloves",
+    "1/2 teaspoon cinnamon",
+    "2 cloves garlic, finely minced",
+    "3 tablespoon apple cider vinager",
+    "1/4 cup orange juice",
+    "1 teaspoon salt",
+    "2 bunches green onions",
+    "1 tablespoon olive oil for brushing the onions"
+   ]
+  }
+ },
+ "Savory Lentil Cakes": {
+  "slot": {
+   "id": "w4-breakfast-2",
+   "kind": "breakfast",
+   "days": [
+    "Wed",
+    "Thu"
+   ]
+  },
+  "fill": {
+   "type": "recipe",
+   "recipeId": "rnlg-1392706",
+   "title": "Savory Lentil Cakes Or Pancakes",
+   "portion": 2,
+   "servings": 4,
+   "lines": [
+    {
+     "name": "flour",
+     "fdcId": 168894,
+     "grams": 125
+    },
+    {
+     "name": "yogurt",
+     "fdcId": 2259793,
+     "grams": 123
+    },
+    {
+     "name": "+",
+     "fdcId": 173950,
+     "grams": 19
+    },
+    {
+     "name": "green chillies paste",
+     "fdcId": 170497,
+     "grams": 5
+    },
+    {
+     "name": "ginger paste",
+     "fdcId": 169231,
+     "grams": 2
+    },
+    {
+     "name": "turmeric",
+     "fdcId": 172231,
+     "grams": 3
+    },
+    {
+     "name": "zucchini also",
+     "fdcId": 169291,
+     "grams": 47
+    },
+    {
+     "name": "sugar",
+     "fdcId": 746784,
+     "grams": 12
+    },
+    {
+     "name": "baking soda",
+     "fdcId": 175040,
+     "grams": 5
+    },
+    {
+     "name": "mustard seeds",
+     "fdcId": 170929,
+     "grams": 6
+    },
+    {
+     "name": "sesame seeds",
+     "fdcId": 169412,
+     "grams": 8
+    },
+    {
+     "name": "asafoetida",
+     "fdcId": null,
+     "grams": null
+    }
+   ],
+   "ingredients": [
+    "1 cup Oondhwa Flour or Cornmeal (Oondhwa or handva flour is widely available in Indian grocery stores. Lot of people grind this mix at home. Basically, it is equal portion",
+    "1/2 cup Plain Yogurt",
+    "2 tablespoons Oil + 2 teaspoons for the batter",
+    "1.5 teaspoons Green Chillies paste",
+    "1 teaspoon ginger paste",
+    "1 teaspoon Turmeric powder",
+    "1/2 to 1/4 cups Bottle - gourd , grated you can use Zucchini also",
+    "1 tablespoon Sugar or Jaggery",
+    "Salt to taste",
+    "1 teaspoon baking soda",
+    "1 tablespoon Mustard seeds",
+    "1 tablespoon Sesame seeds",
+    "few Curry leaves optional if you don 't have it.",
+    "Pinch Asafoetida"
+   ]
+  }
+ },
+ "Lemon-Oregano Chicken": {
+  "slot": {
+   "id": "w4-lunch-3",
+   "kind": "lunch",
+   "days": [
+    "Fri",
+    "Sat"
+   ]
+  },
+  "fill": {
+   "type": "recipe",
+   "recipeId": "rnlg-1464926",
+   "title": "Lemon-Oregano Chicken Breasts",
+   "portion": 1.5,
+   "servings": 6,
+   "lines": [
+    {
+     "name": "extra-virgin olive oil",
+     "fdcId": 171413,
+     "grams": 54
+    },
+    {
+     "name": "lemons",
+     "fdcId": 167746,
+     "grams": null
+    },
+    {
+     "name": "oregano",
+     "fdcId": 171328,
+     "grams": 3
+    },
+    {
+     "name": "garlic",
+     "fdcId": 1104647,
+     "grams": 9
+    },
+    {
+     "name": "paprika",
+     "fdcId": 171329,
+     "grams": 5
+    },
+    {
+     "name": "kosher salt",
+     "fdcId": 173468,
+     "grams": 9
+    },
+    {
+     "name": "freshly ground black pepper",
+     "fdcId": 170931,
+     "grams": 1
+    },
+    {
+     "name": "chicken",
+     "fdcId": 171052,
+     "grams": 1020
+    }
+   ],
+   "ingredients": [
+    "Marinade:",
+    "1/4 cup extra-virgin olive oil",
+    "Finely grated zest and juice of 2 lemons",
+    "1 tablespoon dried oregano",
+    "1 tablespoon minced garlic",
+    "2 teaspoons paprika",
+    "1 1/2 teaspoons kosher salt",
+    "1/2 teaspoon freshly ground black pepper",
+    "Chicken:",
+    "6 boneless, skinless chicken breast halves, about 6 ounces each"
+   ]
+  }
+ },
+ "Breakfast Rice Bowls": {
+  "slot": {
+   "id": "w2-breakfast-1",
+   "kind": "breakfast",
+   "days": [
+    "Mon",
+    "Tue"
+   ]
+  },
+  "fill": {
+   "type": "recipe",
+   "recipeId": "rnlg-1362990",
+   "title": "Breakfast Rice Bowls With Smoked Fish",
+   "portion": 2,
+   "servings": 4,
+   "lines": [
+    {
+     "name": "scallions",
+     "fdcId": 170005,
+     "grams": null
+    },
+    {
+     "name": "ginger",
+     "fdcId": 169231,
+     "grams": 3
+    },
+    {
+     "name": "extra-virgin olive oil",
+     "fdcId": 171413,
+     "grams": 27
+    },
+    {
+     "name": "rice vinegar",
+     "fdcId": 172237,
+     "grams": 15
+    },
+    {
+     "name": "soy sauce",
+     "fdcId": 174277,
+     "grams": 5
+    },
+    {
+     "name": "sesame seeds",
+     "fdcId": 169412,
+     "grams": 3
+    },
+    {
+     "name": "red pepper",
+     "fdcId": 170108,
+     "grams": 0
+    },
+    {
+     "name": "rice vinegar",
+     "fdcId": 172237,
+     "grams": 60
+    },
+    {
+     "name": "sugar",
+     "fdcId": 746784,
+     "grams": 36
+    },
+    {
+     "name": "kosher salt",
+     "fdcId": 173468,
+     "grams": 6
+    },
+    {
+     "name": "cucumbers",
+     "fdcId": 2346406,
+     "grams": 602
+    },
+    {
+     "name": "daikon",
+     "fdcId": null,
+     "grams": null
+    },
+    {
+     "name": "radishes",
+     "fdcId": 169276,
+     "grams": 18
+    },
+    {
+     "name": "daikon",
+     "fdcId": null,
+     "grams": null
+    },
+    {
+     "name": "yogurt",
+     "fdcId": 2259793,
+     "grams": 245
+    },
+    {
+     "name": "lemon juice",
+     "fdcId": 167747,
+     "grams": 15
+    }
+   ],
+   "ingredients": [
+    "1 bunch scallions, chopped",
+    "1 1/2-inch piece ginger, peeled, finely grated",
+    "2 tablespoons extra-virgin olive oil",
+    "1 tablespoons unseasoned rice vinegar",
+    "1 teaspoon soy sauce",
+    "1 teaspoon toasted sesame seeds",
+    "Pinch of crushed red pepper flakes",
+    "Kosher salt",
+    "1/4 cup unseasoned rice vinegar",
+    "3 tablespoons sugar",
+    "1 teaspoon kosher salt, plus more",
+    "2 Persian cucumbers, thinly sliced",
+    "1 (4-inch) piece daikon, peeled, thinly sliced",
+    "4 radishes, trimmed, thinly sliced",
+    "1 (4-inch) piece daikon, peeled, coarsely grated",
+    "1 cup plain Greek yogurt",
+    "1 tablespoon fresh lemon juice",
+    "Kosher salt",
+    "Hot-smoked salmon or whitefish, cooked rice, salmon or trout roe, furikake or toasted sesame seeds, and/or pickled ginger (for serving)"
+   ]
+  }
+ },
+ "Salmon Tikka": {
+  "slot": {
+   "id": "w1-dinner-7",
+   "kind": "dinner",
+   "days": [
+    "Sun"
+   ]
+  },
+  "fill": {
+   "type": "recipe",
+   "recipeId": "rnlg-1355590",
+   "title": "Salmon Tikka",
+   "portion": 0.5,
+   "servings": 4,
+   "lines": [
+    {
+     "name": "salmon",
+     "fdcId": 175167,
+     "grams": 1584
+    },
+    {
+     "name": "oil",
+     "fdcId": 172370,
+     "grams": null
+    },
+    {
+     "name": "shredded lettuce",
+     "fdcId": 169248,
+     "grams": null
+    },
+    {
+     "name": "breads",
+     "fdcId": 172688,
+     "grams": null
+    },
+    {
+     "name": "natural yoghurt",
+     "fdcId": 2259793,
+     "grams": 207
+    },
+    {
+     "name": "ground cumin",
+     "fdcId": 170923,
+     "grams": 2
+    },
+    {
+     "name": "garam masala",
+     "fdcId": 170924,
+     "grams": 4
+    },
+    {
+     "name": "chilli powder",
+     "fdcId": 171319,
+     "grams": 4
+    },
+    {
+     "name": "lemon",
+     "fdcId": 167746,
+     "grams": 29
+    },
+    {
+     "name": "oil",
+     "fdcId": 172370,
+     "grams": 27
+    },
+    {
+     "name": "salt",
+     "fdcId": 173468,
+     "grams": 9
+    },
+    {
+     "name": "turmeric",
+     "fdcId": 172231,
+     "grams": 2
+    },
+    {
+     "name": "tomato",
+     "fdcId": 170457,
+     "grams": 6
+    },
+    {
+     "name": "garlic",
+     "fdcId": 1104647,
+     "grams": 9
+    },
+    {
+     "name": "knob of fresh root ginger",
+     "fdcId": 169231,
+     "grams": null
+    }
+   ],
+   "ingredients": [
+    "4 x 200g skinless salmon fillets",
+    "Groundnut oil",
+    "Shredded lettuce, grated carrot, sliced tomatoes and cucumber, to serve",
+    "Naan breads, to serve",
+    "For the tandoori marinade",
+    "200ml natural yoghurt",
+    "1 tsp ground cumin",
+    "2 tsp garam masala",
+    "1-2 tsp hot chilli powder",
+    "Juice of half a lemon",
+    "2 tbsp groundnut oil",
+    "11/2 tsp salt",
+    "1/2 tsp turmeric",
+    "2 tsp tomato puree",
+    "3 small garlic cloves, peeled and crushed",
+    "Large knob of fresh root ginger, peeled and finely grated"
+   ]
+  }
+ },
+ "Indian Salmon Salad": {
+  "slot": {
+   "id": "w2-dinner-5",
+   "kind": "dinner",
+   "days": [
+    "Fri"
+   ]
+  },
+  "fill": {
+   "type": "recipe",
+   "recipeId": "rnlg-1409274",
+   "title": "Indian Salmon Salad With Spiced Beans, Flat Breads, Mango Chutney And Yoghurt",
+   "portion": 0.5,
+   "servings": 2,
+   "lines": [
+    {
+     "name": "salmon",
+     "fdcId": 175167,
+     "grams": null
+    },
+    {
+     "name": "salmon",
+     "fdcId": 175167,
+     "grams": 792
+    },
+    {
+     "name": "natural yoghurt",
+     "fdcId": 2259793,
+     "grams": 31
+    },
+    {
+     "name": "curry powder",
+     "fdcId": 170924,
+     "grams": 4
+    },
+    {
+     "name": "oil",
+     "fdcId": 172370,
+     "grams": 5
+    },
+    {
+     "name": "beans",
+     "fdcId": 174285,
+     "grams": null
+    },
+    {
+     "name": "cannellini beans",
+     "fdcId": 173754,
+     "grams": 400
+    },
+    {
+     "name": "garlic",
+     "fdcId": 1104647,
+     "grams": 12
+    },
+    {
+     "name": "red thai chili",
+     "fdcId": 170106,
+     "grams": 45
+    },
+    {
+     "name": "cumin seeds",
+     "fdcId": 170923,
+     "grams": 0
+    },
+    {
+     "name": "tomatoes",
+     "fdcId": 170457,
+     "grams": 246
+    },
+    {
+     "name": "mint",
+     "fdcId": 173475,
+     "grams": 2
+    },
+    {
+     "name": "lemon",
+     "fdcId": 167746,
+     "grams": 58
+    },
+    {
+     "name": "wholegrain flatbreads",
+     "fdcId": 168893,
+     "grams": null
+    },
+    {
+     "name": "natural yoghurt",
+     "fdcId": 2259793,
+     "grams": 31
+    },
+    {
+     "name": "mango",
+     "fdcId": 169910,
+     "grams": 21
+    },
+    {
+     "name": "lemon",
+     "fdcId": 167746,
+     "grams": null
+    }
+   ],
+   "ingredients": [
+    "Salmon and marinade",
+    "2 wild salmon fillets (I buy frozen wild salmon as it is much cheaper than fresh, and most 'fresh salmon' has been frozen at sea and just defrosted in store)",
+    "2 tablespoons plain natural yoghurt (low fat is fine)",
+    "2 teaspoons curry powder (I like Sharwoods Madras powder)",
+    "1 teaspoon oil (I used coconut oil but any oil is fine)",
+    "Spiced Indian beans and extras",
+    "1 can cannellini beans, drained and rinsed",
+    "4 cloves garlic, peeled and sliced",
+    "1 red Thai chili, left whole (If you don't have a fresh chili you could use a pinch of chili flakes)",
+    "1 pinch cumin seeds or half a teaspoon of ground cumin",
+    "2 tomatoes, chopped into small cubes around 1cm square",
+    "10 mint leaves, finely shredded",
+    "1 lemon or lime, juiced",
+    "Salt to taste",
+    "1-2 wholegrain flatbreads per person",
+    "2 tablespoons plain natural yoghurt",
+    "2 tablespoons mango chutney (I like Sharwoods)",
+    "lemon or lime wedges"
+   ]
+  }
+ },
+ "Herb Chicken And Rice": {
+  "slot": {
+   "id": "w4-lunch-2",
+   "kind": "lunch",
+   "days": [
+    "Wed",
+    "Thu"
+   ]
+  },
+  "fill": {
+   "type": "recipe",
+   "recipeId": "rnlg-1378614",
+   "title": "Herb Chicken And Rice",
+   "portion": 0.75,
+   "servings": 3,
+   "lines": [
+    {
+     "name": "chicken",
+     "fdcId": 171052,
+     "grams": null
+    },
+    {
+     "name": "chicken",
+     "fdcId": 171052,
+     "grams": 680
+    },
+    {
+     "name": "water",
+     "fdcId": 173647,
+     "grams": 355
+    },
+    {
+     "name": "salt",
+     "fdcId": 173468,
+     "grams": 6
+    },
+    {
+     "name": "bayleaf",
+     "fdcId": 170917,
+     "grams": null
+    },
+    {
+     "name": "peppercorns",
+     "fdcId": 170931,
+     "grams": 0
+    },
+    {
+     "name": "garlic",
+     "fdcId": 1104647,
+     "grams": 12
+    },
+    {
+     "name": "ginger",
+     "fdcId": 169231,
+     "grams": 2
+    },
+    {
+     "name": "serrano",
+     "fdcId": 169395,
+     "grams": 12
+    },
+    {
+     "name": "white onion",
+     "fdcId": 170000,
+     "grams": 55
+    },
+    {
+     "name": "mint",
+     "fdcId": 173475,
+     "grams": 1
+    },
+    {
+     "name": "rice",
+     "fdcId": 168877,
+     "grams": null
+    },
+    {
+     "name": "basmati rice",
+     "fdcId": 169703,
+     "grams": 185
+    },
+    {
+     "name": "mint",
+     "fdcId": 173475,
+     "grams": 2
+    },
+    {
+     "name": "serrano",
+     "fdcId": 169395,
+     "grams": 6
+    },
+    {
+     "name": "ginger",
+     "fdcId": 169231,
+     "grams": null
+    },
+    {
+     "name": "canola oil",
+     "fdcId": 172336,
+     "grams": 5
+    },
+    {
+     "name": "cumin seeds",
+     "fdcId": 170923,
+     "grams": 2
+    },
+    {
+     "name": "white onion",
+     "fdcId": 170000,
+     "grams": 80
+    },
+    {
+     "name": "salt",
+     "fdcId": 173468,
+     "grams": 2
+    },
+    {
+     "name": "bayleaf",
+     "fdcId": 170917,
+     "grams": null
+    },
+    {
+     "name": "tomato",
+     "fdcId": 170457,
+     "grams": 123
+    },
+    {
+     "name": "reserved broth from poaching chicken",
+     "fdcId": 174536,
+     "grams": 374
+    },
+    {
+     "name": "chicken",
+     "fdcId": 171052,
+     "grams": null
+    }
+   ],
+   "ingredients": [
+    "Chicken",
+    "1.5 lbs bone-in chicken thighs",
+    "1 1/2 cups water or thereabouts",
+    "1 tsp salt",
+    "1 bayleaf",
+    "4 peppercorns, lightly smashed",
+    "4 garlic cloves, lightly smashed",
+    "1 inch disc of fresh ginger, lightly smashed",
+    "2 serrano or thai peppers, slit",
+    "1/2 white onion, quartered",
+    "8 fresh mint leaves, bruised",
+    "Rice",
+    "1 cup basmati rice, rinsed and soaked in about a cup and a half of water for 30 minutes (soaking the rice ensures even cooking)",
+    "10 fresh mint leaves",
+    "1 serrano or thai pepper",
+    "Hunk of fresh ginger (about 1\" long, and 1/4\" wide)",
+    "1 teaspoon canola oil",
+    "1 teaspoon whole cumin seeds",
+    "1/2 cup white onion, sliced finely",
+    "1/4 teaspoon salt",
+    "1 bayleaf",
+    "1 tomato, deseeded, and chopped roughly",
+    "1.5 cups reserved broth from poaching chicken",
+    "1 cup shredded poached chicken"
+   ]
+  }
+ },
+ "Simple Taco Salad": {
+  "slot": {
+   "id": "w2-lunch-4",
+   "kind": "lunch",
+   "days": [
+    "Sun"
+   ]
+  },
+  "fill": {
+   "type": "recipe",
+   "recipeId": "rnlg-1294064",
+   "title": "Simple Taco Salad",
+   "portion": 0.75,
+   "servings": 8,
+   "lines": [
+    {
+     "name": "yogurt",
+     "fdcId": 2259793,
+     "grams": 907
+    },
+    {
+     "name": "ketchup",
+     "fdcId": 168556,
+     "grams": 120
+    },
+    {
+     "name": "cumin",
+     "fdcId": 170923,
+     "grams": 2
+    },
+    {
+     "name": "garlic",
+     "fdcId": 1104647,
+     "grams": 1
+    },
+    {
+     "name": "limes juice",
+     "fdcId": 168157,
+     "grams": null
+    },
+    {
+     "name": "chili powder",
+     "fdcId": 171319,
+     "grams": 16
+    },
+    {
+     "name": "ground beef",
+     "fdcId": 171796,
+     "grams": 1134
+    },
+    {
+     "name": "chili powder",
+     "fdcId": 171319,
+     "grams": 20
+    },
+    {
+     "name": "water",
+     "fdcId": 173647,
+     "grams": 30
+    },
+    {
+     "name": "onion",
+     "fdcId": 170000,
+     "grams": 5
+    },
+    {
+     "name": "garlic",
+     "fdcId": 1104647,
+     "grams": 3
+    },
+    {
+     "name": "kidney beans",
+     "fdcId": 175193,
+     "grams": 454
+    },
+    {
+     "name": "romaine lettuce",
+     "fdcId": 746769,
+     "grams": null
+    }
+   ],
+   "ingredients": [
+    "Dressing:",
+    "1 2 lb. container of plain yogurt",
+    "1/2 cup of ketchup",
+    "1/2 - 1 tsp. of cumin",
+    "a dash of garlic powder",
+    "1/2 of a limes juice",
+    "salt and pepper to taste",
+    "2 tablespoons chili powder",
+    "Taco meat:",
+    "2-3 lbs. ground beef or ground turkey",
+    "2-3 tablespoons chili powder",
+    "1/8 cup water",
+    "1/2 tablespoon dried onion",
+    "1 teaspoon garlic powder",
+    "salt and pepper to taste",
+    "1 16 oz. can of drained and rinsed kidney beans",
+    "Cut up two to three heads of romaine lettuce"
+   ]
+  }
+ },
+ "Curry Pork Skewers": {
+  "slot": {
+   "id": "w2-lunch-4",
+   "kind": "lunch",
+   "days": [
+    "Sun"
+   ]
+  },
+  "fill": {
+   "type": "recipe",
+   "recipeId": "rnlg-1477607",
+   "title": "Make-Ahead Curry Pork Skewers With Vermicelli",
+   "portion": 1,
+   "servings": 2,
+   "lines": [
+    {
+     "name": "vermicelli noodles",
+     "fdcId": 169884,
+     "grams": 113
+    },
+    {
+     "name": "curry",
+     "fdcId": 170924,
+     "grams": 6
+    },
+    {
+     "name": "sesame oil",
+     "fdcId": 171016,
+     "grams": 11
+    },
+    {
+     "name": "honey",
+     "fdcId": 169640,
+     "grams": 14
+    },
+    {
+     "name": "lime",
+     "fdcId": 168155,
+     "grams": null
+    },
+    {
+     "name": "pork tenderloin",
+     "fdcId": 168312,
+     "grams": 283
+    },
+    {
+     "name": "radishes",
+     "fdcId": 169276,
+     "grams": 11
+    },
+    {
+     "name": "lime",
+     "fdcId": 168155,
+     "grams": 67
+    }
+   ],
+   "ingredients": [
+    "4 ounces vermicelli noodles",
+    "1 tablespoon curry paste",
+    "2 1/2 teaspoons sesame oil",
+    "2 teaspoons honey",
+    "2 teaspoons zest plus 1 teaspoon juice from 1 lime",
+    "10 ounces pork tenderloin, sliced into 1/2-inch-thick strips",
+    "Kosher salt",
+    "2 to 3 radishes, julienned",
+    "1 lime, cut into wedges"
+   ]
+  }
+ }
+}

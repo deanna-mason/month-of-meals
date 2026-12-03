@@ -1,0 +1,61 @@
+{
+  "about": {
+    "sex": "female",
+    "age": 40,
+    "heightIn": 65,
+    "weightLb": 165,
+    "activity": "light",
+    "goal": "lose"
+  },
+  "healthNotes": "",
+  "sodium": {
+    "mode": "reasonable"
+  },
+  "overrides": {},
+  "meals": [
+    "lunch",
+    "snack",
+    "dinner"
+  ],
+  "repeat": {
+    "breakfast": "week",
+    "lunch": "pairs",
+    "snack": "pairs",
+    "dinner": "daily"
+  },
+  "likes": [
+    "chicken",
+    "salmon",
+    "roasted vegetables"
+  ],
+  "dislikes": [
+    "cilantro"
+  ],
+  "allergies": [
+    "peanut"
+  ],
+  "foodsToInclude": [
+    {
+      "text": "greek yogurt"
+    }
+  ],
+  "cuisines": [
+    "thai",
+    "mexican",
+    "mediterranean",
+    "indian",
+    "japanese"
+  ],
+  "equipment": [
+    "oven",
+    "grill"
+  ],
+  "prepDays": [
+    "Sun",
+    "Wed"
+  ],
+  "prepMinutes": 120,
+  "weeks": 2,
+  "myFoods": [],
+  "fixedMeals": []
+}

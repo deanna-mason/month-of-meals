@@ -1,0 +1,137 @@
+/* What the screens share (heading, lead line, field rows) and the bits only one screen has. */
+
+/* a hand-lettered heading with a short pen line under it */
+.screen-head { margin-bottom: 14px; }
+.screen-head h1 { margin: 0; font-family: var(--hand); font-weight: 700; font-size: var(--fs-h1); line-height: 1; letter-spacing: .02em; }
+.screen-head h1::after { content: ""; display: block; width: 110px; margin-top: 8px; border-bottom: 1.5px solid var(--ink); }
+.kicker { margin: 0 0 6px; font-size: var(--fs-small); font-weight: 600; color: var(--ink-soft); }
+.lead { margin: 0 0 30px; font-size: var(--fs-lead); color: var(--ink-soft); max-width: 48ch; }
+.muted { color: var(--ink-soft); }
+.stack { display: grid; gap: 4px; }
+
+/* About you: age, weight and height side by side */
+.field-row { display: flex; flex-wrap: wrap; gap: 0 28px; }
+.height { display: flex; align-items: flex-start; gap: 8px; }
+.height > .field:last-child { padding-top: 31px; }
+
+/* Ready: the targets big, then the question, then the drawings in the open space */
+.targets-big { display: flex; flex-wrap: wrap; gap: 18px 48px; margin: 26px 0 10px; min-height: 84px; }
+.target b { display: block; font-size: 40px; line-height: 1.05; font-weight: 700; font-variant-numeric: tabular-nums; }
+.target .unit { display: block; font-size: 15px; color: var(--ink-soft); }
+.target .tag { display: inline-block; margin-top: 6px; padding: 1px 9px; border-radius: var(--radius-pill); background: var(--tint); color: var(--navy); font-size: 12.5px; font-weight: 600; }
+.ready-question { margin-top: 34px; padding-top: 24px; border-top: 1px solid var(--rule); max-width: 46ch; }
+.ready-question h2 { margin: 0 0 6px; font-size: 19px; font-weight: 700; }
+.ready-question p { margin: 0; color: var(--ink-soft); }
+.plates { display: flex; justify-content: flex-start; gap: 6px; margin-top: 40px; }
+.plates img { width: 170px; height: auto; }
+.plates img:nth-child(2) { margin-top: 26px; }
+
+@media (max-width: 760px) {
+  .screen-head h1 { font-size: 40px; }
+  .target b { font-size: 34px; }
+  .plates img { width: 31%; }
+  .plates img:nth-child(2) { margin-top: 14px; }
+}
+
+/* ---- Review: the Chef's diagram in the dish panel (chef-diagram.js) ----
+   Still: up to 4 labels on leader lines. Exploded (hover, tap, focus): the dish lifts, ingredients float above an empty plate (1.6 s out, 1.6 s hold, 1.2 s back); reduced motion: no movement. */
+.cd { margin: 2px 0 10px; }
+.chef-diagram {
+  display: block; width: 100%; padding: 0; border: 0; border-radius: var(--radius-box);
+  background: none; color: var(--ink); font: inherit; cursor: pointer;
+  -webkit-tap-highlight-color: transparent; /* no blue flash on a tap: the drawing itself answers */
+}
+.chef-diagram:focus { outline: none; }
+.chef-diagram:focus-visible { box-shadow: var(--focus); }
+/* The dish is sized by its food, not its file: about 150px of food tall, at most 220px, and narrow enough that a
+   60px word fits each side (100cqw: the stage's width). --half is the food's half width; the food is centered. */
+.cd-stage {
+  --fh: 1; --fw: 1;
+  --dish: min(220px, calc(150px / var(--fh)), calc((100cqw - 142px) / var(--fw)));
+  --dish-top: calc(105px - var(--mid, .5) * var(--dish));
+  --half: calc(var(--fw) * var(--dish) / 2);
+  container-type: inline-size; position: relative; display: block; height: 210px; overflow: hidden; white-space: normal;
+}
+.cd-flat { --dish: min(220px, calc(150px / var(--fh)), calc((100cqw - 120px) / var(--fw))); }
+.cd-dish, .cd-under { position: absolute; left: 50%; object-fit: contain; pointer-events: none; }
+.cd-dish { top: var(--dish-top); width: var(--dish); height: var(--dish); margin-left: calc(var(--dish) / -2); }
+/* the plate or bowl, just under the lowest foods: the bowl drawing's rim is near its top, the drawn plate's
+   ellipse sits low in its box, so the plate box is lifted */
+.cd-under { bottom: -14px; width: 124px; height: 124px; margin-left: -62px; opacity: 0; }
+.cd-drawn-plate { bottom: 16px; overflow: visible; }
+.cd-plate-shadow { fill: var(--ink); opacity: .08; }
+.cd-plate-rim { fill: var(--plate); stroke: var(--navy); stroke-width: 2.2; stroke-linecap: round; }
+.cd-plate-well { fill: var(--plate-well); stroke: var(--navy); stroke-width: 1.2; }
+
+/* a label: the word just outside the food, its pen line reaching 14px into it to `--end`, `--at` down the
+   drawing. The food (not the file's blank margin) is centered. */
+.cd-label { --end: calc(var(--dish-top) + var(--at) * var(--dish)); position: absolute; inset: 0; pointer-events: none; }
+.cd-lead { position: absolute; overflow: visible; }
+.cd-lead.cd-l { right: calc(50% + var(--half) - 14px); }
+.cd-lead.cd-r { left: calc(50% + var(--half) - 14px); }
+.cd-label .cd-word { position: absolute; transform: translateY(-50%); }
+.cd-word.cd-l { right: calc(50% + var(--half) + 11px); text-align: right; }
+.cd-word.cd-r { left: calc(50% + var(--half) + 11px); text-align: left; }
+.cd-word { font-size: 20px; line-height: 19px; color: var(--ink); max-width: calc(50% - var(--half) - 13px); }
+.cd-lead line { stroke: var(--ink); stroke-width: 1.2; stroke-linecap: round; }
+
+/* an ingredient in the exploded view: its drawing, its name under it (hidden while the dish is whole) */
+.cd-item {
+  position: absolute; left: var(--x); top: var(--y); width: 56px; transform: translate(-50%, -50%);
+  display: flex; flex-direction: column; align-items: center; opacity: 0; pointer-events: none;
+}
+.cd-item img { width: 50px; height: 50px; object-fit: contain; margin-bottom: calc(var(--pad, 0) * -50px); }
+.cd-item .cd-word { font-size: 16px; line-height: 15px; text-align: center; max-width: 56px; color: var(--navy); }
+
+.cd-hint { margin: 2px 0 0; text-align: center; font-size: var(--fs-small); color: var(--ink-soft); }
+
+/* playing: one pass out, hold, and back (each drawing leaves a beat after the one before) */
+.chef-diagram.playing .cd-dish { animation: cd-lift 4.4s cubic-bezier(.33, .7, .3, 1) both; }
+.chef-diagram.playing .cd-under { animation: cd-plate 4.4s ease-in-out both; }
+.chef-diagram.playing .cd-label { animation: cd-hide 4.4s ease-in-out both; }
+.chef-diagram.playing .cd-item { animation: cd-float 4.4s cubic-bezier(.33, .7, .3, 1) both; animation-delay: calc(var(--i) * 45ms); }
+@keyframes cd-lift {
+  0% { transform: none; opacity: 1; }
+  36%, 73% { transform: translateY(-34px) scale(.82); opacity: 0; }
+  100% { transform: none; opacity: 1; }
+}
+@keyframes cd-plate { 0% { opacity: 0; } 30%, 76% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes cd-hide { 0% { opacity: 1; } 10%, 90% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes cd-float {
+  0% { left: 50%; top: 50%; opacity: 0; transform: translate(-50%, -50%) scale(.35); }
+  8% { opacity: 0; }
+  36%, 73% { left: var(--x); top: var(--y); opacity: 1; transform: translate(-50%, -50%) scale(1); }
+  100% { left: 50%; top: 50%; opacity: 0; transform: translate(-50%, -50%) scale(.35); }
+}
+
+/* open (reduced motion): the exploded layout, still */
+.chef-diagram.open .cd-dish, .chef-diagram.open .cd-label { opacity: 0; }
+.chef-diagram.open .cd-under, .chef-diagram.open .cd-item { opacity: 1; }
+@media (prefers-reduced-motion: reduce) {
+  .chef-diagram .cd-stage * { animation: none !important; transition: none !important; }
+}
+
+/* ---- the landing: a new plan's first screen (targets.js) ---- */
+.screen:has(.landing) { max-width: none; }
+.landing { max-width: 1060px; margin: 0 auto; text-align: center; padding-top: 24px; }
+.landing-head h1 { font-size: clamp(54px, 7vw, 92px); line-height: .95; }
+.landing-head h1 em { font-style: normal; color: var(--navy); }
+.landing-head h1::after { display: none; }
+.landing .lead { margin: 10px auto 40px; }
+.sentence { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px 14px; font-size: clamp(22px, 2.4vw, 32px); }
+.sentence .field.inline-num { margin: 0; position: relative; }
+.sentence .field.inline-num > label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.sentence .field.inline-num .num-box { width: 170px; max-width: none; }
+.sentence .field.inline-num input { text-align: center; }
+.sentence .field.inline-num > .help { display: none; }
+.sentence .field.inline-num > .note { position: absolute; left: 50%; transform: translateX(-50%); top: 100%; width: max-content; max-width: 380px; margin-top: 8px; font-size: var(--fs-small); text-align: center; }
+.landing-next { margin-top: 48px; }
+.landing-next .btn { min-width: 160px; }
+.landing .work-out { margin-top: 18px; font-size: 14.5px; }
+.landing .work-out + .work-out { margin-top: 6px; }
+.landing .plan-uses { margin: 26px auto 0; max-width: 48ch; }
+.landing-steps { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 14px 46px; margin: 34px 0 0; padding: 0; font-size: 16px; color: var(--ink-soft); }
+.landing-steps b { font-family: var(--hand); font-size: 30px; color: var(--navy); margin-right: 8px; }
+.landing-shelf { display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; margin-top: 56px; padding-bottom: 6px; border-bottom: 2px dashed var(--path); }
+.landing-shelf img { width: calc((100% - 84px) / 8); max-width: 118px; }
+@media (max-width: 760px) { .landing-shelf img:nth-child(n+5) { display: none; } .landing-shelf img { width: 22%; } .sentence .field.inline-num .num-box { width: 120px; } }

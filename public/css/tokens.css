@@ -1,0 +1,38 @@
+/* The look ("Chef's diagram"): near-white paper, ink, navy; amber only warns, no red or green. Amatic SC for headings, Karla for
+   what is read or typed. Other files use these tokens, never a color or size of their own. */
+:root {
+  --paper: #fdfdfb;
+  --white: #fff;
+  --ink: #2b3440;
+  --ink-soft: #5f6975;   /* lead lines, help text */
+  --ink-faint: #7c8692;  /* future steps, units */
+  --line: #d6dbe0;       /* box borders */
+  --rule: #e6e9ec;       /* dividers */
+  --path: #b8c0c8;       /* the sidebar's dashed path and hollow dots */
+  --done: #8a96a6;       /* a finished step's check dot */
+  --navy: #2f4a73;       /* current step, selected pills, the main button, links */
+  --navy-deep: #243a5c;  /* the main button pressed */
+  --tint: #eef2f8;       /* selected pill fill, the current dot's ring */
+  --warn: #8a5a00;
+  --warn-bg: #fff6e0;
+  --plate: #f6efe2;      /* the drawn empty plate (Chef's diagram) and its well */
+  --plate-well: #efe5d3;
+
+  --hand: "Amatic SC", "Comic Sans MS", cursive;
+  --text: Karla, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* type scale (px): small help, body, field labels, big numbers, headings */
+  --fs-small: 13.5px;
+  --fs-body: 16px;
+  --fs-lead: 17px;
+  --fs-big: 30px;
+  --fs-h1: 46px;
+  --fs-step: 23px;
+
+  --radius-box: 10px;
+  --radius-pill: 999px;
+  --gutter: 16px;
+  --sidebar-w: 210px;
+  --content-w: 600px;
+  --focus: 0 0 0 3px var(--tint), 0 0 0 5px var(--navy);
+}

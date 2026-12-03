@@ -1,0 +1,163 @@
+/* Review: the week as a grid (repeated meals stretch across their days), the dish panel on the right (a bottom sheet on a
+   phone), then the reply. */
+.screen[data-step^="review-"] { max-width: 1180px; }
+.main:has(.screen[data-step^="review-"]) .footer-inner { max-width: 1180px; }
+
+.review { display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px; align-items: start; }
+.review:has(.dish-panel:not([hidden])) { grid-template-columns: minmax(0, 1fr) 310px; }
+
+/* ---- top: Week N, the week switch, Your preferences ---- */
+.review-top { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 10px 18px; margin-bottom: 4px; }
+.review-top .screen-head { margin-bottom: 0; }
+.week-switch { display: flex; flex-wrap: wrap; gap: 6px; padding-bottom: 14px; }
+.week-pill {
+  min-height: 32px; padding: 0 12px; border: 1.5px solid var(--line); border-radius: var(--radius-pill);
+  background: var(--white); color: var(--ink-soft); font-size: var(--fs-small); cursor: pointer;
+}
+.week-pill:hover:not(:disabled) { border-color: var(--navy); }
+.week-pill.on { border-color: var(--navy); color: var(--navy); background: var(--tint); font-weight: 700; }
+.week-pill:disabled { opacity: .45; cursor: not-allowed; }
+.prefs { margin-left: auto; padding-bottom: 18px; }
+.review-themes { margin: 0 0 12px; font-size: var(--fs-small); }
+.review-note { margin: 0 0 10px; font-size: var(--fs-small); }
+.review .saved-note, .review-warnings .warn-box { margin: 0 0 14px; }
+
+/* ---- the grid: a column for the row names, then Mon–Sun ---- */
+.week-grid {
+  display: grid; grid-template-columns: 78px repeat(7, minmax(0, 1fr)); gap: 5px;
+  font-size: 12.5px; line-height: 1.25;
+}
+.grid-day { grid-row: 1; text-align: center; font-weight: 700; color: var(--ink-soft); font-size: var(--fs-small); }
+.grid-corner { grid-row: 1; grid-column: 1; }
+.grid-kind { grid-column: 1; display: flex; align-items: center; font-size: 21px; line-height: 1; }
+.cell {
+  display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 2px;
+  min-width: 0; min-height: 92px; padding: 6px 5px 7px; text-align: center;
+  background: var(--white); border: 1px solid var(--line); border-radius: 8px; color: var(--ink);
+  font: inherit; cursor: pointer;
+}
+button.cell:hover { border-color: var(--navy); }
+.cell img { width: 44px; height: 36px; object-fit: contain; }
+/* hyphens only where softBreaks put one (auto split "blueberries" as "bluebe-rries") */
+.cell-name { font-weight: 600; overflow-wrap: break-word; hyphens: manual; }
+/* with the panel open the columns are narrow: a little smaller, so long words fit */
+.review:has(.dish-panel:not([hidden])) .week-grid { grid-template-columns: 66px repeat(7, minmax(0, 1fr)); gap: 4px; font-size: 12px; }
+.review:has(.dish-panel:not([hidden])) .grid-kind:not(.total-label) { font-size: 19px; }
+.cell-sub { color: var(--ink-soft); font-size: 11.5px; }
+.cell-days { display: none; }
+.cell-tag { margin-top: 2px; padding: 0 7px; border-radius: var(--radius-pill); background: var(--tint); color: var(--navy); font-size: 11px; font-weight: 600; }
+.cell.sel { border: 2px solid var(--navy); background: var(--tint); padding: 5px 4px 6px; }
+.cell.out { background: var(--paper); border-style: dashed; border-color: var(--path); color: var(--ink-soft); justify-content: center; }
+.cell.picking { cursor: default; justify-content: center; color: var(--ink-faint); border-style: dotted; }
+.cell.none { min-height: 0; background: none; border: 0; cursor: default; }
+.total-label { font-family: var(--text); font-size: var(--fs-small); font-weight: 600; color: var(--ink-soft); }
+.day-total { padding-top: 4px; text-align: center; color: var(--ink-soft); font-size: 12px; font-variant-numeric: tabular-nums; }
+.day-total b { color: var(--ink); font-size: 13px; }
+/* the day's name is for screen readers here (the column says it); a phone shows it */
+.total-day { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.review-targets { margin: 8px 0 0; }
+
+/* ---- the reply, or the sodium question in its place ---- */
+.ask { margin: 26px 0 8px; max-width: 720px; }
+.ask-box > label { display: block; margin-bottom: 8px; font-weight: 600; font-size: 15px; }
+.ask-row { display: flex; gap: 10px; align-items: center; }
+.ask-input {
+  flex: 1; min-width: 0; min-height: 44px; padding: 0 16px;
+  border: 1.5px solid var(--line); border-radius: var(--radius-pill); background: var(--white);
+}
+.ask-input:focus-visible { border-color: var(--navy); box-shadow: 0 0 0 3px var(--tint); border-radius: var(--radius-pill); }
+.ask-input::placeholder { color: var(--ink-faint); }
+.ask-input:disabled { background: var(--paper); cursor: not-allowed; }
+.ask-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.chip {
+  min-height: 32px; padding: 0 13px; border: 1.5px solid var(--line); border-radius: var(--radius-pill);
+  background: var(--white); font-size: var(--fs-small); cursor: pointer;
+}
+.chip:hover:not(:disabled) { border-color: var(--navy); color: var(--navy); }
+.chip:disabled { opacity: .45; cursor: not-allowed; }
+.ask-status { margin: 10px 0 0; min-height: 1.5em; color: var(--ink-soft); font-weight: 500; }
+.ask-waiting { margin: 0; font-size: var(--fs-lead); font-weight: 500; }
+/* what the last "Ask for a change" changed: a plain tint line above the box */
+.ask-note { margin: 0 0 14px; padding: 10px 14px; border-radius: var(--radius-box); background: var(--tint); color: var(--ink); font-size: var(--fs-small); }
+.review .trace { margin-top: 28px; }
+
+/* ---- the dish panel ---- */
+.dish-panel {
+  position: sticky; top: 24px; max-height: calc(100vh - 130px); overflow: auto;
+  padding: 20px 20px 24px; background: var(--white); border: 1px solid var(--rule); border-radius: var(--radius-box);
+}
+.dish-close {
+  position: absolute; top: 10px; right: 10px; width: 36px; height: 36px; border: 0; border-radius: 50%;
+  background: none; color: var(--ink-soft); font-size: 22px; line-height: 1; cursor: pointer;
+}
+.dish-close:hover { background: var(--tint); color: var(--navy); }
+.dish-when { margin: 0 40px 2px 0; font-size: var(--fs-small); color: var(--ink-soft); }
+.dish-name { margin: 0 32px 6px 0; font-size: 32px; line-height: 1.05; }
+.dish-name:focus { box-shadow: none; outline: none; }
+.dish-facts { margin: 0 0 6px; font-size: var(--fs-small); color: var(--ink-soft); }
+.dish-art { width: 180px; height: 180px; object-fit: contain; margin: 4px auto 10px; }
+.dish-foods, .recipe-ingredients { margin: 6px 0 14px; padding-left: 18px; font-size: 14.5px; }
+.dish-foods li, .recipe-ingredients li { margin-bottom: 3px; }
+.dish-actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 12px; }
+.btn.small { min-height: 36px; padding: 0 15px; font-size: 14.5px; }
+.btn.outline.quiet { border-color: var(--line); color: var(--ink); font-weight: 500; }
+.dish-queued { margin: 0 0 10px; padding: 8px 12px; border-radius: 8px; background: var(--tint); font-size: var(--fs-small); color: var(--navy); }
+.dish-queued .link { font-size: inherit; }
+.dish-note { margin: 0 0 10px; font-size: var(--fs-small); color: var(--ink-soft); }
+.also-good h3, .recipe-view h3 { margin: 16px 0 8px; font-size: 15px; font-weight: 700; }
+.also-good ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+.also-good li { display: flex; align-items: center; gap: 10px; padding: 6px 8px 6px 6px; border: 1px solid var(--line); border-radius: var(--radius-box); }
+.also-good img { width: 44px; height: 44px; object-fit: contain; flex: none; }
+.also-name { flex: 1; min-width: 0; font-size: 14px; font-weight: 600; }
+.also-name small { display: block; font-weight: 400; font-size: 12.5px; color: var(--ink-soft); }
+.also-good .btn { flex: none; }
+
+/* ---- the recipe, in the same panel ---- */
+.back-to-dish { margin: 0 0 10px; }
+.recipe-steps { margin: 0 0 14px; padding-left: 20px; font-size: 14.5px; }
+.recipe-steps li { margin-bottom: 6px; }
+.recipe-source { font-size: var(--fs-small); color: var(--ink-soft); }
+.recipe-source a, .review .link { color: var(--navy); }
+.recipe-print { margin: 16px 0 4px; }
+.recipe-print .btn { display: inline-flex; align-items: center; text-decoration: none; }
+
+.sheet-backdrop { display: none; }
+
+/* ---- narrower: the panel becomes a sheet from the bottom, over a light tint of the week ---- */
+@media (max-width: 1100px) {
+  .review:has(.dish-panel:not([hidden])) .sheet-backdrop {
+    display: block; position: fixed; inset: 0; z-index: 5;
+    background: color-mix(in srgb, var(--navy) 16%, transparent);
+  }
+  .review:has(.dish-panel:not([hidden])) { grid-template-columns: minmax(0, 1fr); }
+  .dish-panel {
+    position: fixed; left: 0; right: 0; bottom: 0; top: auto; z-index: 6;
+    max-height: 72vh; border-radius: 16px 16px 0 0; border: 0;
+    box-shadow: 0 -6px 24px color-mix(in srgb, var(--ink) 18%, transparent);
+    padding: 22px var(--gutter) 28px;
+  }
+  .dish-panel::before { content: ""; display: block; width: 44px; height: 4px; margin: -10px auto 12px; border-radius: 2px; background: var(--line); }
+  body.sheet-open .footer { visibility: hidden; }
+}
+
+/* ---- a phone: each row lists its meals with their days, the totals stay a 7-column strip ---- */
+@media (max-width: 760px) {
+  .prefs { margin-left: 0; padding-bottom: 0; }
+  .week-grid { grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px 3px; }
+  .grid-day, .grid-corner { display: none; }
+  .grid-kind { grid-column: 1 / -1 !important; grid-row: auto !important; margin-top: 10px; }
+  .cell { grid-column: 1 / -1 !important; grid-row: auto !important; flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: flex-start; min-height: 0; padding: 8px 10px; text-align: left; gap: 2px 10px; }
+  .cell.sel { padding: 7px 9px; }
+  .cell img { width: 40px; height: 34px; }
+  .cell-days { display: block; flex: 0 0 82px; font-weight: 700; color: var(--ink-soft); font-size: 12.5px; }
+  .cell-name { flex: 1 1 0; font-size: 14px; }
+  .cell-sub { flex-basis: 100%; padding-left: 142px; }
+  .cell.out .cell-sub, .cell.picking .cell-sub { padding-left: 92px; }
+  .cell.none { display: none; }
+  .total-label { grid-column: 1 / -1 !important; grid-row: auto !important; margin-top: 14px; }
+  .day-total { grid-row: auto !important; grid-column: auto !important; font-size: 11px; }
+  .total-day { position: static; width: auto; height: auto; overflow: visible; clip: auto; display: block; font-weight: 700; }
+  .day-total b { font-size: 12px; }
+  .ask-row { flex-wrap: wrap; }
+  .ask-row .btn { width: 100%; }
+}

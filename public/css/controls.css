@@ -1,0 +1,78 @@
+/* The standard controls: buttons, links, pill choices, number boxes, help lines and amber notes. */
+
+/* ---- buttons: one filled navy pill for the main action, outlined pills for the others ---- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 44px; padding: 0 22px;
+  border-radius: var(--radius-pill); border: 1.5px solid var(--navy);
+  font-weight: 700; font-size: 15px; white-space: nowrap; cursor: pointer;
+}
+.btn.primary { background: var(--navy); color: var(--white); }
+.btn.primary:hover { background: var(--navy-deep); border-color: var(--navy-deep); }
+.btn.outline { background: var(--white); color: var(--navy); font-weight: 600; }
+.btn.outline:hover { background: var(--tint); }
+.btn:disabled { opacity: .45; cursor: not-allowed; }
+
+.link {
+  background: none; border: 0; padding: 4px 0; cursor: pointer;
+  color: var(--navy); font-weight: 600; font-size: 15px; text-decoration: none;
+}
+.link:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+/* ---- fields ---- */
+.field { margin: 0 0 26px; padding: 0; border: 0; min-width: 0; }
+.field > label, .field > legend { display: block; padding: 0; margin-bottom: 8px; font-weight: 600; font-size: 15px; }
+.help { margin: 6px 0 0; font-size: var(--fs-small); color: var(--ink-soft); }
+
+/* a number box with its unit inside, on the right */
+.num-box {
+  display: inline-flex; align-items: baseline; gap: 8px;
+  background: var(--white); border: 1.5px solid var(--line); border-radius: var(--radius-box);
+  padding: 9px 12px;
+}
+.num-box:focus-within { border-color: var(--navy); box-shadow: 0 0 0 3px var(--tint); }
+.num-box input {
+  border: 0; outline: 0; background: transparent; padding: 0; font-weight: 600;
+  width: var(--w, 6ch); font-variant-numeric: tabular-nums;
+}
+.num-box input:focus-visible { box-shadow: none; }
+.num-box input::placeholder { color: var(--ink-faint); font-weight: 400; }
+.num-box .unit { font-size: var(--fs-small); color: var(--ink-faint); }
+.field.big .num-box { display: flex; width: 100%; max-width: 340px; padding: 12px 16px; }
+.field.big input { width: 100%; font-size: var(--fs-big); font-weight: 700; }
+.field.has-warn .num-box { border-color: var(--warn); }
+
+/* ---- pills: radio buttons drawn as pills ---- */
+.pill-row { display: flex; flex-wrap: wrap; gap: 10px; }
+.pill { position: relative; cursor: pointer; }
+.pill input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.pill span {
+  display: inline-block; padding: 9px 18px; min-height: 40px;
+  border: 1.5px solid var(--line); border-radius: var(--radius-pill); background: var(--white);
+  font-weight: 500;
+}
+.pill:hover span { border-color: var(--navy); }
+.pill input:checked + span { background: var(--tint); border-color: var(--navy); color: var(--navy); font-weight: 700; }
+.pill input:focus-visible + span { box-shadow: var(--focus); }
+
+/* ---- amber: notes under a field, and a box at the top of a screen ---- */
+.note.warn { margin: 6px 0 0; font-size: var(--fs-small); color: var(--warn); font-weight: 600; }
+.warn-box {
+  margin: 0 0 28px; padding: 12px 16px;
+  background: var(--warn-bg); color: var(--warn); border-radius: var(--radius-box);
+  border-left: 4px solid var(--warn); font-weight: 500;
+}
+.warn-box p { margin: 0; }
+.warn-box p + p { margin-top: 4px; }
+
+/* ---- editing a plan's settings: the line at the top of each step, and a plain notice after a save ---- */
+.edit-line, .notice {
+  margin: 0 0 24px; padding: 12px 16px;
+  background: var(--tint); color: var(--ink); border-radius: var(--radius-box);
+  border-left: 4px solid var(--navy);
+}
+.edit-line p { margin: 0; }
+.edit-line .link { font-weight: 600; }
+.edit-line .note.warn { margin-top: 8px; }
+/* Targets in edit mode: the plan's current numbers, with room before the Calories box */
+.help.plan-uses { margin: 0 0 22px; }

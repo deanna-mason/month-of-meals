@@ -1,0 +1,61 @@
+Each tip was checked against its source on 2026-11-14.
+
+- bell-pepper-four-sides: Chop Bell Peppers 'Twice As Quick' With Gordon Ramsay's Zero-Mess Technique | Chowhound - https://www.chowhound.com/2235332/gordon-ramsay-chop-bell-peppers-technique/
+- pound-and-freeze-chicken-flat: Thawing Food | University of Illinois Extension - https://extension.illinois.edu/food-safety/thawing-food (also: Freezing Cooked Food for Future Meals: Freezer Bag Tips | UNL Food - https://food.unl.edu/article/freezing-cooked-food-future-meals-freezer-bag-tips/)
+- wash-berries-before-eating: Containing Strawberry Freshness | Iowa State AnswerLine - https://blogs.extension.iastate.edu/answerline/2021/06/08/containing-strawberry-freshness/
+- salmon-off-heat-at-145: Carryover Cooking in Fish | America's Test Kitchen - https://www.americastestkitchen.com/cooksillustrated/how_tos/6701-carryover-cooking-in-fish (also: Carryover Cooking in Fish | America's Test Kitchen - https://www.americastestkitchen.com/cooksillustrated/how_tos/6701-carryover-cooking-in-fish)
+- freeze-peeled-ginger: Two Ways to Store Ginger | America's Test Kitchen - https://www.americastestkitchen.com/how_tos/11026-two-ways-to-store-ginger
+- freeze-other-half-onion: How to Freeze Common Foods | America's Test Kitchen - https://www.americastestkitchen.com/articles/1348-how-to-freeze-common-foods
+- frozen-butternut-squash: Why Cubed Butternut Squash Needs To Be A Staple In Your Freezer | Tasting Table - https://www.tastingtable.com/1430694/butternut-squash-freezer-staple
+- smash-garlic-to-peel: How to Mince Garlic | America's Test Kitchen - https://www.americastestkitchen.com/articles/271-how-to-mince-garlic
+- freeze-cooked-rice-flat: How to Freeze Common Foods | America's Test Kitchen - https://www.americastestkitchen.com/articles/1348-how-to-freeze-common-foods
+- shallow-containers-two-hours: Safe Food Handling | FDA - https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling
+- reheat-leftovers-165: Safe Food Handling | FDA - https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling
+- eggs-in-carton: What You Need to Know About Egg Safety | FDA - https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety
+- refreeze-only-fridge-thawed: Thawing Food | Illinois Extension - https://extension.illinois.edu/food-safety/thawing-food
+- ground-meat-160-not-color: Safe Cooking Temperatures | UNL Food - https://food.unl.edu/safe-cooking-temperatures/
+- pork-chops-145-rest: Safe Food Handling | FDA - https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling
+- no-frozen-meat-slow-cooker: Thawing Food | Illinois Extension - https://extension.illinois.edu/food-safety/thawing-food
+- marinate-in-fridge: Marinating | Meat Safety | Illinois Extension - https://extension.illinois.edu/meat-safety/marinating
+- basil-on-counter: How to Make Fresh Herbs Last Longer | Escoffier School of Culinary Arts - https://www.escoffier.edu/blog/world-food-drink/how-to-store-fresh-herbs/
+- tender-herbs-damp-towel: How to Make Fresh Herbs Last Longer | Escoffier School of Culinary Arts - https://www.escoffier.edu/blog/world-food-drink/how-to-store-fresh-herbs/
+- mushrooms-original-container: Our Guide to Fresh Mushrooms | America's Test Kitchen - https://www.americastestkitchen.com/articles/1442-our-guide-to-fresh-mushrooms
+- freeze-broth-in-trays: How to Freeze Common Foods | America's Test Kitchen - https://www.americastestkitchen.com/articles/1348-how-to-freeze-common-foods
+- tomato-paste-log: How to Freeze Common Foods | America's Test Kitchen - https://www.americastestkitchen.com/articles/1348-how-to-freeze-common-foods
+- freeze-hard-cheese: How to Freeze Common Foods | America's Test Kitchen - https://www.americastestkitchen.com/articles/1348-how-to-freeze-common-foods
+- freeze-extra-butter: How to Freeze Common Foods | America's Test Kitchen - https://www.americastestkitchen.com/articles/1348-how-to-freeze-common-foods
+- sulfur-smell-overcooking: Preparing Cabbage | University of Illinois Extension - https://extension.illinois.edu/gardening/preparing-cabbage (also: Colorado Broccoli | Colorado State University Extension - https://extension.colostate.edu/resource/colorado-broccoli-3/)
+- green-ring-egg-yolk: How to Avoid a Green Ring on Hard-Boiled Egg Yolks | UNL Food - https://food.unl.edu/how-avoid-green-ring-hard-boiled-egg-yolks/
+- maillard-needs-dry-surface: Searing Steak | Exploratorium - https://www.exploratorium.edu/food/searing-steak
+- brine-dried-beans: How to Brine Dried Beans for Tender, Never Tough, Skins | America's Test Kitchen - https://www.americastestkitchen.com/articles/7720-how-to-brine-beans
+- rinse-rice-starch: Do You Really Need to Rinse Your Rice? | America's Test Kitchen - https://www.americastestkitchen.com/articles/3946-do-you-really-need-to-rinse-your-rice
+- baking-soda-caramelized-onions: How to Quickly Caramelize Onions | America's Test Kitchen - https://www.americastestkitchen.com/articles/7584-how-to-caramelize-onions-quickly
+- rinse-closed-cap-mushrooms: Should You Wash Mushrooms? The Definitive Answer | America's Test Kitchen - https://www.americastestkitchen.com/how_tos/11827-should-you-wash-mushrooms (also: Our Guide to Fresh Mushrooms | America's Test Kitchen - https://www.americastestkitchen.com/articles/1442-our-guide-to-fresh-mushrooms)
+- cilantro-soap-gene: A genetic variant near olfactory receptor genes influences cilantro preference (Eriksson et al., 2012) | arXiv - https://arxiv.org/abs/1209.2096
+- milk-not-water-for-chili-burn: Proteins in milk — not just fat — may help reduce oral burn from spicy food | Penn State - https://www.psu.edu/news/research/story/proteins-milk-not-just-fat-may-help-reduce-oral-burn-spicy-food
+- cut-garlic-before-freezing: How to Freeze Common Foods | America's Test Kitchen - https://www.americastestkitchen.com/articles/1348-how-to-freeze-common-foods
+- frozen-cream-cheese-grainy: How to Freeze Common Foods | America's Test Kitchen - https://www.americastestkitchen.com/articles/1348-how-to-freeze-common-foods
+- apples-ethylene: Your Produce May Be Getting Gassed In The Refrigerator | Penn State College of Agricultural Sciences - https://www.psu.edu/news/agricultural-sciences/story/your-produce-may-be-getting-gassed-refrigerator
+- cooking-wine-swap: How to Substitute for Wine | America's Test Kitchen - https://www.americastestkitchen.com/how_tos/5530-how-to-substitute-for-wine (also: Basic Ingredient Substitutions | UNL Food - https://food.unl.edu/article/ingredient-substitutions/)
+- buttermilk-swap: Basic Ingredient Substitutions | UNL Food - https://food.unl.edu/article/ingredient-substitutions/
+- cornstarch-flour-swap: Basic Ingredient Substitutions | UNL Food - https://food.unl.edu/article/ingredient-substitutions/
+- self-rising-flour-swap: Basic Ingredient Substitutions | UNL Food - https://food.unl.edu/article/ingredient-substitutions/
+- garlic-powder-swap: Basic Ingredient Substitutions | UNL Food - https://food.unl.edu/article/ingredient-substitutions/
+- fresh-to-dried-herbs: Basic Ingredient Substitutions | UNL Food - https://food.unl.edu/article/ingredient-substitutions/
+- tomato-paste-to-sauce: Ingredient Substitutions | Colorado State University Extension - https://extension.colostate.edu/resource/ingredient-substitutions/
+- heavy-cream-for-baking: Ingredient Substitutions | Colorado State University Extension - https://extension.colostate.edu/resource/ingredient-substitutions/
+- yogurt-for-sour-cream: Ingredient Substitutions | Colorado State University Extension - https://extension.colostate.edu/resource/ingredient-substitutions/
+- cottage-cheese-for-mayo: Basic Ingredient Substitutions | UNL Food - https://food.unl.edu/article/ingredient-substitutions/
+- brown-sugar-swap: Ingredient Substitutions | Colorado State University Extension - https://extension.colostate.edu/resource/ingredient-substitutions/
+- oats-for-bread-crumbs: Ingredient Substitutions | Colorado State University Extension - https://extension.colostate.edu/resource/ingredient-substitutions/
+- fleischmann-yeast-1868: Our History | Fleischmann's Yeast - https://www.fleischmannsyeast.com/our-history/ (also: Stress Baking and the Comfort of Connection | Science History Institute - https://www.sciencehistory.org/stories/magazine/stress-baking-and-the-comfort-of-connection/)
+- ketchup-fish-sauce-origin: Ketchup: The All-American Condiment That Comes From Asia | NPR Code Switch - https://www.npr.org/sections/codeswitch/2013/12/02/248195661/ketchup-the-all-american-condiment-that-comes-from-asia
+- granula-dansville-1863: GRANULA | William G. Pomeroy Foundation - https://www.wgpfoundation.org/historic-markers/granula/ (also: James C. Jackson | Dansville Area Historical Society - https://dansvilleareahistoricalsociety.org/james-c-jackson/)
+- hass-avocado-postman: Mother Hass Tree | California Avocado Society - https://californiaavocadosociety.org/mother-hass-tree.html
+- tabasco-cologne-bottles: Tabasco | 64 Parishes - https://64parishes.org/tabasco
+- appert-bottled-peas: How Canned Food Revolutionized The Way We Eat | HISTORY - https://www.history.com/articles/what-it-says-on-the-tin-a-brief-history-of-canned-food
+- tomato-wolf-peach: A History of Tomatoes | University of Vermont Extension - https://www.uvm.edu/extension/news/history-tomatoes
+- potato-andes-highlands: Potato | International Potato Center (CIP) - https://cipotato.org/potato/
+- corn-teosinte-mexico: Maize History | Ross-Ibarra Lab, UC Davis - https://rilab.ucdavis.edu/maize_history.html
+- worcestershire-worcester-1837: Lea & Perrins | Wikipedia - https://en.wikipedia.org/wiki/Lea_%26_Perrins
+- peanut-butter-not-carver: Peanut Butter's History Goes Back to the Incas | McGill Office for Science and Society - https://www.mcgill.ca/oss/node/10209

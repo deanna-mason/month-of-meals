@@ -1,0 +1,223 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1610" width="960" height="1610" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <!-- The planner graph (lib/graph/index.js), drawn by hand for the README. Each node has data-node and each
+       arrow or stub data-edge, so test/graph/designed.test.js can check it against the compiled graph. -->
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#2f4a73"/>
+    </marker>
+  </defs>
+  <rect width="960" height="1610" rx="18" fill="#fdfdfb"/>
+
+  <!-- legend -->
+  <g fill="#2b3440">
+    <path d="M30 36H76" stroke="#2f4a73" stroke-width="2" marker-end="url(#arrow)"/>
+    <text x="84" y="41">always taken</text>
+    <path d="M186 36H232" stroke="#2f4a73" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+    <text x="240" y="41">a router picks one</text>
+    <circle cx="386" cy="36" r="9" fill="#eef2f8" stroke="#2f4a73" stroke-width="2.5"/>
+    <text x="401" y="41">code</text>
+    <circle cx="456" cy="36" r="9" fill="#f2cf7e" stroke="#2f4a73" stroke-width="2.5"/>
+    <text x="471" y="41">local LLM</text>
+    <circle cx="574" cy="36" r="9" fill="#56739e" stroke="#2f4a73" stroke-width="2.5"/>
+    <text x="589" y="41">JEV decides</text>
+    <circle cx="690" cy="36" r="9" fill="#2f4a73" stroke="#2f4a73" stroke-width="2.5"/>
+    <text x="705" y="41">you answer (interrupt)</text>
+    <rect x="30" y="56" width="82" height="24" rx="12" fill="#ffffff" stroke="#2f4a73" stroke-width="1.5"/>
+    <text x="71" y="73" text-anchor="middle"><tspan fill="#5f6975">1.</tspan> <tspan font-weight="bold">node</tspan></text>
+    <text x="122" y="73">goes back to that node in section 1</text>
+  </g>
+
+  <!-- section bands -->
+  <g fill="none" stroke="#d6dbe0" stroke-width="1.5">
+    <rect x="12" y="88" width="936" height="662" rx="16"/>
+    <rect x="12" y="760" width="936" height="580" rx="16"/>
+    <rect x="12" y="1350" width="936" height="248" rx="16"/>
+  </g>
+
+  <!-- section titles -->
+  <g fill="#2b3440">
+    <text x="30" y="116" font-size="18" font-weight="bold">1. Build the weeks</text>
+    <text x="196" y="116">each week, one part at a time</text>
+    <text x="30" y="790" font-size="18" font-weight="bold">2. Review with you</text>
+    <text x="30" y="811">after every week is built; one week at a time</text>
+    <text x="30" y="830">navy nodes wait for you</text>
+    <text x="30" y="1376" font-size="18" font-weight="bold">3. Outputs</text>
+    <text x="30" y="1404">start_prep hands each week to</text>
+    <text x="30" y="1423">the prep planner, which runs in</text>
+    <text x="30" y="1442">the background while you review</text>
+    <text x="30" y="1461">(not a step of this graph)</text>
+  </g>
+
+  <!-- edges -->
+  <g fill="none" stroke="#2f4a73" stroke-width="2.5" marker-end="url(#arrow)">
+    <path data-edge="__start__->setup_month" d="M53 200L90 200"/>
+    <path data-edge="setup_month->draft_week" d="M209 200L250 200"/>
+    <path data-edge="draft_week->fill_block" d="M369 200L500 200"/>
+    <path data-kind="choice" data-edge="fill_block->retrieve" d="M519.6 243L451 316.2" stroke-dasharray="7 6"/>
+    <path data-kind="choice" data-edge="fill_block->build_plate" d="M600.4 243L669 316.2" stroke-dasharray="7 6"/>
+    <path data-edge="retrieve->pick_recipes" d="M469 360L500 360"/>
+    <path data-edge="pick_recipes->build_plate" d="M619 360L650 360"/>
+    <path data-kind="choice" data-edge="build_plate->fill_block" d="M736 310C770 230 700 176 620 190" stroke-dasharray="7 6"/>
+    <path data-kind="choice" data-edge="build_plate->close_gaps" d="M750.4 403L819 476.2" stroke-dasharray="7 6"/>
+    <path data-edge="close_gaps->check_week" d="M819.6 563L751 636.2"/>
+    <path data-kind="choice" data-edge="fix_week->retrieve" d="M519.6 477L451 403.8" stroke-dasharray="7 6"/>
+    <path data-kind="choice" data-edge="fix_week->build_plate" d="M600.4 477L669 403.8" stroke-dasharray="7 6"/>
+    <path data-kind="choice" data-edge="check_week->fix_week" d="M669.6 637L601 563.8" stroke-dasharray="7 6"/>
+    <path data-kind="choice" data-edge="check_week->next_week" d="M651 680L376 680" stroke-dasharray="7 6"/>
+    <path data-edge="next_week->draft_week" d="M310 615L310 260"/>
+    <path data-kind="choice" data-edge="check_week->start_review" d="M746.1 726.7L843.3 852.5" stroke-dasharray="7 6"/>
+    <path data-kind="choice" data-edge="check_week->ask_review" d="M676.8 728.7L593.8 850.4" stroke-dasharray="7 6"/>
+    <path data-kind="choice" data-edge="check_week->confirm_sodium" d="M658.9 709.6L381.9 869.9" stroke-dasharray="7 6"/>
+    <g data-kind="choice" data-edge="confirm_sodium->check_week"><path d="M272.3 887.6L190 870" stroke-dasharray="7 6"/></g>
+    <g data-kind="choice" data-edge="confirm_sodium->fix_week"><path d="M274.4 919.8L190 950" stroke-dasharray="7 6"/></g>
+    <path data-edge="ask_review->read_review" d="M560 959L560 1010"/>
+    <path data-kind="choice" data-edge="read_review->ask_review" d="M602 1033C650 1000 650 970 602 937" stroke-dasharray="7 6"/>
+    <path data-kind="choice" data-edge="read_review->approve" d="M619 1070L720 1070" stroke-dasharray="7 6"/>
+    <g data-kind="choice" data-edge="read_review->retrieve"><path d="M503.2 1054.2L380 1020" stroke-dasharray="7 6"/></g>
+    <g data-kind="choice" data-edge="read_review->check_week"><path d="M501.1 1073.3L380 1080" stroke-dasharray="7 6"/></g>
+    <g data-kind="choice" data-edge="read_review->close_gaps"><path d="M505 1091.4L380 1140" stroke-dasharray="7 6"/></g>
+    <path data-kind="choice" data-edge="read_review->rebuild_weeks" d="M601.7 1111.7L677.6 1187.6" stroke-dasharray="7 6"/>
+    <g data-kind="choice" data-edge="rebuild_weeks->draft_week"><path d="M663.7 1247.6L560 1280" stroke-dasharray="7 6"/></g>
+    <path data-edge="start_review->start_prep" d="M880 959L880 1380"/>
+    <path data-edge="approve->start_prep" d="M795.4 1127L864.3 1382.1"/>
+    <path data-kind="choice" data-edge="rebuild_weeks->start_prep" d="M755.8 1276.9L843.6 1392.3" stroke-dasharray="7 6"/>
+    <g data-kind="choice" data-edge="start_prep->check_week"><path d="M880 1499L880 1530" stroke-dasharray="7 6"/></g>
+    <path data-kind="choice" data-edge="start_prep->collect_prep" d="M821 1440L710 1440" stroke-dasharray="7 6"/>
+    <path data-edge="collect_prep->shopping" d="M591 1440L530 1440"/>
+    <path data-edge="shopping->__end__" d="M411 1440L366 1440"/>
+  </g>
+  <g fill="#2b3440" stroke="#fdfdfb" stroke-width="5" paint-order="stroke" stroke-linejoin="round">
+    <text x="470" y="262" text-anchor="end">needs a search</text>
+    <text x="652" y="268" text-anchor="start">no search</text>
+    <text x="758" y="236" text-anchor="start">next part</text>
+    <text x="758" y="252" text-anchor="start">(4 a week)</text>
+    <text x="800" y="418" text-anchor="start">week built,</text>
+    <text x="800" y="434" text-anchor="start">or meals changed</text>
+    <text x="470" y="470" text-anchor="end">needs a search</text>
+    <text x="646" y="470" text-anchor="start">no search</text>
+    <text x="630" y="606" text-anchor="end">problems left: building,</text>
+    <text x="642" y="622" text-anchor="end">or after a review change</text>
+    <text x="642" y="638" text-anchor="end">(up to 3 tries each)</text>
+    <text x="515" y="670" text-anchor="middle">building: next week to build</text>
+    <text x="814" y="796" text-anchor="start">building:</text>
+    <text x="814" y="812" text-anchor="start">all weeks built</text>
+    <text x="612" y="790" text-anchor="end">reviewing</text>
+    <text x="440" y="822" text-anchor="middle">reviewing: over a sodium limit</text>
+    <text x="232" y="860" text-anchor="middle">OK</text>
+    <text x="226" y="972" text-anchor="middle">lower salt</text>
+    <text x="648" y="990" text-anchor="start">unclear</text>
+    <text x="670" y="1060" text-anchor="middle">approve</text>
+    <text x="430" y="1008" text-anchor="middle">change meals</text>
+    <text x="440" y="1068" text-anchor="middle">swap, or recheck</text>
+    <text x="420" y="1166" text-anchor="middle">snack you</text>
+    <text x="420" y="1182" text-anchor="middle">didn't like</text>
+    <text x="610" y="1170" text-anchor="end">new</text>
+    <text x="610" y="1186" text-anchor="end">preferences</text>
+    <text x="650" y="1244" text-anchor="end">weeks to build</text>
+    <text x="772" y="1318" text-anchor="end">none left</text>
+    <text x="772" y="1334" text-anchor="end">to build</text>
+    <text x="868" y="1518" text-anchor="end">next week</text>
+    <text x="765" y="1422" text-anchor="middle">all approved</text>
+  </g>
+  <g fill="#2b3440">
+    <rect x="70" y="856" width="116" height="28" rx="14" fill="#ffffff" stroke="#2f4a73" stroke-width="1.5"/>
+    <text x="128" y="875" text-anchor="middle"><tspan fill="#5f6975">1.</tspan> <tspan font-weight="bold">check_week</tspan></text>
+    <rect x="86.4" y="936" width="99.6" height="28" rx="14" fill="#ffffff" stroke="#2f4a73" stroke-width="1.5"/>
+    <text x="136.2" y="955" text-anchor="middle"><tspan fill="#5f6975">1.</tspan> <tspan font-weight="bold">fix_week</tspan></text>
+    <rect x="276.4" y="1006" width="99.6" height="28" rx="14" fill="#ffffff" stroke="#2f4a73" stroke-width="1.5"/>
+    <text x="326.2" y="1025" text-anchor="middle"><tspan fill="#5f6975">1.</tspan> <tspan font-weight="bold">retrieve</tspan></text>
+    <rect x="260" y="1066" width="116" height="28" rx="14" fill="#ffffff" stroke="#2f4a73" stroke-width="1.5"/>
+    <text x="318" y="1085" text-anchor="middle"><tspan fill="#5f6975">1.</tspan> <tspan font-weight="bold">check_week</tspan></text>
+    <rect x="260" y="1126" width="116" height="28" rx="14" fill="#ffffff" stroke="#2f4a73" stroke-width="1.5"/>
+    <text x="318" y="1145" text-anchor="middle"><tspan fill="#5f6975">1.</tspan> <tspan font-weight="bold">close_gaps</tspan></text>
+    <rect x="440" y="1266" width="116" height="28" rx="14" fill="#ffffff" stroke="#2f4a73" stroke-width="1.5"/>
+    <text x="498" y="1285" text-anchor="middle"><tspan fill="#5f6975">1.</tspan> <tspan font-weight="bold">draft_week</tspan></text>
+    <rect x="822" y="1534" width="116" height="28" rx="14" fill="#ffffff" stroke="#2f4a73" stroke-width="1.5"/>
+    <text x="880" y="1553" text-anchor="middle"><tspan fill="#5f6975">1.</tspan> <tspan font-weight="bold">check_week</tspan></text>
+  </g>
+
+  <!-- nodes -->
+  <g stroke="#2f4a73" stroke-width="2.5">
+    <circle data-node="__start__" cx="40" cy="200" r="10" fill="#2f4a73"/>
+    <circle data-node="setup_month" cx="150" cy="200" r="56" fill="#eef2f8"/>
+    <circle data-node="draft_week" cx="310" cy="200" r="56" fill="#f2cf7e"/>
+    <circle data-node="fill_block" cx="560" cy="200" r="56" fill="#f2cf7e"/>
+    <circle data-node="retrieve" cx="410" cy="360" r="56" fill="#eef2f8"/>
+    <circle data-node="pick_recipes" cx="560" cy="360" r="56" fill="#56739e"/>
+    <circle data-node="build_plate" cx="710" cy="360" r="56" fill="#eef2f8"/>
+    <circle data-node="fix_week" cx="560" cy="520" r="56" fill="#f2cf7e"/>
+    <circle data-node="close_gaps" cx="860" cy="520" r="56" fill="#eef2f8"/>
+    <circle data-node="next_week" cx="310" cy="680" r="62" fill="#eef2f8"/>
+    <circle data-node="check_week" cx="710" cy="680" r="56" fill="#eef2f8"/>
+    <circle data-node="confirm_sodium" cx="330" cy="900" r="56" fill="#2f4a73"/>
+    <circle data-node="ask_review" cx="560" cy="900" r="56" fill="#2f4a73"/>
+    <circle data-node="start_review" cx="880" cy="900" r="56" fill="#eef2f8"/>
+    <circle data-node="read_review" cx="560" cy="1070" r="56" fill="#f2cf7e"/>
+    <circle data-node="approve" cx="780" cy="1070" r="56" fill="#eef2f8"/>
+    <circle data-node="rebuild_weeks" cx="720" cy="1230" r="56" fill="#eef2f8"/>
+    <circle data-node="start_prep" cx="880" cy="1440" r="56" fill="#eef2f8"/>
+    <circle data-node="collect_prep" cx="650" cy="1440" r="56" fill="#eef2f8"/>
+    <circle data-node="shopping" cx="470" cy="1440" r="56" fill="#eef2f8"/>
+    <g data-node="__end__"><circle cx="350" cy="1440" r="12" fill="#fdfdfb"/><circle cx="350" cy="1440" r="6" fill="#2f4a73"/></g>
+  </g>
+  <g fill="#2b3440" text-anchor="middle">
+    <text x="40" y="234" font-weight="bold">START</text>
+    <text x="150" y="188" font-weight="bold" font-size="15">setup_month</text>
+    <text x="150" y="205" fill="#2b3440">daily targets,</text>
+    <text x="150" y="221" fill="#2b3440">empty plan</text>
+    <text x="310" y="188" font-weight="bold" font-size="15">draft_week</text>
+    <text x="310" y="205" fill="#2b3440">themes and</text>
+    <text x="310" y="221" fill="#2b3440">anchor foods</text>
+    <text x="560" y="188" font-weight="bold" font-size="15">fill_block</text>
+    <text x="560" y="205" fill="#2b3440">searches</text>
+    <text x="560" y="221" fill="#2b3440">or plates</text>
+    <text x="410" y="356.5" font-weight="bold" font-size="15">retrieve</text>
+    <text x="410" y="373.5" fill="#2b3440">vector search</text>
+    <text x="560" y="356.5" font-weight="bold" font-size="15" fill="#ffffff">pick_recipes</text>
+    <text x="560" y="373.5" fill="#ffffff">JEV picks</text>
+    <text x="710" y="348" font-weight="bold" font-size="15">build_plate</text>
+    <text x="710" y="365" fill="#2b3440">sized with</text>
+    <text x="710" y="381" fill="#2b3440">USDA data</text>
+    <text x="560" y="508" font-weight="bold" font-size="15">fix_week</text>
+    <text x="560" y="525" fill="#2b3440">fewest meals</text>
+    <text x="560" y="541" fill="#2b3440">to change</text>
+    <text x="860" y="508" font-weight="bold" font-size="15">close_gaps</text>
+    <text x="860" y="525" fill="#2b3440">snacks fill</text>
+    <text x="860" y="541" fill="#2b3440">the gaps</text>
+    <text x="310" y="659.5" font-weight="bold" font-size="15">next_week</text>
+    <text x="310" y="676.5" fill="#2b3440">on to the</text>
+    <text x="310" y="692.5" fill="#2b3440">next week,</text>
+    <text x="310" y="708.5" fill="#2b3440">3 new fix tries</text>
+    <text x="710" y="676.5" font-weight="bold" font-size="15">check_week</text>
+    <text x="710" y="693.5" fill="#2b3440">every rule</text>
+    <text x="330" y="879.5" font-weight="bold" font-size="15" fill="#ffffff">confirm_</text>
+    <text x="330" y="896.5" font-weight="bold" font-size="15" fill="#ffffff">sodium</text>
+    <text x="330" y="913.5" fill="#ffffff">OK, or</text>
+    <text x="330" y="929.5" fill="#ffffff">lower salt</text>
+    <text x="560" y="888" font-weight="bold" font-size="15" fill="#ffffff">ask_review</text>
+    <text x="560" y="905" fill="#ffffff">shows you</text>
+    <text x="560" y="921" fill="#ffffff">the week</text>
+    <text x="880" y="888" font-weight="bold" font-size="15">start_review</text>
+    <text x="880" y="905" fill="#2b3440">first week</text>
+    <text x="880" y="921" fill="#2b3440">not approved</text>
+    <text x="560" y="1058" font-weight="bold" font-size="15">read_review</text>
+    <text x="560" y="1075" fill="#2b3440">reads</text>
+    <text x="560" y="1091" fill="#2b3440">your reply</text>
+    <text x="780" y="1058" font-weight="bold" font-size="15">approve</text>
+    <text x="780" y="1075" fill="#2b3440">saves</text>
+    <text x="780" y="1091" fill="#2b3440">the week</text>
+    <text x="720" y="1218" font-weight="bold" font-size="15">rebuild_</text>
+    <text x="720" y="1235" font-weight="bold" font-size="15">weeks</text>
+    <text x="720" y="1252" fill="#2b3440">new settings</text>
+    <text x="880" y="1428" font-weight="bold" font-size="15">start_prep</text>
+    <text x="880" y="1445" fill="#2b3440">starts the</text>
+    <text x="880" y="1461" fill="#2b3440">prep planner</text>
+    <text x="650" y="1428" font-weight="bold" font-size="15">collect_prep</text>
+    <text x="650" y="1445" fill="#2b3440">every week's</text>
+    <text x="650" y="1461" fill="#2b3440">prep sheet</text>
+    <text x="470" y="1428" font-weight="bold" font-size="15">shopping</text>
+    <text x="470" y="1445" fill="#2b3440">the list,</text>
+    <text x="470" y="1461" fill="#2b3440">plan saved</text>
+    <text x="350" y="1476" font-weight="bold">END</text>
+  </g>
+</svg>

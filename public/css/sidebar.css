@@ -1,0 +1,64 @@
+/* The progress sidebar: step names hand-lettered on a dashed path. On a phone it becomes a step bar across the top. */
+.sidebar { padding: 34px 0 34px 26px; border-right: 1px solid var(--rule); }
+.app-name { margin: 0 0 30px; font-size: 27px; line-height: 1; color: var(--navy); }
+
+.path, .sub { list-style: none; margin: 0; padding: 0; }
+.path { position: relative; }
+/* the dashed path runs through the dots (from the first dot to the last) */
+.path::before {
+  content: ""; position: absolute; left: 5.5px; top: 10px; bottom: 14px;
+  border-left: 1.5px dashed var(--path);
+}
+.step { position: relative; padding-left: 26px; margin-bottom: 20px; font-family: var(--hand); font-weight: 700; font-size: var(--fs-step); line-height: 1.1; }
+.group-link { color: var(--ink-faint); text-decoration: none; }
+a.group-link:hover { text-decoration: underline; text-underline-offset: 3px; }
+/* the phone bar's disclosure button reads like the name it replaces */
+button.group-link { background: none; border: 0; padding: 0; font: inherit; cursor: pointer; }
+.phone-only, .sub-menu { display: none; }
+.dot {
+  position: absolute; left: 0; top: 5px; width: 12px; height: 12px; border-radius: 50%;
+  background: var(--paper); border: 1.5px solid var(--path);
+}
+.step.done .group-link { color: var(--ink); }
+.step.done .dot { background: var(--done); border-color: var(--done); }
+.step.done .dot::after {
+  content: ""; position: absolute; left: 3.5px; top: 1.5px; width: 3px; height: 6px;
+  border: solid var(--white); border-width: 0 1.5px 1.5px 0; transform: rotate(45deg);
+}
+.step.current .group-link { color: var(--navy); }
+.step.current .dot { background: var(--navy); border: 2px solid var(--navy); box-shadow: 0 0 0 4px var(--tint); }
+
+/* sub-steps: plain links under the current group */
+.sub { margin: 10px 0 2px; font-family: var(--text); font-weight: 500; font-size: 14px; line-height: 1.3; }
+.sub-step { margin: 0 0 8px; }
+.sub-step a { color: var(--ink-soft); text-decoration: none; }
+.sub-step a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.sub-step.current a { color: var(--navy); font-weight: 700; }
+.sub-step.done a { color: var(--ink); }
+
+@media (max-width: 760px) {
+  .sidebar {
+    position: sticky; top: 0; z-index: 5; background: var(--paper);
+    padding: 10px var(--gutter) 8px; border-right: 0; border-bottom: 1px solid var(--rule);
+  }
+  .app-name, .sub, .wide-only { display: none; }
+  .phone-only { display: inline; }
+  button.group-link::after { content: " ▾"; font-family: var(--text); font-size: 11px; }
+  button.group-link[aria-expanded="true"]::after { content: " ▴"; }
+  /* the open list: a small panel under the bar */
+  .sub-menu:not([hidden]) {
+    display: block; position: absolute; top: calc(100% + 6px); left: 50%; transform: translateX(-50%); z-index: 6;
+    min-width: 200px; margin: 0; padding: 8px 0; list-style: none; text-align: left;
+    background: var(--white); border: 1px solid var(--line); border-radius: var(--radius-box);
+    box-shadow: 0 6px 18px rgb(43 52 64 / .12);
+    font-family: var(--text); font-weight: 500; font-size: 15px;
+  }
+  .sub-menu a { display: block; padding: 9px 16px; color: var(--ink); text-decoration: none; }
+  .sub-menu a[aria-current="step"] { color: var(--navy); font-weight: 700; background: var(--tint); }
+  .step:last-child .sub-menu, .step:nth-last-child(2) .sub-menu { left: auto; right: 0; transform: none; }
+  .path { display: grid; grid-template-columns: repeat(5, 1fr); }
+  /* the path runs across, through the dots */
+  .path::before { left: 10%; right: 10%; top: 6px; bottom: auto; border-left: 0; border-top: 1.5px dashed var(--path); }
+  .step { padding: 20px 0 0; margin: 0; text-align: center; font-size: 18px; }
+  .dot { left: 50%; top: 0; margin-left: -6px; }
+}

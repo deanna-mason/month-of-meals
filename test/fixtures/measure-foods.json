@@ -1,0 +1,356 @@
+{
+ "169382": {
+  "fdcId": 169382,
+  "name": "Mushrooms, enoki, raw",
+  "portions": [
+   {
+    "amount": 1,
+    "unit": "large",
+    "kind": "count",
+    "label": "large",
+    "grams": 5
+   },
+   {
+    "amount": 1,
+    "unit": "medium",
+    "kind": "count",
+    "label": "medium",
+    "grams": 3
+   },
+   {
+    "amount": 1,
+    "unit": "cup",
+    "kind": "volume",
+    "label": "cup whole",
+    "grams": 64
+   },
+   {
+    "amount": 1,
+    "unit": "cup",
+    "kind": "volume",
+    "label": "cup sliced",
+    "grams": 65
+   }
+  ]
+ },
+ "170000": {
+  "fdcId": 170000,
+  "name": "Onions, raw",
+  "portions": [
+   {
+    "amount": 1,
+    "unit": "cup",
+    "kind": "volume",
+    "label": "cup, chopped",
+    "grams": 160
+   },
+   {
+    "amount": 1,
+    "unit": "cup",
+    "kind": "volume",
+    "label": "cup, sliced",
+    "grams": 115
+   },
+   {
+    "amount": 1,
+    "unit": "tbsp",
+    "kind": "volume",
+    "label": "tbsp chopped",
+    "grams": 10
+   },
+   {
+    "amount": 1,
+    "unit": "large",
+    "kind": "count",
+    "label": "large",
+    "grams": 150
+   },
+   {
+    "amount": 1,
+    "unit": "slice",
+    "kind": "count",
+    "label": "slice, large (1/4\" thick)",
+    "grams": 38
+   },
+   {
+    "amount": 1,
+    "unit": "medium",
+    "kind": "count",
+    "label": "medium (2-1/2\" dia)",
+    "grams": 110
+   },
+   {
+    "amount": 1,
+    "unit": "slice",
+    "kind": "count",
+    "label": "slice, medium (1/8\" thick)",
+    "grams": 14
+   },
+   {
+    "amount": 1,
+    "unit": "small",
+    "kind": "count",
+    "label": "small",
+    "grams": 70
+   },
+   {
+    "amount": 1,
+    "unit": "slice",
+    "kind": "count",
+    "label": "slice, thin",
+    "grams": 9
+   },
+   {
+    "amount": 10,
+    "unit": null,
+    "kind": null,
+    "label": "rings",
+    "grams": 60
+   }
+  ]
+ },
+ "170051": {
+  "fdcId": 170051,
+  "name": "Tomatoes, red, ripe, canned, packed in tomato juice",
+  "portions": [
+   {
+    "amount": 1,
+    "unit": "cup",
+    "kind": "volume",
+    "label": "cup",
+    "grams": 240
+   },
+   {
+    "amount": 1,
+    "unit": "tbsp",
+    "kind": "volume",
+    "label": "tbsp",
+    "grams": 15
+   },
+   {
+    "amount": 1,
+    "unit": "can",
+    "kind": "count",
+    "label": "can",
+    "grams": 190
+   },
+   {
+    "amount": 1,
+    "unit": "large",
+    "kind": "count",
+    "label": "large",
+    "grams": 164
+   },
+   {
+    "amount": 1,
+    "unit": "medium",
+    "kind": "count",
+    "label": "medium",
+    "grams": 111
+   },
+   {
+    "amount": 1,
+    "unit": "small",
+    "kind": "count",
+    "label": "small",
+    "grams": 82
+   }
+  ]
+ },
+ "170416": {
+  "fdcId": 170416,
+  "name": "Parsley, fresh",
+  "portions": [
+   {
+    "amount": 1,
+    "unit": "cup",
+    "kind": "volume",
+    "label": "cup chopped",
+    "grams": 60
+   },
+   {
+    "amount": 1,
+    "unit": "tbsp",
+    "kind": "volume",
+    "label": "tbsp",
+    "grams": 3.8
+   },
+   {
+    "amount": 10,
+    "unit": "sprig",
+    "kind": "count",
+    "label": "sprigs",
+    "grams": 10
+   }
+  ]
+ },
+ "171287": {
+  "fdcId": 171287,
+  "name": "Egg, whole, raw, fresh",
+  "portions": [
+   {
+    "amount": 1,
+    "unit": "large",
+    "kind": "count",
+    "label": "large",
+    "grams": 50
+   },
+   {
+    "amount": 1,
+    "unit": null,
+    "kind": null,
+    "label": "extra large",
+    "grams": 56
+   },
+   {
+    "amount": 1,
+    "unit": null,
+    "kind": null,
+    "label": "jumbo",
+    "grams": 63
+   },
+   {
+    "amount": 1,
+    "unit": "cup",
+    "kind": "volume",
+    "label": "cup (4.86 large eggs)",
+    "grams": 243
+   },
+   {
+    "amount": 1,
+    "unit": "medium",
+    "kind": "count",
+    "label": "medium",
+    "grams": 44
+   },
+   {
+    "amount": 1,
+    "unit": "small",
+    "kind": "count",
+    "label": "small",
+    "grams": 38
+   }
+  ]
+ },
+ "171998": {
+  "fdcId": 171998,
+  "name": "Fish, salmon, Atlantic, wild, cooked, dry heat",
+  "portions": [
+   {
+    "amount": 3,
+    "unit": "oz",
+    "kind": "weight",
+    "label": "oz",
+    "grams": 85
+   },
+   {
+    "amount": 0.5,
+    "unit": "fillet",
+    "kind": "count",
+    "label": "fillet",
+    "grams": 154
+   }
+  ]
+ },
+ "172232": {
+  "fdcId": 172232,
+  "name": "Basil, fresh",
+  "portions": [
+   {
+    "amount": 5,
+    "unit": "leaf",
+    "kind": "count",
+    "label": "leaves",
+    "grams": 2.5
+   },
+   {
+    "amount": 2,
+    "unit": "tbsp",
+    "kind": "volume",
+    "label": "tbsp, chopped",
+    "grams": 5.3
+   },
+   {
+    "amount": 0.25,
+    "unit": "cup",
+    "kind": "volume",
+    "label": "cup leaves, whole",
+    "grams": 6
+   }
+  ]
+ },
+ "173474": {
+  "fdcId": 173474,
+  "name": "Peppermint, fresh",
+  "portions": [
+   {
+    "amount": 2,
+    "unit": "leaf",
+    "kind": "count",
+    "label": "leaves",
+    "grams": 0.1
+   },
+   {
+    "amount": 2,
+    "unit": "tbsp",
+    "kind": "volume",
+    "label": "tbsp",
+    "grams": 3.2
+   }
+  ]
+ },
+ "173475": {
+  "fdcId": 173475,
+  "name": "Spearmint, fresh",
+  "portions": [
+   {
+    "amount": 2,
+    "unit": "leaf",
+    "kind": "count",
+    "label": "leaves",
+    "grams": 0.3
+   },
+   {
+    "amount": 2,
+    "unit": "tbsp",
+    "kind": "volume",
+    "label": "tbsp",
+    "grams": 11.4
+   }
+  ]
+ },
+ "1104647": {
+  "fdcId": 1104647,
+  "name": "Garlic, raw",
+  "portions": [
+   {
+    "amount": 1,
+    "unit": "cup",
+    "kind": "volume",
+    "label": "cup",
+    "grams": 136
+   },
+   {
+    "amount": 1,
+    "unit": "tsp",
+    "kind": "volume",
+    "label": "tsp",
+    "grams": 2.8
+   },
+   {
+    "amount": 1,
+    "unit": "clove",
+    "kind": "count",
+    "label": "clove",
+    "grams": 3
+   },
+   {
+    "amount": 3,
+    "unit": "clove",
+    "kind": "count",
+    "label": "cloves",
+    "grams": 9
+   }
+  ]
+ }
+}

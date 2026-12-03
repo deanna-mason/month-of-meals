@@ -1,0 +1,961 @@
+[
+ {
+  "line": "1 tsp chopped parsley",
+  "names": [
+   "butter",
+   "parsley",
+   "chives",
+   "rosemary",
+   "Salt"
+  ],
+  "food": "parsley, fresh",
+  "grams": 1.3
+ },
+ {
+  "line": "a spoonful of peanut butter",
+  "names": [
+   "pumpkin",
+   "low-fat vanilla yogurt",
+   "banana",
+   "peanut butter",
+   "milk"
+  ],
+  "food": "peanut butter",
+  "grams": 16
+ },
+ {
+  "line": "1 large celery stalk, diced",
+  "names": [
+   "white beans",
+   "water",
+   "bay leaf",
+   "olive oil",
+   "yellow onion",
+   "celery stalk",
+   "carrot",
+   "Salt",
+   "garlic",
+   "tomatoes",
+   "parsley",
+   "Freshly ground black pepper",
+   "orzo pasta"
+  ],
+  "food": "celery",
+  "grams": 64
+ },
+ {
+  "line": "2 bunches watercress, tough stems removed",
+  "names": [
+   "bunches",
+   "unsalted butter",
+   "russet potato",
+   "chicken",
+   "heavy cream",
+   "Kosher salt",
+   "chives"
+  ],
+  "food": "watercress",
+  "grams": 220
+ },
+ {
+  "line": "2 tablespoons flour",
+  "names": [
+   "butter",
+   "white bread",
+   "chicken",
+   "broccoli",
+   "Salt",
+   "milk",
+   "onion",
+   "cloves",
+   "bay leaf",
+   "flour",
+   "grated cheese",
+   "parmesan cheese",
+   "Freshly ground pepper",
+   "Cayenne pepper",
+   "chicken breast",
+   "chicken stock",
+   "unsalted butter",
+   "flour",
+   "milk",
+   "sherry",
+   "Salt",
+   "Pepper",
+   "nutmeg",
+   "steamed broccoli",
+   "parmesan cheese"
+  ],
+  "food": "flour",
+  "grams": 16
+ },
+ {
+  "line": "1 to 2 garlic cloves, minced",
+  "names": [
+   "zucchini",
+   "butter",
+   "vegetable oil",
+   "garlic",
+   "whole kernel corn",
+   "pimiento",
+   "salt",
+   "lemon pepper",
+   "mozzarella cheese",
+   "fresh basil"
+  ],
+  "food": "garlic",
+  "grams": 4.5
+ },
+ {
+  "line": "2 cups cooked pearl couscous, for serving",
+  "names": [
+   "cumin seeds",
+   "whole black",
+   "coriander seeds",
+   "cardamom seeds",
+   "fenugreek seeds",
+   "black mustard seeds",
+   "ground cinnamon",
+   "turmeric",
+   "chile powder",
+   "kosher salt",
+   "light brown sugar",
+   "white wine vinegar",
+   "vegetable oil",
+   "yellow onion",
+   "fresh ginger",
+   "garlic",
+   "bread",
+   "milk",
+   "ground pork",
+   "egg",
+   "garlic",
+   "Kosher salt",
+   "tomatoes",
+   "red bell pepper",
+   "yellow bell pepper",
+   "grape tomatoes",
+   "pearl couscous",
+   "cilantro"
+  ],
+  "food": "couscous",
+  "grams": 314
+ },
+ {
+  "line": "3 cloves garlic, minced",
+  "names": [
+   "ground beef",
+   "Parmesan cheese",
+   "bread crumbs",
+   "water",
+   "parsley",
+   "garlic",
+   "kosher salt",
+   "oregano",
+   "freshly ground black pepper",
+   "olive oil",
+   "onion",
+   "stalks celery",
+   "chicken stock",
+   "kale",
+   "thin"
+  ],
+  "food": "garlic",
+  "grams": 9
+ },
+ {
+  "line": "1/4 teaspoon salt",
+  "names": [
+   "olive oil",
+   "grape tomatoes",
+   "green onions",
+   "fresh basil",
+   "balsamic vinegar",
+   "salt",
+   "pepper"
+  ],
+  "food": "salt",
+  "grams": 1.5
+ },
+ {
+  "line": "1 6\" sprig rosemary",
+  "names": [
+   "extra-virgin olive oil",
+   "mushrooms",
+   "Kosher salt",
+   "unsalted butter",
+   "hanger",
+   "black pepper",
+   "garlic",
+   "rosemary",
+   "red wine",
+   "low-salt",
+   "tarragon"
+  ],
+  "food": "rosemary, fresh",
+  "grams": 1
+ },
+ {
+  "line": "1 tablespoon canola oil, for frying the onions",
+  "names": [
+   "marinade",
+   "canola oil",
+   "sesame oil",
+   "soy sauce",
+   "hoisin sauce",
+   "lime juice",
+   "light brown sugar",
+   "garlic",
+   "scallions",
+   "fresh ginger",
+   "red pepper",
+   "onion",
+   "flank steak",
+   "freshly ground black pepper",
+   "canola oil",
+   "onion",
+   "scallions",
+   "soy sauce",
+   "lime juice",
+   "cilantro"
+  ],
+  "food": "canola",
+  "grams": 14
+ },
+ {
+  "line": "3 tablespoons lime juice (juice of three small limes)",
+  "names": [
+   "poblano chili peppers",
+   "vidalia onion",
+   "pepper",
+   "canola oil",
+   "avocados",
+   "lime juice",
+   "kosher salt",
+   "ground cumin",
+   "grape tomatoes",
+   "fresh cilantro"
+  ],
+  "food": "lime juice",
+  "grams": 46
+ },
+ {
+  "line": "1/4 cup fresh cilantro leaves",
+  "names": [
+   "pork tenderloins",
+   "lower",
+   "hoisin sauce",
+   "tomato sauce",
+   "sugar",
+   "fresh ginger",
+   "garlic",
+   "rice vinegar",
+   "dark sesame oil",
+   "noodles",
+   "matchstick",
+   "green onions",
+   "fresh cilantro",
+   "peanuts",
+   "fresh cilantro",
+   "lime wedges"
+  ],
+  "food": "coriander",
+  "grams": 4
+ },
+ {
+  "line": "1 tablespoon tomato paste",
+  "names": [
+   "shallots",
+   "saffron strands",
+   "turmeric",
+   "fresh ginger",
+   "tomatoes",
+   "tomato paste",
+   "chicken stock",
+   "olive oil",
+   "fresh cilantro",
+   "fresh parsley",
+   "flour",
+   "lemon",
+   "Salt"
+  ],
+  "food": ", paste",
+  "grams": 16
+ },
+ {
+  "line": "10 med. shrimp, peeled, divined, cut",
+  "names": [
+   "elbow macaroni",
+   "cranberries",
+   "green pepper",
+   "red pepper",
+   "carrots",
+   "onion",
+   "celery",
+   "black olives",
+   "frozen green peas",
+   "eggs",
+   "salt",
+   "oregano",
+   "dill",
+   "paprika",
+   "mayonnaise",
+   "sour cream",
+   "clove garlic",
+   "horseradish",
+   "mustard",
+   "shrimp",
+   "walnuts",
+   "cheddar cheese"
+  ],
+  "food": "shrimp",
+  "grams": 60
+ },
+ {
+  "line": "1 1/2 tablespoons (25ml) juice from 1 lemon",
+  "names": [
+   "Kosher salt",
+   "green beans",
+   "butter",
+   "almonds",
+   "garlic",
+   "shallot",
+   "lemon",
+   "Freshly ground black pepper"
+  ],
+  "food": "lemon juice",
+  "grams": 23
+ },
+ {
+  "line": "3 1/2 to 4 cups unbleached all-purpose flour or bread flour",
+  "names": [
+   "water",
+   "active dry yeast",
+   "light brown sugar",
+   "rye flour",
+   "milk",
+   "dill weed",
+   "dill",
+   "caraway seeds",
+   "salt",
+   "unsalted butter",
+   "flour",
+   "Egg"
+  ],
+  "food": "flour",
+  "grams": 469
+ },
+ {
+  "line": "3 medium garlic cloves, minced",
+  "names": [
+   "Kosher salt",
+   "extra-virgin olive oil",
+   "onion",
+   "green bell pepper",
+   "garlic",
+   "chili powder",
+   "red pepper",
+   "ground cumin",
+   "oregano",
+   "ground beef",
+   "tomatoes",
+   "hot sauce",
+   "Freshly ground black pepper",
+   "macaroni",
+   "bread rolls",
+   "milk"
+  ],
+  "food": "garlic",
+  "grams": 9
+ },
+ {
+  "line": "1 28-ounce can diced tomatoes (with juice)",
+  "names": [
+   "olive oil",
+   "chicken",
+   "Salt",
+   "onions",
+   "capers",
+   "garlic",
+   "tomatoes",
+   "white wine",
+   "Niçoise",
+   "thyme",
+   "parsley"
+  ],
+  "food": "tomatoes",
+  "grams": 794
+ },
+ {
+  "line": "10 pieces of salad mix lettuce",
+  "names": [
+   "Chilli Paste",
+   "Basil",
+   "Salmon",
+   "Egg",
+   "Pasta Flour",
+   "Salt",
+   "Sesame",
+   "Salt",
+   "time"
+  ],
+  "food": "lettuce",
+  "grams": 50
+ },
+ {
+  "line": "2 tablespoons Italian parsley, chopped",
+  "names": [
+   "anchovies",
+   "extra-virgin olive oil",
+   "bread crumbs",
+   "cauliflower",
+   "garlic",
+   "red pepper",
+   "Salt",
+   "tomato paste",
+   "tubular pasta",
+   "saffron",
+   "tomatoes",
+   "Italian parsley"
+  ],
+  "food": "parsley, fresh",
+  "grams": 7.6
+ },
+ {
+  "line": "1 teaspoon whole-grain mustard",
+  "names": [
+   "chicken",
+   "lemon",
+   "Olive oil",
+   "Salt",
+   "Pepper",
+   "honey",
+   "whole-grain mustard"
+  ],
+  "food": "mustard, prepared",
+  "grams": 5
+ },
+ {
+  "line": "1 tablespoon chopped fresh parsley or basil leaves",
+  "names": [
+   "extra-virgin olive oil",
+   "pepperoni",
+   "garlic",
+   "tomatoes",
+   "red wine vinegar",
+   "Kosher salt",
+   "butter",
+   "garlic",
+   "oregano",
+   "parsley",
+   "ground chuck",
+   "buns",
+   "provolone cheese",
+   "parmesan cheese"
+  ],
+  "food": "parsley, fresh",
+  "grams": 4
+ },
+ {
+  "line": "2 tablespoons extra-virgin olive oil",
+  "names": [
+   "salt",
+   "yeast",
+   "extra-virgin olive oil",
+   "water",
+   "extra-virgin olive oil",
+   "unsalted butter",
+   "garlic",
+   "oregano",
+   "red pepper",
+   "tomatoes",
+   "sugar",
+   "shallot",
+   "Kosher salt",
+   "Romano cheese"
+  ],
+  "food": "oil, olive",
+  "grams": 27
+ },
+ {
+  "line": "1 teaspoon Shaoxing rice wine or sake",
+  "names": [
+   "oil for",
+   "fish",
+   "rice wine",
+   "cornstarch",
+   "egg",
+   "salt",
+   "ground white pepper",
+   "lard",
+   "zucchini",
+   "green onion",
+   "fish",
+   "salt",
+   "starch",
+   "cold water"
+  ],
+  "food": "sake",
+  "grams": 5
+ },
+ {
+  "line": "1 pound prunes",
+  "names": [
+   "prunes",
+   "lemon slice",
+   "sausage",
+   "Sour cream"
+  ],
+  "food": "prunes",
+  "grams": 454
+ },
+ {
+  "line": "2 tablespoons butter",
+  "names": [
+   "mustard",
+   "white wine",
+   "lemon juice",
+   "olive oil",
+   "capers",
+   "salt",
+   "Salad",
+   "baguette",
+   "butter",
+   "olive oil",
+   "Salad greens",
+   "avocado",
+   "salmon",
+   "salt"
+  ],
+  "food": "butter",
+  "grams": 28.4
+ },
+ {
+  "line": "2 Tbsp Maple Syrup",
+  "names": [
+   "Garlic",
+   "Maple Syrup",
+   "Sesame Oil",
+   "Balsamic",
+   "Red wine Vinegar",
+   "chili flakes",
+   "S&P",
+   "Oil"
+  ],
+  "food": "maple",
+  "grams": 40
+ },
+ {
+  "line": "3 tablespoons dry sherry",
+  "names": [
+   "chicken breasts",
+   "chicken broth",
+   "vegetable oil",
+   "onion",
+   "carrots",
+   "celery",
+   "butter",
+   "flour",
+   "milk",
+   "thyme",
+   "sherry",
+   "frozen peas",
+   "parsley"
+  ],
+  "food": "beverage, wine",
+  "grams": 44
+ },
+ {
+  "line": "1 tablespoon rice vinegar (also in Asian food section)",
+  "names": [
+   "orange marmalade",
+   "soy sauce",
+   "fresh ginger",
+   "rice vinegar",
+   "orange peel",
+   "garlic",
+   "¼",
+   "fillet"
+  ],
+  "food": "vinegar",
+  "grams": 15
+ },
+ {
+  "line": "3 lg. cloves fresh garlic",
+  "names": [
+   "greens",
+   "red bell pepper",
+   "canola oil",
+   "red onion",
+   "chevre",
+   "pecans",
+   "butter",
+   "cayenne pepper",
+   "honey",
+   "salt",
+   "rosemary",
+   "balsamic vinegar",
+   "brown sugar",
+   "mustard",
+   "salt",
+   "garlic",
+   "basil",
+   "olive oil"
+  ],
+  "food": "garlic",
+  "grams": 15
+ },
+ {
+  "line": "2 tablespoons Worcestershire sauce",
+  "names": [
+   "ground sirloin",
+   "ground chuck",
+   "Worcestershire sauce",
+   "salt",
+   "black pepper",
+   "Cheddar cheese",
+   "red onion",
+   "pineapple",
+   "Cooking spray",
+   "rolls"
+  ],
+  "food": "worcestershire",
+  "grams": 34
+ },
+ {
+  "line": "2 tablespoons olive oil",
+  "names": [
+   "olive oil",
+   "honey",
+   "water",
+   "ground cinnamon",
+   "ground nutmeg",
+   "kosher salt"
+  ],
+  "food": "oil, olive",
+  "grams": 27
+ },
+ {
+  "line": "1 teaspoon (2g) paprika",
+  "names": [
+   "extra-virgin olive oil",
+   "parsley",
+   "garlic",
+   "kosher salt",
+   "ground cumin",
+   "paprika",
+   "chicken"
+  ],
+  "food": "paprika",
+  "grams": 2
+ },
+ {
+  "line": "1 clove (or more) garlic, minced",
+  "names": [
+   "parsley",
+   "cilantro",
+   "paprika",
+   "ground cumin",
+   "ground black pepper",
+   "cayenne pepper",
+   "salt",
+   "clove",
+   "lemon juice",
+   "olive oil"
+  ],
+  "food": "garlic",
+  "grams": 3
+ },
+ {
+  "line": "4 TBS dried oregano",
+  "names": [
+   "olive oil",
+   "yellow onions",
+   "sausage",
+   "mince beef",
+   "ground black pepper",
+   "tomato paste",
+   "garlic",
+   "ground cuminseed",
+   "dijon mustard",
+   "salt",
+   "basil",
+   "oregano",
+   "tomatoes",
+   "red wine",
+   "lemon juice",
+   "dill",
+   "parsley"
+  ],
+  "food": "oregano",
+  "grams": 11
+ },
+ {
+  "line": "2 cups shredded mozzarella cheese",
+  "names": [
+   "lasagna noodles",
+   "butter",
+   "garlic",
+   "all-purpoes",
+   "milk",
+   "nutmeg",
+   "cayenne pepper",
+   "olive oil",
+   "mushrooms",
+   "onion",
+   "baby spinach",
+   "ricotta cheese",
+   "mozzarella cheese",
+   "Parmesan cheese"
+  ],
+  "food": "mozzarella",
+  "grams": 224
+ },
+ {
+  "line": "2 tablespoons Chinkiang or rice wine vinegar",
+  "names": [
+   "flour",
+   "boiling water",
+   "oil",
+   "scallion greens",
+   "Kosher salt",
+   "soy sauce",
+   "Chinkiang",
+   "scallion greens",
+   "ginger",
+   "sugar"
+  ],
+  "food": "vinegar",
+  "grams": 30
+ },
+ {
+  "line": "2-3 cloves fresh garlic",
+  "names": [
+   "pork loin chops",
+   "olive oil",
+   "tangerines",
+   "fresh rosemary",
+   "garlic",
+   "fresh ground pepper",
+   "salt",
+   "tomatoes",
+   "squash",
+   "sweet onions"
+  ],
+  "food": "garlic",
+  "grams": 7.5
+ },
+ {
+  "line": "4 Tbsp slivered pistachios",
+  "names": [
+   "pumpkin",
+   "olive oil",
+   "coriander seeds",
+   "cumin seeds",
+   "hemp seeds",
+   "pumpkin seeds",
+   "sunflower seeds",
+   "thyme",
+   "salt",
+   "nigella seeds",
+   "pistachios",
+   "pomegranate"
+  ],
+  "food": "pistachio",
+  "grams": 31
+ },
+ {
+  "line": "2 heads butter lettuce, separated, washed, spun",
+  "names": [
+   "butter",
+   "sweet peas",
+   "milk ricotta",
+   "feta cheese",
+   "Parmesan cheese",
+   "shallots",
+   "lemon",
+   "red pepper",
+   "salt",
+   "bunches scallions"
+  ],
+  "food": "butterhead",
+  "grams": 326
+ },
+ {
+  "line": "1 medium onion (8 ounces), thinly sliced",
+  "names": [
+   "olive oil",
+   "onion",
+   "carrots",
+   "golden raisins",
+   "cinnamon",
+   "ground cardamom",
+   "honey",
+   "kosher salt",
+   "Freshly ground black pepper",
+   "freshly squeezed orange juice from",
+   "unsalted butter",
+   "orange zest"
+  ],
+  "food": "onions",
+  "grams": 227
+ },
+ {
+  "line": "1/2 cup hot water",
+  "names": [
+   "coconut oil",
+   "ginger",
+   "fresh green chile",
+   "tamarind concentrate",
+   "water",
+   "brown mustard seeds",
+   "red pepper",
+   "curry",
+   "cayenne pepper",
+   "ground asafetida",
+   "salt",
+   "grated jaggery"
+  ],
+  "food": "beverages, water",
+  "grams": 118
+ },
+ {
+  "line": "2 pounds (1kg) parsnips",
+  "names": [
+   "head of garlic",
+   "coconut oil",
+   "parsnips",
+   "yellow onions",
+   "vegetable broth",
+   "white beans",
+   "salt",
+   "cold-pressed olive oil",
+   "freshly squeezed lemon juice",
+   "Freshly ground black pepper",
+   "Parsley"
+  ],
+  "food": "parsnips",
+  "grams": 907
+ },
+ {
+  "line": "1 teaspoon salt",
+  "names": [
+   "water",
+   "yeast",
+   "honey",
+   "flour",
+   "flour",
+   "instant mashed potatoes",
+   "nonfat dry milk",
+   "salt",
+   "olive oil",
+   "egg",
+   "sesame seeds"
+  ],
+  "food": "salt",
+  "grams": 6
+ },
+ {
+  "line": "6 tablespoons olive oil mayo",
+  "names": [
+   "red kidney beans",
+   "white beans",
+   "cashews",
+   "celery",
+   "olive oil",
+   "curry powder",
+   "bulgar wheat",
+   "water"
+  ],
+  "food": "mayonnaise",
+  "grams": 85
+ },
+ {
+  "line": "3 ounces basil leaves (from about a 4-ounce bunch), washed with water still clinging to the leaves",
+  "names": [
+   "garlic",
+   "salt",
+   "basil",
+   "nuts",
+   "Pecorino Fiore Sardo",
+   "olive oil"
+  ],
+  "food": "basil, fresh",
+  "grams": 85
+ },
+ {
+  "line": "27 grams sea salt",
+  "names": [
+   "veal shoulder",
+   "bacon ground",
+   "veal",
+   "heavy cream",
+   "egg yolk",
+   "eggs",
+   "flat leaf parsley",
+   "pistachios",
+   "curing salt",
+   "T rice flour",
+   "SPICE MIX",
+   "salt",
+   "white pepper",
+   "cinnamon",
+   "ground cover",
+   "nutemg ground",
+   "ginger ground",
+   "coriander"
+  ],
+  "food": "salt",
+  "grams": 27
+ },
+ {
+  "line": "2 medium-size fresh peaches, peeled and thinly sliced",
+  "names": [
+   "peaches",
+   "fresh blueberries",
+   "fresh raspberries",
+   "powdered sugar",
+   "lemon juice",
+   "Grand Marnier",
+   "ground cinnamon"
+  ],
+  "food": "peaches",
+  "grams": 300
+ },
+ {
+  "line": "1 tablespoon Thai red curry paste",
+  "names": [
+   "coconut milk",
+   "red curry",
+   "soy sauce",
+   "fish sauce",
+   "honey",
+   "ginger"
+  ],
+  "food": "curry paste",
+  "grams": 15
+ },
+ {
+  "line": "4 boneless, skinless chicken breasts (6 to 8 ounces each),",
+  "names": [
+   "Chicken",
+   "chicken breasts",
+   "tenderloins",
+   "horizontally",
+   "salt",
+   "vegetable oil",
+   "Sauce",
+   "vegetable oil",
+   "shallot",
+   "flour",
+   "chicken broth",
+   "lemon juice",
+   "capers",
+   "parsley",
+   "cold unsalted butter",
+   "salt"
+  ],
+  "food": "breast",
+  "grams": 794
+ }
+]

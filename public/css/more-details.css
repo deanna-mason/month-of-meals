@@ -1,0 +1,83 @@
+/* Your week, Cooking, Taste, Health and shopping: the repeat question's white box, the meals-out pills and their
+   inline box, the "+ Other" cuisine pill, and the shopping-list switch. Colors and sizes only from tokens.css. */
+
+/* ---- the repeat question, in its own white box ---- */
+.repeat-box {
+  margin: 0 0 28px; padding: 18px 20px 6px;
+  background: var(--white); border: 1px solid var(--line); border-radius: 12px;
+}
+.big-q { margin: 0 0 4px; font-size: 19px; font-weight: 700; line-height: 1.25; }
+.repeat-box > .help { margin: 0 0 16px; }
+.repeat-box > .note.warn { margin: -6px 0 14px; }
+/* label on the left, the row on the right, so the four rows line up */
+.repeat-rows .segmented-field, .effort-rows .segmented-field {
+  display: grid; grid-template-columns: 92px minmax(0, auto); align-items: center; gap: 4px 12px; margin-bottom: 12px;
+}
+.repeat-rows .seg-label, .effort-rows .seg-label { margin: 0; }
+.repeat-rows .segmented, .effort-rows .segmented { justify-self: start; }
+.repeat-rows .segmented-field > .help, .effort-rows .segmented-field > .help { grid-column: 2; margin: 0; }
+.effort-rows > .help { margin-top: 2px; }
+/* Don't plan, when picked: gray, not navy (the row is off) */
+.repeat-rows .seg:last-child input:checked + span { background: var(--rule); color: var(--ink); }
+
+/* ---- meals you don't plan ---- */
+.fixed-list { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 4px; }
+.fixed-meals .add-one { margin-top: 8px; }
+.fixed-meals > .note.warn { margin: 8px 0 0; }
+.fixed-box {
+  margin-top: 12px; padding: 18px 16px 14px;
+  background: var(--white); border: 1px solid var(--navy); border-radius: var(--radius-box);
+}
+.fixed-box .field, .fixed-box .segmented-field { margin-bottom: 16px; }
+.fixed-box .field-row { gap: 0 20px; }
+.estimate-help { margin: -8px 0 12px; }
+.fixed-box .field > label .muted { font-weight: 400; }
+
+/* ---- prep days ---- */
+.note.warn.prep-note { margin: -18px 0 26px; }
+/* the one prep day left stays lit: it is still a prep day, it just can't come off */
+.prep-days .pill input:checked:disabled + span { opacity: 1; }
+
+/* ---- cuisines: All, the pills, "+ Other" ---- */
+.cuisines .pill-row { gap: 8px; }
+.all-pill span { font-weight: 700; }
+.pill-add {
+  padding: 6px 13px; min-height: 34px; font-size: 14.5px; font-weight: 600; color: var(--navy);
+  background: var(--white); border: 1.5px dashed var(--navy); border-radius: var(--radius-pill); cursor: pointer;
+}
+.pill-add:hover { background: var(--tint); }
+.pill-add:focus-visible { box-shadow: var(--focus); outline: 0; }
+.cuisines > .note.warn { margin-top: 10px; }
+.cuisines .token-field { margin: 18px 0 0; }
+
+/* ---- sodium ---- */
+.sodium-limit { margin: 16px 0 0; }
+.sodium-limit[hidden] { display: none; }
+.sodium-mode-help { max-width: 56ch; }
+.field.pills > .note.warn { margin-top: 8px; }
+
+/* ---- the shopping-list switch ---- */
+.field > .switch { position: relative; display: flex; margin: 0; align-items: flex-start; gap: 14px; cursor: pointer; max-width: 56ch; }
+.switch input { position: absolute; opacity: 0; width: 46px; height: 26px; margin: 0; cursor: pointer; }
+.switch-track {
+  flex: none; position: relative; width: 46px; height: 26px; margin-top: 1px;
+  background: var(--line); border-radius: var(--radius-pill); transition: background .15s;
+}
+.switch-track::after {
+  content: ""; position: absolute; top: 3px; left: 3px; width: 20px; height: 20px;
+  background: var(--white); border-radius: 50%; box-shadow: 0 1px 2px rgba(43, 52, 64, .25); transition: transform .15s;
+}
+.switch input:checked + .switch-track { background: var(--navy); }
+.switch input:checked + .switch-track::after { transform: translateX(20px); }
+.switch input:focus-visible + .switch-track { box-shadow: var(--focus); }
+.switch-text { display: grid; gap: 2px; }
+.switch-text span { font-size: var(--fs-small); color: var(--ink-soft); }
+@media (prefers-reduced-motion: reduce) { .switch-track, .switch-track::after { transition: none; } }
+
+@media (max-width: 760px) {
+  .repeat-box { padding: 14px 12px 4px; }
+  .repeat-rows .segmented-field, .effort-rows .segmented-field { grid-template-columns: minmax(0, 1fr); }
+  .repeat-rows .segmented-field > .help, .effort-rows .segmented-field > .help { grid-column: 1; }
+  .repeat-rows .segmented, .effort-rows .segmented { justify-self: stretch; }
+  .repeat-rows .seg span { padding: 8px 6px; font-size: 13.5px; white-space: normal; }
+}

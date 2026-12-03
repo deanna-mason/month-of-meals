@@ -4,7 +4,7 @@
 
 ![Month of Meals: the first screen asks for two numbers, daily calories and protein](docs/landing.jpg)
 
-Planning a month of meals that hits your calories and protein, with make-ahead prep and one shopping list, takes hours by hand. I've done it. Month of Meals hands that job to a LangGraph agent. It builds a plan of one to four weeks and reviews it with you a week at a time. It batches the cooking into your prep days and plans around how long food keeps.
+Planning a month of meals that hits your calories and protein, with make-ahead prep and one shopping list, takes hours by hand. Month of Meals hands that job to a LangGraph agent. It builds a plan of one to four weeks and reviews it with you a week at a time. It batches the cooking into your prep days and plans around how long food keeps.
 
 It's a solo project, front end to back end, built during my M.S. in Software Development at Utah Tech University. I direct Claude Code to do most of the coding (see [How I built it](#how-i-built-it-with-ai-agents)).
 

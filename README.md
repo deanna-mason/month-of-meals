@@ -4,7 +4,7 @@
 
 ![Month of Meals: the first screen asks for two numbers, daily calories and protein](docs/landing.jpg)
 
-Planning a month of meals that hits your calories and protein, with make-ahead prep and one shopping list, takes hours by hand. I've done it. Month of Meals hands that job to a LangGraph agent. It builds a plan of one to four weeks and reviews it with you a week at a time. It batches the cooking into your prep days, grouped by station (grill, oven, stovetop, counter). It also plans around how long food keeps: nothing is cooked further ahead than it lasts, so fish gets cooked close to when you eat it. The shopping list buys what keeps on the first trip, so later trips are short.
+Planning a month of meals that hits your calories and protein, with make-ahead prep and one shopping list, takes hours by hand. I've done it. Month of Meals hands that job to a LangGraph agent. It builds a plan of one to four weeks and reviews it with you a week at a time. It batches the cooking into your prep days and plans around how long food keeps: nothing is cooked further ahead than it lasts, so fish gets cooked close to when you eat it.
 
 I built it alone, front end to back end, during my M.S. in Software Development at Utah Tech University.
 
@@ -16,7 +16,7 @@ There is no public demo yet. You can run the whole interface locally with a fake
 
 ## Why I built it
 
-Three things went into this project. One was a month of meals I once planned by hand in a spreadsheet. Another was what I learned years ago when a dietitian planned my meals. The last was a month of meals I asked Claude to plan for me in October 2026. That plan hit the numbers on paper, but much of it was awkward to live with: clumsy prep, messy shopping lists and odd portion sizes. To reach one day's numbers, it even added extra milk to an overnight oats recipe, and the oats came out thin and gross. I was surprised that a general chatbot couldn't give me a plan I'd actually use, so I built one that could. That's why Month of Meals reaches your targets by changing portions and pairings, never by changing what's in a recipe.
+Three things went into this project. One was a month of meals I once planned by hand in a spreadsheet. Another was what I learned years ago when a dietitian planned my meals. The last was a month of meals I asked Claude to plan for me in October 2026. That plan hit the numbers on paper, but much of it was awkward to live with: clumsy prep, messy shopping lists and odd portion sizes. To reach one day's numbers, it even added extra milk to an overnight oats recipe, and the oats came out thin and gross. I was surprised that a general chatbot couldn't give me a plan I'd actually use, so I built one that could. That's why Month of Meals reaches your targets by changing portions and pairings, never by changing what's in a recipe. It's also why your prep sheet groups the cooking by station (grill, oven, stovetop, counter), so you finish everything for one station before moving to the next. And it's why the shopping list buys what keeps on the first trip, so later trips are short.
 
 ## What it does
 

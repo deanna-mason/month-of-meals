@@ -22,7 +22,7 @@ There is no public demo yet. You can run the whole interface locally with a fake
 4. **Review.** One week at a time, as a grid of days and meals. Open a meal to see the recipe and **Also good** alternatives, swap it, mark it **Didn't like it** (it never plans that dish again), or ask for a change in your own words ("something lighter for Wed lunch").
 5. **Print.** A fridge page per week, recipe cards with amounts for the whole batch, prep sheets, and the shopping list. Everything goes through an on-screen preview first.
 
-![Reviewing a week: one dinner is open, and hovering over its dish drawing spreads out the ingredients](docs/screenshots/review-hover.jpg)
+![Reviewing a week: every day is on target, one dinner is open, and hovering over its dish drawing spreads out the ingredients](docs/screenshots/review-hover.jpg)
 
 More screens: [Targets](docs/screenshots/targets.png) · [a detail step](docs/screenshots/details.png) · [Build](docs/screenshots/build.png) · [Review](docs/screenshots/review.png) · [Print](docs/screenshots/print.png) · [a fridge page](docs/screenshots/fridge.png)
 
@@ -141,14 +141,10 @@ I build by directing AI coding agents (Claude Code), with the same steps every t
 4. **Review and test.** Before a merge, each pull request got an agent code review, a check against the task's contract, and a browser check, and `npm test` had to pass.
 
 **My part and Claude's.** I decided what to build and why, and Claude Code did most of the coding.
-- **Where the features came from.** The features came from my own October menu redo, where I planned a month of meals by hand and saw what made it hard to stick with. I turned that into what the app had to do:
-  - meals that repeat
-  - fixed meals like a dinner out
-  - one tap for "didn't like it"
-  - prep grouped by station
-  - a shopping list that front-loads the first trip
-- **Designing with Claude.** For each feature I explained the outcome I wanted and the reasoning behind it, and we went back and forth until the design matched. Claude laid out options and I chose between them. For example, I chose to rebuild the plan's data into a simpler shape even though that touched about 25 files. I approved each design before any code was written.
-- **The agent's core.** I worked through it (the state, the nodes and the routing between them) one piece at a time, with Claude walking me through each change.
+
+The features came from my own October menu redo, when I planned a month of meals by hand and saw what made it hard to stick with. I turned that experience into what the app needed to do: repeat meals, plan around fixed meals like a dinner out, forget a dish with one tap, group prep by station, and buy what keeps on the first shopping trip.
+
+For each feature, I explained the outcome I wanted and my reasoning, and we went back and forth until the design matched it. Claude laid out the options and I chose between them. For example, I chose to rebuild the plan's data into a simpler shape even though it touched about 25 files. I approved each design before any code was written, and I worked through the agent's core (its state, nodes and routing) one piece at a time while Claude explained each change.
 
 The record: **321 commits and 80 merged pull requests** between October 12 and December 2, 2026. The test suite grew from 561 tests at the start of the redesign to 995 at the end.
 
